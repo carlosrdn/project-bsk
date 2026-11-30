@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "metodologia": "Avaliação por limite congelado pré-jogo; contextos associados, sem causalidade; sem odds",
-  "periodo_dias": 18,
+  "periodo_dias": 19,
   "geral": {
-    "total": 1984,
-    "acertos": 861,
-    "erros": 1123,
+    "total": 2000,
+    "acertos": 870,
+    "erros": 1130,
     "sem_limite": 0,
-    "taxa_acerto": 0.434,
-    "erro_absoluto_medio": 4.068
+    "taxa_acerto": 0.435,
+    "erro_absoluto_medio": 4.077
   },
   "destaques": {
     "total": 91,
@@ -19,38 +19,38 @@
     "erro_absoluto_medio": 5.5
   },
   "jogos": {
-    "total": 125,
-    "vencedor_acertado": 80,
+    "total": 126,
+    "vencedor_acertado": 81,
     "vencedor_errado": 45,
-    "taxa_acerto_vencedor": 0.64,
+    "taxa_acerto_vencedor": 0.643,
     "limites_atingidos": 175,
-    "limites_nao_atingidos": 200,
-    "mae_pontos_equipes": 9.69
+    "limites_nao_atingidos": 203,
+    "mae_pontos_equipes": 9.65
   },
   "mercados": {
     "pts": {
-      "total": 1098,
-      "acertos": 511,
-      "erros": 587,
+      "total": 1106,
+      "acertos": 515,
+      "erros": 591,
       "sem_limite": 0,
-      "taxa_acerto": 0.465,
-      "erro_absoluto_medio": 5.497
+      "taxa_acerto": 0.466,
+      "erro_absoluto_medio": 5.514
     },
     "ast": {
-      "total": 109,
+      "total": 110,
       "acertos": 41,
-      "erros": 68,
+      "erros": 69,
       "sem_limite": 0,
-      "taxa_acerto": 0.376,
-      "erro_absoluto_medio": 2.413
+      "taxa_acerto": 0.373,
+      "erro_absoluto_medio": 2.421
     },
     "reb": {
-      "total": 725,
-      "acertos": 293,
-      "erros": 432,
+      "total": 732,
+      "acertos": 298,
+      "erros": 434,
       "sem_limite": 0,
-      "taxa_acerto": 0.404,
-      "erro_absoluto_medio": 2.353
+      "taxa_acerto": 0.407,
+      "erro_absoluto_medio": 2.352
     },
     "tres": {
       "total": 52,
@@ -63,52 +63,52 @@
   },
   "contextos": {
     "desfalques_time": {
-      "total": 1861,
-      "acertos": 813,
-      "erros": 1048,
-      "sem_limite": 0,
-      "taxa_acerto": 0.437,
-      "erro_absoluto_medio": 4.107
-    },
-    "desfalques_adversario": {
-      "total": 1866,
-      "acertos": 818,
-      "erros": 1048,
+      "total": 1877,
+      "acertos": 822,
+      "erros": 1055,
       "sem_limite": 0,
       "taxa_acerto": 0.438,
-      "erro_absoluto_medio": 4.083
+      "erro_absoluto_medio": 4.116
+    },
+    "desfalques_adversario": {
+      "total": 1882,
+      "acertos": 827,
+      "erros": 1055,
+      "sem_limite": 0,
+      "taxa_acerto": 0.439,
+      "erro_absoluto_medio": 4.092
     },
     "desfalque_rotacao_adversaria": {
-      "total": 1121,
-      "acertos": 475,
-      "erros": 646,
+      "total": 1129,
+      "acertos": 479,
+      "erros": 650,
       "sem_limite": 0,
       "taxa_acerto": 0.424,
-      "erro_absoluto_medio": 4.11
+      "erro_absoluto_medio": 4.119
     },
     "desfalque_rotacao_importante": {
-      "total": 1072,
-      "acertos": 476,
-      "erros": 596,
+      "total": 1080,
+      "acertos": 481,
+      "erros": 599,
       "sem_limite": 0,
-      "taxa_acerto": 0.444,
-      "erro_absoluto_medio": 4.227
+      "taxa_acerto": 0.445,
+      "erro_absoluto_medio": 4.232
     },
     "minutos_acima": {
-      "total": 254,
-      "acertos": 191,
-      "erros": 63,
+      "total": 256,
+      "acertos": 192,
+      "erros": 64,
       "sem_limite": 0,
-      "taxa_acerto": 0.752,
-      "erro_absoluto_medio": 5.487
+      "taxa_acerto": 0.75,
+      "erro_absoluto_medio": 5.461
     },
     "minutos_abaixo": {
-      "total": 320,
-      "acertos": 37,
-      "erros": 283,
+      "total": 324,
+      "acertos": 38,
+      "erros": 286,
       "sem_limite": 0,
-      "taxa_acerto": 0.116,
-      "erro_absoluto_medio": 4.485
+      "taxa_acerto": 0.117,
+      "erro_absoluto_medio": 4.523
     },
     "placar_elastico": {
       "total": 362,
