@@ -2,7 +2,7 @@ import { useEffect, useId, useMemo, useState } from 'react'
 import {
  Activity, CalendarDays,
  ChevronDown, CircleAlert, Clock3, History,
- Lightbulb, RefreshCw, Search, SlidersHorizontal,
+ Lightbulb, LockKeyhole, RefreshCw, Search, SlidersHorizontal,
  TrendingUp, Users, X
 } from 'lucide-react'
 import Radar from './Radar'
@@ -13,6 +13,7 @@ import MatchPlayers from './MatchPlayers'
 import LiveScore from './LiveScore'
 import { useLiveMatch } from './useLiveMatch'
 import Footer from './Footer'
+import Admin from './Admin'
 import RoundSchedule from './RoundSchedule'
 import HistoryView from './History'
 import Lineups from './Lineups'
@@ -36,7 +37,16 @@ interface MatchView {
  prediction: GamePrediction
  key: string
 }
-type View = 'games' | 'radar' | 'lineups' | 'history'
+type View = 'games' | 'radar' | 'lineups' | 'history' | 'admin'
+function initialView(): View {
+ const hash = window.location.hash
+ const callback = new URLSearchParams(window.location.search)
+ const returned = sessionStorage.getItem('bsk-admin-return') === '1' &&
+  (callback.has('code') || callback.has('error'))
+ if (returned) sessionStorage.removeItem('bsk-admin-return')
+ if (hash === '#admin' || returned) return 'admin'
+ return hash === '#historico' ? 'history' : hash === '#escalacoes' ? 'lineups' : 'games'
+}
 const links = [
  { label: 'Jogos da rodada', icon: CalendarDays, view: 'games' as View },
  { label: 'Radar', icon: TrendingUp, view: 'radar' as View },
@@ -162,7 +172,7 @@ export default function App() {
  const [loading, setLoading] = useState(true)
  const [today, setToday] = useState(nbaToday)
  const [revision, setRevision] = useState(0)
- const [view, setView] = useState<View>(() => window.location.hash === '#historico' ? 'history' : window.location.hash === '#escalacoes' ? 'lineups' : 'games')
+ const [view, setView] = useState<View>(initialView)
  const [search, setSearch] = useState('')
  const [onlyAbsences, setOnlyAbsences] = useState(false)
  useEffect(() => {
@@ -226,13 +236,18 @@ export default function App() {
       onClick={() => setView(l.view)}><l.icon size={16} aria-hidden="true"/>{l.view === 'games' ? 'Jogos' : l.label}</button>
     )}</nav>
     <div className="header-controls"><ThemeToggle/>
-    {view !== 'history' && <button type="button" className="refresh-btn header-refresh" aria-label="Atualizar dados"
+    <button type="button" className="refresh-btn" aria-label="Admin" title="Admin"
+     aria-current={view === 'admin' ? 'page' : undefined} onClick={() => setView('admin')}>
+     <LockKeyhole size={16} aria-hidden="true"/><span>Admin</span>
+    </button>
+    {view !== 'history' && view !== 'admin' && <button type="button" className="refresh-btn header-refresh" aria-label="Atualizar dados"
      onClick={() => { setLoading(true); setRevision(value => value + 1) }} disabled={loading}>
      <RefreshCw size={16} className={loading ? 'spin' : ''} aria-hidden="true"/><span>Atualizar</span>
     </button>}</div>
    </div>
   </header>
    <main className="content">
+    {view === 'admin' ? <><div className="page-heading"><h1>Admin</h1></div><Admin/></> : <>
     <div className="page-heading"><div><h1>{view === 'history' ? 'Histórico de projeções' : view === 'lineups' ? 'Escalações da rodada' : view === 'radar' ? 'Radar da rodada' : 'Jogos da rodada'}</h1><p>{view === 'history' ? 'Projeções registradas antes dos jogos e resultados.' : view === 'lineups' ? 'Titulares confirmados, quintetos projetados e desfalques por confronto.' : view === 'radar' ? 'Acima ou abaixo das linhas pré-jogo da rodada.' : 'Projeções baseadas nos dados da temporada 2026–27.'}</p></div></div>
     {view === 'history' ? <HistoryView/> : <>
     {error && <section className="notice error-notice"><CircleAlert size={20}/><div><b>{snapshot ? 'Falha ao atualizar os dados' : 'Dados indisponíveis'}</b><p>{error}</p></div></section>}
@@ -266,6 +281,7 @@ export default function App() {
         pick.game === JSON.stringify([match.game.horario_utc, match.game.casa.sigla, match.game.visitante.sigla]))}/>
       )}</div>}
      </>}
+    </>}
     </>}
     </>}
     <Footer/>

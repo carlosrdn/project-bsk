@@ -1,5 +1,5 @@
 import type { DataSnapshot } from './types'
-import evaluation from './evaluation/replay-2026-11-11.json'
+import type evaluationShape from './evaluation/replay-2026-11-11.json'
 
 const number = (value: number | null) => value == null ? '—' : value.toLocaleString('pt-BR', { maximumFractionDigits: 3 })
 const percent = (value: number) => (100 * value).toLocaleString('pt-BR', { maximumFractionDigits: 1 }) + '%'
@@ -15,10 +15,12 @@ function Results({ rows }: { rows: { label: string; model: string; baseline: str
   </table></div>
 }
 
-export default function Backtest({ snapshot }: { snapshot: DataSnapshot | null }) {
+export type BacktestReport = Pick<DataSnapshot, 'calibration' | 'calibrationReport'> & {
+  evaluation: typeof evaluationShape
+}
+
+export default function Backtest({ report: { evaluation, calibration, calibrationReport: report } }: { report: BacktestReport }) {
   const { games, team, players } = evaluation
-  const report = snapshot?.calibrationReport
-  const calibration = snapshot?.calibration
   return <div className="history-view">
     <section className="stat-tile">
       <h2>Calibração automática</h2>
