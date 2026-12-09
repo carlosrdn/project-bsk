@@ -44,12 +44,19 @@ vm.runInContext(script+"\nglobalThis.__history={LISTA,opcoesDoJogo};",contexto,
   {filename:"bsk.js",timeout:15000});
 assert.equal(contexto.__history.LISTA.length,dados.jogos.length,
  "Snapshot deve usar o mesmo radar que a página");
-assert(Array.isArray(contexto.__history.opcoesDoJogo(contexto.__history.LISTA[0])));
-// O mesmo analisar() usado na página deve preencher o registro da equipe.
-const teste=contexto.__history.LISTA[0];
-assert(Number.isFinite(teste.sc)&&Number.isFinite(teste.sv)&&Number.isFinite(teste.margem),
- "Projeções de pontos e margem devem existir antes da captura");
-assert(Math.abs((teste.sc-teste.sv)-teste.margem)<0.001,"Margem consistente");
+// A agenda pode estar vazia legitimamente em dias sem jogos; nesse caso,
+ // o motor não tem um confronto real para avaliar.
+if (contexto.__history.LISTA.length > 0) {
+  assert(Array.isArray(contexto.__history.opcoesDoJogo(contexto.__history.LISTA[0])));
+  // O mesmo analisar() usado na página deve preencher o registro da equipe.
+  const teste=contexto.__history.LISTA[0];
+  assert(Number.isFinite(teste.sc)&&Number.isFinite(teste.sv)&&Number.isFinite(teste.margem),
+   "Projeções de pontos e margem devem existir antes da captura");
+  assert(Math.abs((teste.sc-teste.sv)-teste.margem)<0.001,"Margem consistente");
+} else {
+  assert.deepEqual(contexto.__history.LISTA,[],
+   "Agenda vazia deve produzir histórico sem jogos, sem chamar opções de um jogo inexistente");
+}
 const collector=fs.readFileSync("historico_bsk.js","utf8");
 assert(collector.includes("home_points:arred(r.sc)")&&collector.includes("away_points:arred(r.sv)"),
  "Guardar pontos pré-jogo das duas equipes");
