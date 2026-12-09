@@ -3,7 +3,7 @@ name: Atualizar dados.js pela ESPN
 on:
   push:
     branches: [melhorias-modelo-nba]
-    paths: [atualizar_dados_espn.py, boletim_nba.py, gerar_dados.py, .github/workflows/dados-espn.yml]
+    paths: [atualizar_dados_espn.py, boletim_nba.py, gerar_dados.py, .github/workflows/dados-espn.yml, .gitignore]
   workflow_dispatch:
   schedule:
     # Repetição por hora para recuperar execuções atrasadas ou omitidas.
