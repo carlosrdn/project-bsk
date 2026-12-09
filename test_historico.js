@@ -54,7 +54,7 @@ if (contexto.__history.LISTA.length > 0) {
    "Projeções de pontos e margem devem existir antes da captura");
   assert(Math.abs((teste.sc-teste.sv)-teste.margem)<0.001,"Margem consistente");
 } else {
-  assert.deepEqual(contexto.__history.LISTA,[],
+  assert.equal(contexto.__history.LISTA.length,0,
    "Agenda vazia deve produzir histórico sem jogos, sem chamar opções de um jogo inexistente");
 }
 const collector=fs.readFileSync("historico_bsk.js","utf8");
