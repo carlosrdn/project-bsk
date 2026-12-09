@@ -112,15 +112,19 @@ function capturar({clock=now()}={}){
   console.log("Snapshot existente é imutável:",arquivo);
   return {captured:false,reason:"ja_existe"};
  }
- const analyzed=motor.LISTA.map(r=>Object.assign(r,{_opcoes:motor.opcoesDoJogo(r)}));
- const selecionadas=selecionarSinais(analyzed);
- const partidas=analyzed.filter(r=>{
+ const analisados=motor.LISTA.map(r=>Object.assign(r,{_opcoes:motor.opcoesDoJogo(r)}));
+ if(!analisados.length){
+  console.log("Sem jogos na agenda NBA em",day,"; nenhum snapshot de partidas é esperado.");
+  return {captured:false,reason:"sem_jogos"};
+ }
+ const selecionadas=selecionarSinais(analisados);
+ const partidas=analisados.filter(r=>{
   const inicio=new Date(r.j.horario_utc).getTime();
   return Number.isFinite(inicio)&&clock.getTime()<inicio-5*60*1000;
  });
  if(!partidas.length){
-  console.log("Nenhum jogo elegível: captura após o início não é permitida.");
-  return {captured:false,reason:"jogos_iniciados"};
+  throw Error("Captura perdida em "+day+": a agenda contém "+analisados.length+
+   " jogo(s), mas todos já começaram ou estão a menos de 5 minutos do início.");
  }
  const ids=new Set(partidas.map(r=>r.j.horario_utc+"|"+r.j.visitante.sigla+"|"+r.j.casa.sigla));
  const monitorados=new Map();
