@@ -144,6 +144,7 @@ def collect(day, cache):
     days = [start + timedelta(days=i) for i in range(max(0, (day - start).days))]
     # O calendário oficial da agenda evita requisições em datas sem jogos.
     calendar = league.get("calendar")
+    scheduled = None
     if isinstance(calendar, list) and calendar and all(isinstance(item, str) for item in calendar):
         scheduled = {utc(item).date() for item in calendar}
         days = [value for value in days if value in scheduled]
@@ -156,6 +157,8 @@ def collect(day, cache):
         games = list(pool.map(lambda event: read_game(event, cache), ordered))
     fixtures = [event for event in today["events"] if utc(event["date"]).astimezone(NBA_TZ).date() == day
                 and event["status"]["type"].get("name") not in ("STATUS_CANCELED", "STATUS_POSTPONED")]
+    if scheduled is not None and day in scheduled and not today["events"]:
+        raise ValueError(f"Agenda ESPN vazia em uma data listada no calendário oficial: {day}")
     return ordered, games, fixtures, year
 
 

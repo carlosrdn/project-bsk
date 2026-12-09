@@ -1,5 +1,7 @@
 import json
 import os
+import time
+from email.utils import parsedate_to_datetime
 from collections import defaultdict
 from datetime import datetime, timedelta, timezone
 from decimal import Decimal, InvalidOperation
@@ -20,15 +22,40 @@ params = dict(
 events = {}
 returned = 0
 def get_page():
-    request = Request("https://api.sportsgameodds.com/v2/events?" + urlencode(params),
+    for attempt in range(3):
+        req = Request("https://api.sportsgameodds.com/v2/events?" + urlencode(params),
                       headers={"x-api-key": key, "Accept": "application/json"})
-    try:
-        with urlopen(request, timeout=25) as response:
-            return json.load(response)
-    except HTTPError as error:
-        raise SystemExit(f"SportsGameOdds respondeu HTTP {error.code}.")
-    except (URLError, TimeoutError, ValueError):
-        raise SystemExit("Falha ao consultar ou interpretar SportsGameOdds.")
+        try:
+            with urlopen(req, timeout=25) as response:
+                return json.load(response)
+        except HTTPError as error:
+            retryable = error.code == 429 or 500 <= error.code <= 599
+            if not retryable or attempt == 2:
+                raise SystemExit(f"SportsGameOdds respondeu HTTP {error.code}.")
+            retry_after = error.headers.get("Retry-After")
+            delay = None
+            if retry_after:
+                try:
+                    delay = max(1, int(retry_after))
+                except ValueError:
+                    try:
+                        retry_at = parsedate_to_datetime(retry_after)
+                        delay = max(1, int((retry_at - datetime.now(timezone.utc)).total_seconds()))
+                    except (TypeError, ValueError, OverflowError):
+                        delay = None
+            if delay is None:
+                delay = min(30 * (2 ** attempt), 120)
+            if delay > 600:
+                raise SystemExit(f"SportsGameOdds pediu nova tentativa em {delay}s; consulta adiada.")
+            print(f"SportsGameOdds respondeu HTTP {error.code}; nova tentativa em {delay}s.")
+            time.sleep(delay)
+        except (URLError, TimeoutError, ValueError):
+            if attempt == 2:
+                raise SystemExit("Falha ao consultar ou interpretar SportsGameOdds.")
+            delay = min(30 * (2 ** attempt), 120)
+            print(f"Falha temporária em SportsGameOdds; nova tentativa em {delay}s.")
+            time.sleep(delay)
+    raise SystemExit("SportsGameOdds não respondeu após as tentativas.")
 
 complete = False
 for page in range(1, 2):
