@@ -1,0 +1,2545 @@
+{
+  "schema": 3,
+  "date": "2026-12-22",
+  "season": "2026-27",
+  "captured_at": "2026-12-22T09:03:30.860Z",
+  "model_hash": "67a2c86b3a6fbb9d",
+  "data_hash": "5c64a4ac927ba058",
+  "fidelity": "Seleção automática reproduz o ranking de projeções do radar com parâmetros padrão",
+  "notes": [
+    "Apenas projeções pré-jogo, sem valores de cotação.",
+    "Somente partidas ainda não iniciadas no momento da captura."
+  ],
+  "games": [
+    {
+      "start_utc": "2026-12-23T00:00:00Z",
+      "home": "WAS",
+      "away": "TOR",
+      "context": {
+        "home_absences": [
+          "Justin Champagnie",
+          "Tristan Vukcevic",
+          "Jamir Watkins"
+        ],
+        "away_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard",
+          "Trayce Jackson-Davis",
+          "Jaden Bradley"
+        ],
+        "home_key_rotation_absences": [],
+        "away_key_rotation_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard"
+        ],
+        "injuries_verified": true
+      },
+      "prediction": {
+        "home_points": 111.306,
+        "away_points": 111.449,
+        "total_points": 222.755,
+        "targets": {
+          "home_points": {
+            "direction": "acima_de",
+            "threshold": 111
+          },
+          "away_points": {
+            "direction": "acima_de",
+            "threshold": 111
+          },
+          "total_points": {
+            "direction": "acima_de",
+            "threshold": 222
+          }
+        },
+        "home_margin": -0.143,
+        "home_win_probability": 0.495,
+        "away_win_probability": 0.505,
+        "favorite": "TOR",
+        "pace": 99.795,
+        "home_injury_impact": 0.017,
+        "away_injury_impact": 2.414,
+        "model": "BSK analisar() · parâmetros padrão gravados antes da partida"
+      }
+    },
+    {
+      "start_utc": "2026-12-23T01:00:00Z",
+      "home": "OKC",
+      "away": "DET",
+      "context": {
+        "home_absences": [
+          "Ajay Mitchell",
+          "Chet Holmgren",
+          "Jalen Williams",
+          "Alex Caruso",
+          "Cason Wallace",
+          "Thomas Sorber"
+        ],
+        "away_absences": [
+          "Cade Cunningham",
+          "Jalen Duren",
+          "Taurean Prince",
+          "Isaac Jones",
+          "Ugonna Onyenso"
+        ],
+        "home_key_rotation_absences": [
+          "Ajay Mitchell",
+          "Chet Holmgren",
+          "Jalen Williams"
+        ],
+        "away_key_rotation_absences": [
+          "Cade Cunningham"
+        ],
+        "injuries_verified": true
+      },
+      "prediction": {
+        "home_points": 110.939,
+        "away_points": 108.841,
+        "total_points": 219.779,
+        "targets": {
+          "home_points": {
+            "direction": "acima_de",
+            "threshold": 110
+          },
+          "away_points": {
+            "direction": "acima_de",
+            "threshold": 108
+          },
+          "total_points": {
+            "direction": "acima_de",
+            "threshold": 219
+          }
+        },
+        "home_margin": 2.098,
+        "home_win_probability": 0.569,
+        "away_win_probability": 0.431,
+        "favorite": "OKC",
+        "pace": 99.75,
+        "home_injury_impact": 1.239,
+        "away_injury_impact": 1.538,
+        "model": "BSK analisar() · parâmetros padrão gravados antes da partida"
+      }
+    },
+    {
+      "start_utc": "2026-12-23T03:30:00Z",
+      "home": "GSW",
+      "away": "DAL",
+      "context": {
+        "home_absences": [
+          "Moses Moody",
+          "Jimmy Butler III",
+          "Kristaps Porzingis"
+        ],
+        "away_absences": [
+          "Kyrie Irving",
+          "P.J. Washington",
+          "Jett Howard",
+          "Dereck Lively II"
+        ],
+        "home_key_rotation_absences": [],
+        "away_key_rotation_absences": [
+          "Kyrie Irving",
+          "P.J. Washington"
+        ],
+        "injuries_verified": true
+      },
+      "prediction": {
+        "home_points": 114.111,
+        "away_points": 111.77,
+        "total_points": 225.881,
+        "targets": {
+          "home_points": {
+            "direction": "acima_de",
+            "threshold": 114
+          },
+          "away_points": {
+            "direction": "acima_de",
+            "threshold": 111
+          },
+          "total_points": {
+            "direction": "acima_de",
+            "threshold": 225
+          }
+        },
+        "home_margin": 2.341,
+        "home_win_probability": 0.577,
+        "away_win_probability": 0.423,
+        "favorite": "GSW",
+        "pace": 100.995,
+        "home_injury_impact": 0.42,
+        "away_injury_impact": 1.851,
+        "model": "BSK analisar() · parâmetros padrão gravados antes da partida"
+      }
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "2026-12-23T00:00:00Z|TOR|rj barrett|pts",
+      "jogo_utc": "2026-12-23T00:00:00Z",
+      "team": "TOR",
+      "opponent": "WAS",
+      "player": "RJ Barrett",
+      "market": "pts",
+      "classificacao": "principal",
+      "projection": 18.542,
+      "season_mean": 19.84,
+      "last5": 17,
+      "sigma": 5.843,
+      "sample": 19,
+      "score": 0.77248,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 18
+      },
+      "context": {
+        "expected_minutes": 32,
+        "team_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard",
+          "Trayce Jackson-Davis",
+          "Jaden Bradley"
+        ],
+        "opponent_absences": [
+          "Justin Champagnie",
+          "Tristan Vukcevic",
+          "Jamir Watkins"
+        ],
+        "team_key_rotation_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard"
+        ],
+        "opponent_key_rotation_absences": [],
+        "projected_blowout_risk": false,
+        "projected_margin": -0.14
+      },
+      "summary": "Projeção 18,5 · abaixo da média · oscilação histórica ±5,8"
+    },
+    {
+      "id": "2026-12-23T00:00:00Z|WAS|aj dybantsa|pts",
+      "jogo_utc": "2026-12-23T00:00:00Z",
+      "team": "WAS",
+      "opponent": "TOR",
+      "player": "AJ Dybantsa",
+      "market": "pts",
+      "classificacao": "principal",
+      "projection": 16.786,
+      "season_mean": 16.84,
+      "last5": 14.8,
+      "sigma": 5.085,
+      "sample": 25,
+      "score": 0.76808,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 16
+      },
+      "context": {
+        "expected_minutes": 34.8,
+        "team_absences": [
+          "Justin Champagnie",
+          "Tristan Vukcevic",
+          "Jamir Watkins"
+        ],
+        "opponent_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard",
+          "Trayce Jackson-Davis",
+          "Jaden Bradley"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": -0.14
+      },
+      "summary": "Projeção 16,8 · abaixo da média · oscilação histórica ±5,1"
+    },
+    {
+      "id": "2026-12-23T00:00:00Z|WAS|anthony davis|pts",
+      "jogo_utc": "2026-12-23T00:00:00Z",
+      "team": "WAS",
+      "opponent": "TOR",
+      "player": "Anthony Davis",
+      "market": "pts",
+      "classificacao": "principal",
+      "projection": 24.182,
+      "season_mean": 24.68,
+      "last5": 21.2,
+      "sigma": 8.343,
+      "sample": 25,
+      "score": 0.74735,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 24
+      },
+      "context": {
+        "expected_minutes": 34.2,
+        "team_absences": [
+          "Justin Champagnie",
+          "Tristan Vukcevic",
+          "Jamir Watkins"
+        ],
+        "opponent_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard",
+          "Trayce Jackson-Davis",
+          "Jaden Bradley"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": -0.14
+      },
+      "summary": "Projeção 24,2 · abaixo da média · oscilação histórica ±8,3"
+    },
+    {
+      "id": "2026-12-23T00:00:00Z|TOR|immanuel quickley|pts",
+      "jogo_utc": "2026-12-23T00:00:00Z",
+      "team": "TOR",
+      "opponent": "WAS",
+      "player": "Immanuel Quickley",
+      "market": "pts",
+      "classificacao": "principal",
+      "projection": 17.037,
+      "season_mean": 17.16,
+      "last5": 17.2,
+      "sigma": 5.896,
+      "sample": 25,
+      "score": 0.74428,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 17
+      },
+      "context": {
+        "expected_minutes": 32,
+        "team_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard",
+          "Trayce Jackson-Davis",
+          "Jaden Bradley"
+        ],
+        "opponent_absences": [
+          "Justin Champagnie",
+          "Tristan Vukcevic",
+          "Jamir Watkins"
+        ],
+        "team_key_rotation_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard"
+        ],
+        "opponent_key_rotation_absences": [],
+        "projected_blowout_risk": false,
+        "projected_margin": -0.14
+      },
+      "summary": "Projeção 17,0 · abaixo da média · oscilação histórica ±5,9"
+    },
+    {
+      "id": "2026-12-23T00:00:00Z|WAS|trae young|ast",
+      "jogo_utc": "2026-12-23T00:00:00Z",
+      "team": "WAS",
+      "opponent": "TOR",
+      "player": "Trae Young",
+      "market": "ast",
+      "classificacao": "monitoramento",
+      "projection": 8.881,
+      "season_mean": 8.93,
+      "last5": 8.2,
+      "sigma": 3.236,
+      "sample": 29,
+      "score": 0.73398,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 8
+      },
+      "context": {
+        "expected_minutes": 34.2,
+        "team_absences": [
+          "Justin Champagnie",
+          "Tristan Vukcevic",
+          "Jamir Watkins"
+        ],
+        "opponent_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard",
+          "Trayce Jackson-Davis",
+          "Jaden Bradley"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": -0.14
+      },
+      "summary": "Projeção 8,9 · em linha com a média · oscilação histórica ±3,2"
+    },
+    {
+      "id": "2026-12-23T00:00:00Z|WAS|kyshawn george|pts",
+      "jogo_utc": "2026-12-23T00:00:00Z",
+      "team": "WAS",
+      "opponent": "TOR",
+      "player": "Kyshawn George",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 15.77,
+      "season_mean": 17.1,
+      "last5": 12.4,
+      "sigma": 6.411,
+      "sample": 29,
+      "score": 0.72732,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 15
+      },
+      "context": {
+        "expected_minutes": 32,
+        "team_absences": [
+          "Justin Champagnie",
+          "Tristan Vukcevic",
+          "Jamir Watkins"
+        ],
+        "opponent_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard",
+          "Trayce Jackson-Davis",
+          "Jaden Bradley"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": -0.14
+      },
+      "summary": "Projeção 15,8 · abaixo da média · oscilação histórica ±6,4"
+    },
+    {
+      "id": "2026-12-23T00:00:00Z|WAS|alex sarr|reb",
+      "jogo_utc": "2026-12-23T00:00:00Z",
+      "team": "WAS",
+      "opponent": "TOR",
+      "player": "Alex Sarr",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 6.134,
+      "season_mean": 6.18,
+      "last5": 6,
+      "sigma": 2.833,
+      "sample": 28,
+      "score": 0.68564,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 6
+      },
+      "context": {
+        "expected_minutes": 26.6,
+        "team_absences": [
+          "Justin Champagnie",
+          "Tristan Vukcevic",
+          "Jamir Watkins"
+        ],
+        "opponent_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard",
+          "Trayce Jackson-Davis",
+          "Jaden Bradley"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": -0.14
+      },
+      "summary": "Projeção 6,1 · em linha com a média · oscilação histórica ±2,8"
+    },
+    {
+      "id": "2026-12-23T00:00:00Z|TOR|jakobe walter|reb",
+      "jogo_utc": "2026-12-23T00:00:00Z",
+      "team": "TOR",
+      "opponent": "WAS",
+      "player": "Ja'Kobe Walter",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 4.143,
+      "season_mean": 3.89,
+      "last5": 4.4,
+      "sigma": 1.842,
+      "sample": 28,
+      "score": 0.67861,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 4
+      },
+      "context": {
+        "expected_minutes": 32.8,
+        "team_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard",
+          "Trayce Jackson-Davis",
+          "Jaden Bradley"
+        ],
+        "opponent_absences": [
+          "Justin Champagnie",
+          "Tristan Vukcevic",
+          "Jamir Watkins"
+        ],
+        "team_key_rotation_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard"
+        ],
+        "opponent_key_rotation_absences": [],
+        "projected_blowout_risk": false,
+        "projected_margin": -0.14
+      },
+      "summary": "Projeção 4,1 · acima da média · oscilação histórica ±1,8"
+    },
+    {
+      "id": "2026-12-23T00:00:00Z|TOR|collin murrayboyles|pts",
+      "jogo_utc": "2026-12-23T00:00:00Z",
+      "team": "TOR",
+      "opponent": "WAS",
+      "player": "Collin Murray-Boyles",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 11.621,
+      "season_mean": 11.24,
+      "last5": 12.8,
+      "sigma": 5.522,
+      "sample": 21,
+      "score": 0.67058,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 11
+      },
+      "context": {
+        "expected_minutes": 24.6,
+        "team_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard",
+          "Trayce Jackson-Davis",
+          "Jaden Bradley"
+        ],
+        "opponent_absences": [
+          "Justin Champagnie",
+          "Tristan Vukcevic",
+          "Jamir Watkins"
+        ],
+        "team_key_rotation_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard"
+        ],
+        "opponent_key_rotation_absences": [],
+        "projected_blowout_risk": false,
+        "projected_margin": -0.14
+      },
+      "summary": "Projeção 11,6 · acima da média · oscilação histórica ±5,5"
+    },
+    {
+      "id": "2026-12-23T00:00:00Z|WAS|bilal coulibaly|reb",
+      "jogo_utc": "2026-12-23T00:00:00Z",
+      "team": "WAS",
+      "opponent": "TOR",
+      "player": "Bilal Coulibaly",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 2.978,
+      "season_mean": 3.61,
+      "last5": 2.4,
+      "sigma": 1.825,
+      "sample": 28,
+      "score": 0.66417,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 2
+      },
+      "context": {
+        "expected_minutes": 19,
+        "team_absences": [
+          "Justin Champagnie",
+          "Tristan Vukcevic",
+          "Jamir Watkins"
+        ],
+        "opponent_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard",
+          "Trayce Jackson-Davis",
+          "Jaden Bradley"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": -0.14
+      },
+      "summary": "Projeção 3,0 · abaixo da média · oscilação histórica ±1,8"
+    },
+    {
+      "id": "2026-12-23T00:00:00Z|TOR|jamison battle|pts",
+      "jogo_utc": "2026-12-23T00:00:00Z",
+      "team": "TOR",
+      "opponent": "WAS",
+      "player": "Jamison Battle",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 11.984,
+      "season_mean": 10.7,
+      "last5": 13.8,
+      "sigma": 5.424,
+      "sample": 23,
+      "score": 0.6636,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 11
+      },
+      "context": {
+        "expected_minutes": 23.2,
+        "team_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard",
+          "Trayce Jackson-Davis",
+          "Jaden Bradley"
+        ],
+        "opponent_absences": [
+          "Justin Champagnie",
+          "Tristan Vukcevic",
+          "Jamir Watkins"
+        ],
+        "team_key_rotation_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard"
+        ],
+        "opponent_key_rotation_absences": [],
+        "projected_blowout_risk": false,
+        "projected_margin": -0.14
+      },
+      "summary": "Projeção 12,0 · acima da média · oscilação histórica ±5,4"
+    },
+    {
+      "id": "2026-12-23T00:00:00Z|TOR|jamal shead|ast",
+      "jogo_utc": "2026-12-23T00:00:00Z",
+      "team": "TOR",
+      "opponent": "WAS",
+      "player": "Jamal Shead",
+      "market": "ast",
+      "classificacao": "monitoramento",
+      "projection": 5.616,
+      "season_mean": 6,
+      "last5": 4.8,
+      "sigma": 3.078,
+      "sample": 28,
+      "score": 0.66091,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 5
+      },
+      "context": {
+        "expected_minutes": 23.2,
+        "team_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard",
+          "Trayce Jackson-Davis",
+          "Jaden Bradley"
+        ],
+        "opponent_absences": [
+          "Justin Champagnie",
+          "Tristan Vukcevic",
+          "Jamir Watkins"
+        ],
+        "team_key_rotation_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard"
+        ],
+        "opponent_key_rotation_absences": [],
+        "projected_blowout_risk": false,
+        "projected_margin": -0.14
+      },
+      "summary": "Projeção 5,6 · abaixo da média · oscilação histórica ±3,1"
+    },
+    {
+      "id": "2026-12-23T00:00:00Z|TOR|allen graves|reb",
+      "jogo_utc": "2026-12-23T00:00:00Z",
+      "team": "TOR",
+      "opponent": "WAS",
+      "player": "Allen Graves",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 4.955,
+      "season_mean": 4.54,
+      "last5": 5.4,
+      "sigma": 2.559,
+      "sample": 24,
+      "score": 0.6395,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 4
+      },
+      "context": {
+        "expected_minutes": 23.4,
+        "team_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard",
+          "Trayce Jackson-Davis",
+          "Jaden Bradley"
+        ],
+        "opponent_absences": [
+          "Justin Champagnie",
+          "Tristan Vukcevic",
+          "Jamir Watkins"
+        ],
+        "team_key_rotation_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard"
+        ],
+        "opponent_key_rotation_absences": [],
+        "projected_blowout_risk": false,
+        "projected_margin": -0.14
+      },
+      "summary": "Projeção 5,0 · acima da média · oscilação histórica ±2,6"
+    },
+    {
+      "id": "2026-12-23T00:00:00Z|TOR|jakob poeltl|reb",
+      "jogo_utc": "2026-12-23T00:00:00Z",
+      "team": "TOR",
+      "opponent": "WAS",
+      "player": "Jakob Poeltl",
+      "market": "reb",
+      "classificacao": "observacao",
+      "projection": 7.091,
+      "season_mean": 7.46,
+      "last5": 6.4,
+      "sigma": 3.055,
+      "sample": 24,
+      "score": 0.53944,
+      "warnings": [
+        "Situação do jogador: Dúvida"
+      ],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 7
+      },
+      "context": {
+        "expected_minutes": 26,
+        "team_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard",
+          "Trayce Jackson-Davis",
+          "Jaden Bradley"
+        ],
+        "opponent_absences": [
+          "Justin Champagnie",
+          "Tristan Vukcevic",
+          "Jamir Watkins"
+        ],
+        "team_key_rotation_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard"
+        ],
+        "opponent_key_rotation_absences": [],
+        "projected_blowout_risk": false,
+        "projected_margin": -0.14
+      },
+      "summary": "Projeção 7,1 · abaixo da média · oscilação histórica ±3,1 · Atenção: Situação do jogador: Dúvida"
+    },
+    {
+      "id": "2026-12-23T00:00:00Z|WAS|bub carrington|tres",
+      "jogo_utc": "2026-12-23T00:00:00Z",
+      "team": "WAS",
+      "opponent": "TOR",
+      "player": "Bub Carrington",
+      "market": "tres",
+      "classificacao": "monitoramento",
+      "projection": 1.556,
+      "season_mean": 1.56,
+      "last5": 1.8,
+      "sigma": 1.299,
+      "sample": 16,
+      "score": 0.48499,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 1
+      },
+      "context": {
+        "expected_minutes": 16.6,
+        "team_absences": [
+          "Justin Champagnie",
+          "Tristan Vukcevic",
+          "Jamir Watkins"
+        ],
+        "opponent_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard",
+          "Trayce Jackson-Davis",
+          "Jaden Bradley"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": -0.14
+      },
+      "summary": "Projeção 1,6 · em linha com a média · oscilação histórica ±1,3"
+    },
+    {
+      "id": "2026-12-23T00:00:00Z|WAS|tre johnson|pts",
+      "jogo_utc": "2026-12-23T00:00:00Z",
+      "team": "WAS",
+      "opponent": "TOR",
+      "player": "Tre Johnson",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 8.47,
+      "season_mean": 9.5,
+      "last5": 7.6,
+      "sigma": 5.61,
+      "sample": 22,
+      "score": 0.45871,
+      "warnings": [
+        "Situação do jogador: Dúvida"
+      ],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 8
+      },
+      "context": {
+        "expected_minutes": 17.8,
+        "team_absences": [
+          "Justin Champagnie",
+          "Tristan Vukcevic",
+          "Jamir Watkins"
+        ],
+        "opponent_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard",
+          "Trayce Jackson-Davis",
+          "Jaden Bradley"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": -0.14
+      },
+      "summary": "Projeção 8,5 · abaixo da média · oscilação histórica ±5,6 · Atenção: Situação do jogador: Dúvida"
+    },
+    {
+      "id": "2026-12-23T00:00:00Z|WAS|deandre ayton|reb",
+      "jogo_utc": "2026-12-23T00:00:00Z",
+      "team": "WAS",
+      "opponent": "TOR",
+      "player": "Deandre Ayton",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 7.503,
+      "season_mean": 6.27,
+      "last5": 8.6,
+      "sigma": 2.865,
+      "sample": 11,
+      "score": 0.24946,
+      "warnings": [
+        "Histórico ainda curto"
+      ],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 7
+      },
+      "context": {
+        "expected_minutes": 20.2,
+        "team_absences": [
+          "Justin Champagnie",
+          "Tristan Vukcevic",
+          "Jamir Watkins"
+        ],
+        "opponent_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard",
+          "Trayce Jackson-Davis",
+          "Jaden Bradley"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": -0.14
+      },
+      "summary": "Projeção 7,5 · acima da média · oscilação histórica ±2,9 · Atenção: Histórico ainda curto"
+    },
+    {
+      "id": "2026-12-23T01:00:00Z|OKC|shai gilgeousalexander|pts",
+      "jogo_utc": "2026-12-23T01:00:00Z",
+      "team": "OKC",
+      "opponent": "DET",
+      "player": "Shai Gilgeous-Alexander",
+      "market": "pts",
+      "classificacao": "principal",
+      "projection": 29.269,
+      "season_mean": 30.85,
+      "last5": 27.6,
+      "sigma": 7.484,
+      "sample": 27,
+      "score": 0.80477,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 29
+      },
+      "context": {
+        "expected_minutes": 34.4,
+        "team_absences": [
+          "Ajay Mitchell",
+          "Chet Holmgren",
+          "Jalen Williams",
+          "Alex Caruso",
+          "Cason Wallace",
+          "Thomas Sorber"
+        ],
+        "opponent_absences": [
+          "Cade Cunningham",
+          "Jalen Duren",
+          "Taurean Prince",
+          "Isaac Jones",
+          "Ugonna Onyenso"
+        ],
+        "team_key_rotation_absences": [
+          "Ajay Mitchell",
+          "Chet Holmgren",
+          "Jalen Williams"
+        ],
+        "opponent_key_rotation_absences": [
+          "Cade Cunningham"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 2.1
+      },
+      "summary": "Projeção 29,3 · abaixo da média · oscilação histórica ±7,5"
+    },
+    {
+      "id": "2026-12-23T01:00:00Z|DET|ausar thompson|pts",
+      "jogo_utc": "2026-12-23T01:00:00Z",
+      "team": "DET",
+      "opponent": "OKC",
+      "player": "Ausar Thompson",
+      "market": "pts",
+      "classificacao": "principal",
+      "projection": 11.686,
+      "season_mean": 11.44,
+      "last5": 12.6,
+      "sigma": 3.813,
+      "sample": 27,
+      "score": 0.74999,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 11
+      },
+      "context": {
+        "expected_minutes": 30.2,
+        "team_absences": [
+          "Cade Cunningham",
+          "Jalen Duren",
+          "Taurean Prince",
+          "Isaac Jones",
+          "Ugonna Onyenso"
+        ],
+        "opponent_absences": [
+          "Ajay Mitchell",
+          "Chet Holmgren",
+          "Jalen Williams",
+          "Alex Caruso",
+          "Cason Wallace",
+          "Thomas Sorber"
+        ],
+        "team_key_rotation_absences": [
+          "Cade Cunningham"
+        ],
+        "opponent_key_rotation_absences": [
+          "Ajay Mitchell",
+          "Chet Holmgren",
+          "Jalen Williams"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 2.1
+      },
+      "summary": "Projeção 11,7 · acima da média · oscilação histórica ±3,8"
+    },
+    {
+      "id": "2026-12-23T01:00:00Z|OKC|isaiah hartenstein|reb",
+      "jogo_utc": "2026-12-23T01:00:00Z",
+      "team": "OKC",
+      "opponent": "DET",
+      "player": "Isaiah Hartenstein",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 11.525,
+      "season_mean": 11.08,
+      "last5": 11.4,
+      "sigma": 3.909,
+      "sample": 26,
+      "score": 0.73921,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 11
+      },
+      "context": {
+        "expected_minutes": 29,
+        "team_absences": [
+          "Ajay Mitchell",
+          "Chet Holmgren",
+          "Jalen Williams",
+          "Alex Caruso",
+          "Cason Wallace",
+          "Thomas Sorber"
+        ],
+        "opponent_absences": [
+          "Cade Cunningham",
+          "Jalen Duren",
+          "Taurean Prince",
+          "Isaac Jones",
+          "Ugonna Onyenso"
+        ],
+        "team_key_rotation_absences": [
+          "Ajay Mitchell",
+          "Chet Holmgren",
+          "Jalen Williams"
+        ],
+        "opponent_key_rotation_absences": [
+          "Cade Cunningham"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 2.1
+      },
+      "summary": "Projeção 11,5 · acima da média · oscilação histórica ±3,9"
+    },
+    {
+      "id": "2026-12-23T01:00:00Z|DET|duncan robinson|pts",
+      "jogo_utc": "2026-12-23T01:00:00Z",
+      "team": "DET",
+      "opponent": "OKC",
+      "player": "Duncan Robinson",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 15.153,
+      "season_mean": 15.38,
+      "last5": 14.2,
+      "sigma": 5.441,
+      "sample": 21,
+      "score": 0.73866,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 15
+      },
+      "context": {
+        "expected_minutes": 31.4,
+        "team_absences": [
+          "Cade Cunningham",
+          "Jalen Duren",
+          "Taurean Prince",
+          "Isaac Jones",
+          "Ugonna Onyenso"
+        ],
+        "opponent_absences": [
+          "Ajay Mitchell",
+          "Chet Holmgren",
+          "Jalen Williams",
+          "Alex Caruso",
+          "Cason Wallace",
+          "Thomas Sorber"
+        ],
+        "team_key_rotation_absences": [
+          "Cade Cunningham"
+        ],
+        "opponent_key_rotation_absences": [
+          "Ajay Mitchell",
+          "Chet Holmgren",
+          "Jalen Williams"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 2.1
+      },
+      "summary": "Projeção 15,2 · abaixo da média · oscilação histórica ±5,4"
+    },
+    {
+      "id": "2026-12-23T01:00:00Z|DET|paul reed|reb",
+      "jogo_utc": "2026-12-23T01:00:00Z",
+      "team": "DET",
+      "opponent": "OKC",
+      "player": "Paul Reed",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 5.749,
+      "season_mean": 6.77,
+      "last5": 4.8,
+      "sigma": 2.589,
+      "sample": 22,
+      "score": 0.72335,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 5
+      },
+      "context": {
+        "expected_minutes": 21.2,
+        "team_absences": [
+          "Cade Cunningham",
+          "Jalen Duren",
+          "Taurean Prince",
+          "Isaac Jones",
+          "Ugonna Onyenso"
+        ],
+        "opponent_absences": [
+          "Ajay Mitchell",
+          "Chet Holmgren",
+          "Jalen Williams",
+          "Alex Caruso",
+          "Cason Wallace",
+          "Thomas Sorber"
+        ],
+        "team_key_rotation_absences": [
+          "Cade Cunningham"
+        ],
+        "opponent_key_rotation_absences": [
+          "Ajay Mitchell",
+          "Chet Holmgren",
+          "Jalen Williams"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 2.1
+      },
+      "summary": "Projeção 5,7 · abaixo da média · oscilação histórica ±2,6"
+    },
+    {
+      "id": "2026-12-23T01:00:00Z|OKC|jared mccain|pts",
+      "jogo_utc": "2026-12-23T01:00:00Z",
+      "team": "OKC",
+      "opponent": "DET",
+      "player": "Jared McCain",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 17.032,
+      "season_mean": 15.29,
+      "last5": 20.2,
+      "sigma": 6.152,
+      "sample": 28,
+      "score": 0.71309,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 17
+      },
+      "context": {
+        "expected_minutes": 30.8,
+        "team_absences": [
+          "Ajay Mitchell",
+          "Chet Holmgren",
+          "Jalen Williams",
+          "Alex Caruso",
+          "Cason Wallace",
+          "Thomas Sorber"
+        ],
+        "opponent_absences": [
+          "Cade Cunningham",
+          "Jalen Duren",
+          "Taurean Prince",
+          "Isaac Jones",
+          "Ugonna Onyenso"
+        ],
+        "team_key_rotation_absences": [
+          "Ajay Mitchell",
+          "Chet Holmgren",
+          "Jalen Williams"
+        ],
+        "opponent_key_rotation_absences": [
+          "Cade Cunningham"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 2.1
+      },
+      "summary": "Projeção 17,0 · acima da média · oscilação histórica ±6,2"
+    },
+    {
+      "id": "2026-12-23T01:00:00Z|OKC|kenrich williams|pts",
+      "jogo_utc": "2026-12-23T01:00:00Z",
+      "team": "OKC",
+      "opponent": "DET",
+      "player": "Kenrich Williams",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 9.55,
+      "season_mean": 9.36,
+      "last5": 9.2,
+      "sigma": 3.832,
+      "sample": 25,
+      "score": 0.70953,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 9
+      },
+      "context": {
+        "expected_minutes": 27.2,
+        "team_absences": [
+          "Ajay Mitchell",
+          "Chet Holmgren",
+          "Jalen Williams",
+          "Alex Caruso",
+          "Cason Wallace",
+          "Thomas Sorber"
+        ],
+        "opponent_absences": [
+          "Cade Cunningham",
+          "Jalen Duren",
+          "Taurean Prince",
+          "Isaac Jones",
+          "Ugonna Onyenso"
+        ],
+        "team_key_rotation_absences": [
+          "Ajay Mitchell",
+          "Chet Holmgren",
+          "Jalen Williams"
+        ],
+        "opponent_key_rotation_absences": [
+          "Cade Cunningham"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 2.1
+      },
+      "summary": "Projeção 9,6 · acima da média · oscilação histórica ±3,8"
+    },
+    {
+      "id": "2026-12-23T01:00:00Z|OKC|aday mara|pts",
+      "jogo_utc": "2026-12-23T01:00:00Z",
+      "team": "OKC",
+      "opponent": "DET",
+      "player": "Aday Mara",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 12.302,
+      "season_mean": 10.96,
+      "last5": 13.2,
+      "sigma": 5.083,
+      "sample": 23,
+      "score": 0.68316,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 12
+      },
+      "context": {
+        "expected_minutes": 28,
+        "team_absences": [
+          "Ajay Mitchell",
+          "Chet Holmgren",
+          "Jalen Williams",
+          "Alex Caruso",
+          "Cason Wallace",
+          "Thomas Sorber"
+        ],
+        "opponent_absences": [
+          "Cade Cunningham",
+          "Jalen Duren",
+          "Taurean Prince",
+          "Isaac Jones",
+          "Ugonna Onyenso"
+        ],
+        "team_key_rotation_absences": [
+          "Ajay Mitchell",
+          "Chet Holmgren",
+          "Jalen Williams"
+        ],
+        "opponent_key_rotation_absences": [
+          "Cade Cunningham"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 2.1
+      },
+      "summary": "Projeção 12,3 · acima da média · oscilação histórica ±5,1"
+    },
+    {
+      "id": "2026-12-23T01:00:00Z|DET|daniss jenkins|pts",
+      "jogo_utc": "2026-12-23T01:00:00Z",
+      "team": "DET",
+      "opponent": "OKC",
+      "player": "Daniss Jenkins",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 16.677,
+      "season_mean": 15.29,
+      "last5": 19.2,
+      "sigma": 7.135,
+      "sample": 28,
+      "score": 0.68182,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 16
+      },
+      "context": {
+        "expected_minutes": 33.2,
+        "team_absences": [
+          "Cade Cunningham",
+          "Jalen Duren",
+          "Taurean Prince",
+          "Isaac Jones",
+          "Ugonna Onyenso"
+        ],
+        "opponent_absences": [
+          "Ajay Mitchell",
+          "Chet Holmgren",
+          "Jalen Williams",
+          "Alex Caruso",
+          "Cason Wallace",
+          "Thomas Sorber"
+        ],
+        "team_key_rotation_absences": [
+          "Cade Cunningham"
+        ],
+        "opponent_key_rotation_absences": [
+          "Ajay Mitchell",
+          "Chet Holmgren",
+          "Jalen Williams"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 2.1
+      },
+      "summary": "Projeção 16,7 · acima da média · oscilação histórica ±7,1"
+    },
+    {
+      "id": "2026-12-23T01:00:00Z|DET|kevin huerter|pts",
+      "jogo_utc": "2026-12-23T01:00:00Z",
+      "team": "DET",
+      "opponent": "OKC",
+      "player": "Kevin Huerter",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 10.366,
+      "season_mean": 10.22,
+      "last5": 12,
+      "sigma": 5.108,
+      "sample": 27,
+      "score": 0.66675,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 10
+      },
+      "context": {
+        "expected_minutes": 25.8,
+        "team_absences": [
+          "Cade Cunningham",
+          "Jalen Duren",
+          "Taurean Prince",
+          "Isaac Jones",
+          "Ugonna Onyenso"
+        ],
+        "opponent_absences": [
+          "Ajay Mitchell",
+          "Chet Holmgren",
+          "Jalen Williams",
+          "Alex Caruso",
+          "Cason Wallace",
+          "Thomas Sorber"
+        ],
+        "team_key_rotation_absences": [
+          "Cade Cunningham"
+        ],
+        "opponent_key_rotation_absences": [
+          "Ajay Mitchell",
+          "Chet Holmgren",
+          "Jalen Williams"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 2.1
+      },
+      "summary": "Projeção 10,4 · acima da média · oscilação histórica ±5,1"
+    },
+    {
+      "id": "2026-12-23T01:00:00Z|OKC|bennett stirtz|pts",
+      "jogo_utc": "2026-12-23T01:00:00Z",
+      "team": "OKC",
+      "opponent": "DET",
+      "player": "Bennett Stirtz",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 10.511,
+      "season_mean": 9.67,
+      "last5": 11.4,
+      "sigma": 4.934,
+      "sample": 24,
+      "score": 0.66214,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 10
+      },
+      "context": {
+        "expected_minutes": 25.2,
+        "team_absences": [
+          "Ajay Mitchell",
+          "Chet Holmgren",
+          "Jalen Williams",
+          "Alex Caruso",
+          "Cason Wallace",
+          "Thomas Sorber"
+        ],
+        "opponent_absences": [
+          "Cade Cunningham",
+          "Jalen Duren",
+          "Taurean Prince",
+          "Isaac Jones",
+          "Ugonna Onyenso"
+        ],
+        "team_key_rotation_absences": [
+          "Ajay Mitchell",
+          "Chet Holmgren",
+          "Jalen Williams"
+        ],
+        "opponent_key_rotation_absences": [
+          "Cade Cunningham"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 2.1
+      },
+      "summary": "Projeção 10,5 · acima da média · oscilação histórica ±4,9"
+    },
+    {
+      "id": "2026-12-23T01:00:00Z|DET|ronald holland|reb",
+      "jogo_utc": "2026-12-23T01:00:00Z",
+      "team": "DET",
+      "opponent": "OKC",
+      "player": "Ronald Holland II",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 3.65,
+      "season_mean": 3.65,
+      "last5": 3.4,
+      "sigma": 1.923,
+      "sample": 23,
+      "score": 0.65497,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 3
+      },
+      "context": {
+        "expected_minutes": 18,
+        "team_absences": [
+          "Cade Cunningham",
+          "Jalen Duren",
+          "Taurean Prince",
+          "Isaac Jones",
+          "Ugonna Onyenso"
+        ],
+        "opponent_absences": [
+          "Ajay Mitchell",
+          "Chet Holmgren",
+          "Jalen Williams",
+          "Alex Caruso",
+          "Cason Wallace",
+          "Thomas Sorber"
+        ],
+        "team_key_rotation_absences": [
+          "Cade Cunningham"
+        ],
+        "opponent_key_rotation_absences": [
+          "Ajay Mitchell",
+          "Chet Holmgren",
+          "Jalen Williams"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 2.1
+      },
+      "summary": "Projeção 3,6 · em linha com a média · oscilação histórica ±1,9"
+    },
+    {
+      "id": "2026-12-23T01:00:00Z|DET|john collins|pts",
+      "jogo_utc": "2026-12-23T01:00:00Z",
+      "team": "DET",
+      "opponent": "OKC",
+      "player": "John Collins",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 13.35,
+      "season_mean": 12.5,
+      "last5": 14.2,
+      "sigma": 6.882,
+      "sample": 28,
+      "score": 0.64494,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 13
+      },
+      "context": {
+        "expected_minutes": 28.2,
+        "team_absences": [
+          "Cade Cunningham",
+          "Jalen Duren",
+          "Taurean Prince",
+          "Isaac Jones",
+          "Ugonna Onyenso"
+        ],
+        "opponent_absences": [
+          "Ajay Mitchell",
+          "Chet Holmgren",
+          "Jalen Williams",
+          "Alex Caruso",
+          "Cason Wallace",
+          "Thomas Sorber"
+        ],
+        "team_key_rotation_absences": [
+          "Cade Cunningham"
+        ],
+        "opponent_key_rotation_absences": [
+          "Ajay Mitchell",
+          "Chet Holmgren",
+          "Jalen Williams"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 2.1
+      },
+      "summary": "Projeção 13,3 · acima da média · oscilação histórica ±6,9"
+    },
+    {
+      "id": "2026-12-23T01:00:00Z|DET|isaiah joe|pts",
+      "jogo_utc": "2026-12-23T01:00:00Z",
+      "team": "DET",
+      "opponent": "OKC",
+      "player": "Isaiah Joe",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 13.774,
+      "season_mean": 14.38,
+      "last5": 10.2,
+      "sigma": 5.593,
+      "sample": 16,
+      "score": 0.63999,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 13
+      },
+      "context": {
+        "expected_minutes": 31.2,
+        "team_absences": [
+          "Cade Cunningham",
+          "Jalen Duren",
+          "Taurean Prince",
+          "Isaac Jones",
+          "Ugonna Onyenso"
+        ],
+        "opponent_absences": [
+          "Ajay Mitchell",
+          "Chet Holmgren",
+          "Jalen Williams",
+          "Alex Caruso",
+          "Cason Wallace",
+          "Thomas Sorber"
+        ],
+        "team_key_rotation_absences": [
+          "Cade Cunningham"
+        ],
+        "opponent_key_rotation_absences": [
+          "Ajay Mitchell",
+          "Chet Holmgren",
+          "Jalen Williams"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 2.1
+      },
+      "summary": "Projeção 13,8 · abaixo da média · oscilação histórica ±5,6"
+    },
+    {
+      "id": "2026-12-23T01:00:00Z|OKC|micah peavy|reb",
+      "jogo_utc": "2026-12-23T01:00:00Z",
+      "team": "OKC",
+      "opponent": "DET",
+      "player": "Micah Peavy",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 4.633,
+      "season_mean": 4.36,
+      "last5": 5,
+      "sigma": 2.445,
+      "sample": 14,
+      "score": 0.49833,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 4
+      },
+      "context": {
+        "expected_minutes": 21,
+        "team_absences": [
+          "Ajay Mitchell",
+          "Chet Holmgren",
+          "Jalen Williams",
+          "Alex Caruso",
+          "Cason Wallace",
+          "Thomas Sorber"
+        ],
+        "opponent_absences": [
+          "Cade Cunningham",
+          "Jalen Duren",
+          "Taurean Prince",
+          "Isaac Jones",
+          "Ugonna Onyenso"
+        ],
+        "team_key_rotation_absences": [
+          "Ajay Mitchell",
+          "Chet Holmgren",
+          "Jalen Williams"
+        ],
+        "opponent_key_rotation_absences": [
+          "Cade Cunningham"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 2.1
+      },
+      "summary": "Projeção 4,6 · acima da média · oscilação histórica ±2,4"
+    },
+    {
+      "id": "2026-12-23T01:00:00Z|DET|ebuka okorie|pts",
+      "jogo_utc": "2026-12-23T01:00:00Z",
+      "team": "DET",
+      "opponent": "OKC",
+      "player": "Ebuka Okorie",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 9.028,
+      "season_mean": 9,
+      "last5": 9.8,
+      "sigma": 4.01,
+      "sample": 6,
+      "score": 0.06058,
+      "warnings": [
+        "Amostra pequena (6 jogos)"
+      ],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 9
+      },
+      "context": {
+        "expected_minutes": 15.4,
+        "team_absences": [
+          "Cade Cunningham",
+          "Jalen Duren",
+          "Taurean Prince",
+          "Isaac Jones",
+          "Ugonna Onyenso"
+        ],
+        "opponent_absences": [
+          "Ajay Mitchell",
+          "Chet Holmgren",
+          "Jalen Williams",
+          "Alex Caruso",
+          "Cason Wallace",
+          "Thomas Sorber"
+        ],
+        "team_key_rotation_absences": [
+          "Cade Cunningham"
+        ],
+        "opponent_key_rotation_absences": [
+          "Ajay Mitchell",
+          "Chet Holmgren",
+          "Jalen Williams"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 2.1
+      },
+      "summary": "Projeção 9,0 · em linha com a média · oscilação histórica ±4,0 · Atenção: Amostra pequena (6 jogos)"
+    },
+    {
+      "id": "2026-12-23T01:00:00Z|OKC|jaylin williams|reb",
+      "jogo_utc": "2026-12-23T01:00:00Z",
+      "team": "OKC",
+      "opponent": "DET",
+      "player": "Jaylin Williams",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 4.39,
+      "season_mean": 4.7,
+      "last5": 4.4,
+      "sigma": 2.01,
+      "sample": 10,
+      "score": 0.04915,
+      "warnings": [
+        "Situação do jogador: Dúvida",
+        "Histórico ainda curto"
+      ],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 4
+      },
+      "context": {
+        "expected_minutes": 17.8,
+        "team_absences": [
+          "Ajay Mitchell",
+          "Chet Holmgren",
+          "Jalen Williams",
+          "Alex Caruso",
+          "Cason Wallace",
+          "Thomas Sorber"
+        ],
+        "opponent_absences": [
+          "Cade Cunningham",
+          "Jalen Duren",
+          "Taurean Prince",
+          "Isaac Jones",
+          "Ugonna Onyenso"
+        ],
+        "team_key_rotation_absences": [
+          "Ajay Mitchell",
+          "Chet Holmgren",
+          "Jalen Williams"
+        ],
+        "opponent_key_rotation_absences": [
+          "Cade Cunningham"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 2.1
+      },
+      "summary": "Projeção 4,4 · abaixo da média · oscilação histórica ±2,0 · Atenção: Situação do jogador: Dúvida; Histórico ainda curto"
+    },
+    {
+      "id": "2026-12-23T03:30:00Z|DAL|cooper flagg|pts",
+      "jogo_utc": "2026-12-23T03:30:00Z",
+      "team": "DAL",
+      "opponent": "GSW",
+      "player": "Cooper Flagg",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 28.911,
+      "season_mean": 26.62,
+      "last5": 32.4,
+      "sigma": 9.25,
+      "sample": 26,
+      "score": 0.74212,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 28
+      },
+      "context": {
+        "expected_minutes": 37.6,
+        "team_absences": [
+          "Kyrie Irving",
+          "P.J. Washington",
+          "Jett Howard",
+          "Dereck Lively II"
+        ],
+        "opponent_absences": [
+          "Moses Moody",
+          "Jimmy Butler III",
+          "Kristaps Porzingis"
+        ],
+        "team_key_rotation_absences": [
+          "Kyrie Irving",
+          "P.J. Washington"
+        ],
+        "opponent_key_rotation_absences": [],
+        "projected_blowout_risk": false,
+        "projected_margin": 2.34
+      },
+      "summary": "Projeção 28,9 · acima da média · oscilação histórica ±9,3"
+    },
+    {
+      "id": "2026-12-23T03:30:00Z|GSW|brandin podziemski|pts",
+      "jogo_utc": "2026-12-23T03:30:00Z",
+      "team": "GSW",
+      "opponent": "DAL",
+      "player": "Brandin Podziemski",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 16.942,
+      "season_mean": 16.58,
+      "last5": 16.6,
+      "sigma": 5.927,
+      "sample": 26,
+      "score": 0.73667,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 16
+      },
+      "context": {
+        "expected_minutes": 33.8,
+        "team_absences": [
+          "Moses Moody",
+          "Jimmy Butler III",
+          "Kristaps Porzingis"
+        ],
+        "opponent_absences": [
+          "Kyrie Irving",
+          "P.J. Washington",
+          "Jett Howard",
+          "Dereck Lively II"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Kyrie Irving",
+          "P.J. Washington"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 2.34
+      },
+      "summary": "Projeção 16,9 · acima da média · oscilação histórica ±5,9"
+    },
+    {
+      "id": "2026-12-23T03:30:00Z|GSW|yaxel lendeborg|reb",
+      "jogo_utc": "2026-12-23T03:30:00Z",
+      "team": "GSW",
+      "opponent": "DAL",
+      "player": "Yaxel Lendeborg",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 6.764,
+      "season_mean": 7.21,
+      "last5": 5.6,
+      "sigma": 2.726,
+      "sample": 28,
+      "score": 0.72565,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 6
+      },
+      "context": {
+        "expected_minutes": 32.2,
+        "team_absences": [
+          "Moses Moody",
+          "Jimmy Butler III",
+          "Kristaps Porzingis"
+        ],
+        "opponent_absences": [
+          "Kyrie Irving",
+          "P.J. Washington",
+          "Jett Howard",
+          "Dereck Lively II"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Kyrie Irving",
+          "P.J. Washington"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 2.34
+      },
+      "summary": "Projeção 6,8 · abaixo da média · oscilação histórica ±2,7"
+    },
+    {
+      "id": "2026-12-23T03:30:00Z|GSW|charles bassey|pts",
+      "jogo_utc": "2026-12-23T03:30:00Z",
+      "team": "GSW",
+      "opponent": "DAL",
+      "player": "Charles Bassey",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 10.44,
+      "season_mean": 10.55,
+      "last5": 8.4,
+      "sigma": 4.156,
+      "sample": 22,
+      "score": 0.71741,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 10
+      },
+      "context": {
+        "expected_minutes": 22.2,
+        "team_absences": [
+          "Moses Moody",
+          "Jimmy Butler III",
+          "Kristaps Porzingis"
+        ],
+        "opponent_absences": [
+          "Kyrie Irving",
+          "P.J. Washington",
+          "Jett Howard",
+          "Dereck Lively II"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Kyrie Irving",
+          "P.J. Washington"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 2.34
+      },
+      "summary": "Projeção 10,4 · abaixo da média · oscilação histórica ±4,2"
+    },
+    {
+      "id": "2026-12-23T03:30:00Z|GSW|brandon williams|pts",
+      "jogo_utc": "2026-12-23T03:30:00Z",
+      "team": "GSW",
+      "opponent": "DAL",
+      "player": "Brandon Williams",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 11.606,
+      "season_mean": 11.74,
+      "last5": 11.6,
+      "sigma": 4.759,
+      "sample": 19,
+      "score": 0.71155,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 11
+      },
+      "context": {
+        "expected_minutes": 16.4,
+        "team_absences": [
+          "Moses Moody",
+          "Jimmy Butler III",
+          "Kristaps Porzingis"
+        ],
+        "opponent_absences": [
+          "Kyrie Irving",
+          "P.J. Washington",
+          "Jett Howard",
+          "Dereck Lively II"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Kyrie Irving",
+          "P.J. Washington"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 2.34
+      },
+      "summary": "Projeção 11,6 · abaixo da média · oscilação histórica ±4,8"
+    },
+    {
+      "id": "2026-12-23T03:30:00Z|DAL|zaccharie risacher|reb",
+      "jogo_utc": "2026-12-23T03:30:00Z",
+      "team": "DAL",
+      "opponent": "GSW",
+      "player": "Zaccharie Risacher",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 3.973,
+      "season_mean": 4.41,
+      "last5": 2.8,
+      "sigma": 2.042,
+      "sample": 27,
+      "score": 0.68351,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 3
+      },
+      "context": {
+        "expected_minutes": 24.8,
+        "team_absences": [
+          "Kyrie Irving",
+          "P.J. Washington",
+          "Jett Howard",
+          "Dereck Lively II"
+        ],
+        "opponent_absences": [
+          "Moses Moody",
+          "Jimmy Butler III",
+          "Kristaps Porzingis"
+        ],
+        "team_key_rotation_absences": [
+          "Kyrie Irving",
+          "P.J. Washington"
+        ],
+        "opponent_key_rotation_absences": [],
+        "projected_blowout_risk": false,
+        "projected_margin": 2.34
+      },
+      "summary": "Projeção 4,0 · abaixo da média · oscilação histórica ±2,0"
+    },
+    {
+      "id": "2026-12-23T03:30:00Z|DAL|daniel gafford|reb",
+      "jogo_utc": "2026-12-23T03:30:00Z",
+      "team": "DAL",
+      "opponent": "GSW",
+      "player": "Daniel Gafford",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 7.139,
+      "season_mean": 6.11,
+      "last5": 8,
+      "sigma": 3.047,
+      "sample": 27,
+      "score": 0.66722,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 7
+      },
+      "context": {
+        "expected_minutes": 27.4,
+        "team_absences": [
+          "Kyrie Irving",
+          "P.J. Washington",
+          "Jett Howard",
+          "Dereck Lively II"
+        ],
+        "opponent_absences": [
+          "Moses Moody",
+          "Jimmy Butler III",
+          "Kristaps Porzingis"
+        ],
+        "team_key_rotation_absences": [
+          "Kyrie Irving",
+          "P.J. Washington"
+        ],
+        "opponent_key_rotation_absences": [],
+        "projected_blowout_risk": false,
+        "projected_margin": 2.34
+      },
+      "summary": "Projeção 7,1 · acima da média · oscilação histórica ±3,0"
+    },
+    {
+      "id": "2026-12-23T03:30:00Z|DAL|caleb martin|reb",
+      "jogo_utc": "2026-12-23T03:30:00Z",
+      "team": "DAL",
+      "opponent": "GSW",
+      "player": "Caleb Martin",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 3.591,
+      "season_mean": 3.58,
+      "last5": 3,
+      "sigma": 1.806,
+      "sample": 19,
+      "score": 0.66465,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 3
+      },
+      "context": {
+        "expected_minutes": 26.4,
+        "team_absences": [
+          "Kyrie Irving",
+          "P.J. Washington",
+          "Jett Howard",
+          "Dereck Lively II"
+        ],
+        "opponent_absences": [
+          "Moses Moody",
+          "Jimmy Butler III",
+          "Kristaps Porzingis"
+        ],
+        "team_key_rotation_absences": [
+          "Kyrie Irving",
+          "P.J. Washington"
+        ],
+        "opponent_key_rotation_absences": [],
+        "projected_blowout_risk": false,
+        "projected_margin": 2.34
+      },
+      "summary": "Projeção 3,6 · em linha com a média · oscilação histórica ±1,8"
+    },
+    {
+      "id": "2026-12-23T03:30:00Z|DAL|walter clayton|ast",
+      "jogo_utc": "2026-12-23T03:30:00Z",
+      "team": "DAL",
+      "opponent": "GSW",
+      "player": "Walter Clayton Jr.",
+      "market": "ast",
+      "classificacao": "monitoramento",
+      "projection": 2.756,
+      "season_mean": 3.29,
+      "last5": 2.2,
+      "sigma": 1.722,
+      "sample": 21,
+      "score": 0.65638,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 2
+      },
+      "context": {
+        "expected_minutes": 17,
+        "team_absences": [
+          "Kyrie Irving",
+          "P.J. Washington",
+          "Jett Howard",
+          "Dereck Lively II"
+        ],
+        "opponent_absences": [
+          "Moses Moody",
+          "Jimmy Butler III",
+          "Kristaps Porzingis"
+        ],
+        "team_key_rotation_absences": [
+          "Kyrie Irving",
+          "P.J. Washington"
+        ],
+        "opponent_key_rotation_absences": [],
+        "projected_blowout_risk": false,
+        "projected_margin": 2.34
+      },
+      "summary": "Projeção 2,8 · abaixo da média · oscilação histórica ±1,7"
+    },
+    {
+      "id": "2026-12-23T03:30:00Z|GSW|gui santos|reb",
+      "jogo_utc": "2026-12-23T03:30:00Z",
+      "team": "GSW",
+      "opponent": "DAL",
+      "player": "Gui Santos",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 3.765,
+      "season_mean": 3.83,
+      "last5": 2.8,
+      "sigma": 2.014,
+      "sample": 23,
+      "score": 0.65535,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 3
+      },
+      "context": {
+        "expected_minutes": 24.6,
+        "team_absences": [
+          "Moses Moody",
+          "Jimmy Butler III",
+          "Kristaps Porzingis"
+        ],
+        "opponent_absences": [
+          "Kyrie Irving",
+          "P.J. Washington",
+          "Jett Howard",
+          "Dereck Lively II"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Kyrie Irving",
+          "P.J. Washington"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 2.34
+      },
+      "summary": "Projeção 3,8 · abaixo da média · oscilação histórica ±2,0"
+    },
+    {
+      "id": "2026-12-23T03:30:00Z|DAL|morez johnson|reb",
+      "jogo_utc": "2026-12-23T03:30:00Z",
+      "team": "DAL",
+      "opponent": "GSW",
+      "player": "Morez Johnson Jr.",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 5.753,
+      "season_mean": 5.04,
+      "last5": 6,
+      "sigma": 3.45,
+      "sample": 25,
+      "score": 0.59365,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 5
+      },
+      "context": {
+        "expected_minutes": 23.8,
+        "team_absences": [
+          "Kyrie Irving",
+          "P.J. Washington",
+          "Jett Howard",
+          "Dereck Lively II"
+        ],
+        "opponent_absences": [
+          "Moses Moody",
+          "Jimmy Butler III",
+          "Kristaps Porzingis"
+        ],
+        "team_key_rotation_absences": [
+          "Kyrie Irving",
+          "P.J. Washington"
+        ],
+        "opponent_key_rotation_absences": [],
+        "projected_blowout_risk": false,
+        "projected_margin": 2.34
+      },
+      "summary": "Projeção 5,8 · acima da média · oscilação histórica ±3,4"
+    },
+    {
+      "id": "2026-12-23T03:30:00Z|DAL|max christie|tres",
+      "jogo_utc": "2026-12-23T03:30:00Z",
+      "team": "DAL",
+      "opponent": "GSW",
+      "player": "Max Christie",
+      "market": "tres",
+      "classificacao": "monitoramento",
+      "projection": 1.328,
+      "season_mean": 1.65,
+      "last5": 1,
+      "sigma": 1.314,
+      "sample": 17,
+      "score": 0.52583,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 1
+      },
+      "context": {
+        "expected_minutes": 13.4,
+        "team_absences": [
+          "Kyrie Irving",
+          "P.J. Washington",
+          "Jett Howard",
+          "Dereck Lively II"
+        ],
+        "opponent_absences": [
+          "Moses Moody",
+          "Jimmy Butler III",
+          "Kristaps Porzingis"
+        ],
+        "team_key_rotation_absences": [
+          "Kyrie Irving",
+          "P.J. Washington"
+        ],
+        "opponent_key_rotation_absences": [],
+        "projected_blowout_risk": false,
+        "projected_margin": 2.34
+      },
+      "summary": "Projeção 1,3 · abaixo da média · oscilação histórica ±1,3"
+    },
+    {
+      "id": "2026-12-23T03:30:00Z|DAL|naji marshall|pts",
+      "jogo_utc": "2026-12-23T03:30:00Z",
+      "team": "DAL",
+      "opponent": "GSW",
+      "player": "Naji Marshall",
+      "market": "pts",
+      "classificacao": "observacao",
+      "projection": 10.917,
+      "season_mean": 10.91,
+      "last5": 12.2,
+      "sigma": 5.243,
+      "sample": 23,
+      "score": 0.50543,
+      "warnings": [
+        "Situação do jogador: Dúvida"
+      ],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 10
+      },
+      "context": {
+        "expected_minutes": 23,
+        "team_absences": [
+          "Kyrie Irving",
+          "P.J. Washington",
+          "Jett Howard",
+          "Dereck Lively II"
+        ],
+        "opponent_absences": [
+          "Moses Moody",
+          "Jimmy Butler III",
+          "Kristaps Porzingis"
+        ],
+        "team_key_rotation_absences": [
+          "Kyrie Irving",
+          "P.J. Washington"
+        ],
+        "opponent_key_rotation_absences": [],
+        "projected_blowout_risk": false,
+        "projected_margin": 2.34
+      },
+      "summary": "Projeção 10,9 · em linha com a média · oscilação histórica ±5,2 · Atenção: Situação do jogador: Dúvida"
+    },
+    {
+      "id": "2026-12-23T03:30:00Z|GSW|draymond green|reb",
+      "jogo_utc": "2026-12-23T03:30:00Z",
+      "team": "GSW",
+      "opponent": "DAL",
+      "player": "Draymond Green",
+      "market": "reb",
+      "classificacao": "observacao",
+      "projection": 4.546,
+      "season_mean": 4.62,
+      "last5": 4.2,
+      "sigma": 2.308,
+      "sample": 21,
+      "score": 0.49689,
+      "warnings": [
+        "Situação do jogador: Dúvida"
+      ],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 4
+      },
+      "context": {
+        "expected_minutes": 26.6,
+        "team_absences": [
+          "Moses Moody",
+          "Jimmy Butler III",
+          "Kristaps Porzingis"
+        ],
+        "opponent_absences": [
+          "Kyrie Irving",
+          "P.J. Washington",
+          "Jett Howard",
+          "Dereck Lively II"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Kyrie Irving",
+          "P.J. Washington"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 2.34
+      },
+      "summary": "Projeção 4,5 · abaixo da média · oscilação histórica ±2,3 · Atenção: Situação do jogador: Dúvida"
+    },
+    {
+      "id": "2026-12-23T03:30:00Z|GSW|al horford|reb",
+      "jogo_utc": "2026-12-23T03:30:00Z",
+      "team": "GSW",
+      "opponent": "DAL",
+      "player": "Al Horford",
+      "market": "reb",
+      "classificacao": "observacao",
+      "projection": 3.976,
+      "season_mean": 3.95,
+      "last5": 3.4,
+      "sigma": 2.007,
+      "sample": 22,
+      "score": 0.49305,
+      "warnings": [
+        "Situação do jogador: Dúvida"
+      ],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 3
+      },
+      "context": {
+        "expected_minutes": 19.6,
+        "team_absences": [
+          "Moses Moody",
+          "Jimmy Butler III",
+          "Kristaps Porzingis"
+        ],
+        "opponent_absences": [
+          "Kyrie Irving",
+          "P.J. Washington",
+          "Jett Howard",
+          "Dereck Lively II"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Kyrie Irving",
+          "P.J. Washington"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 2.34
+      },
+      "summary": "Projeção 4,0 · em linha com a média · oscilação histórica ±2,0 · Atenção: Situação do jogador: Dúvida"
+    },
+    {
+      "id": "2026-12-23T03:30:00Z|GSW|deanthony melton|reb",
+      "jogo_utc": "2026-12-23T03:30:00Z",
+      "team": "GSW",
+      "opponent": "DAL",
+      "player": "De'Anthony Melton",
+      "market": "reb",
+      "classificacao": "observacao",
+      "projection": 3.809,
+      "season_mean": 3.79,
+      "last5": 3.4,
+      "sigma": 1.941,
+      "sample": 24,
+      "score": 0.49137,
+      "warnings": [
+        "Situação do jogador: Dúvida"
+      ],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 3
+      },
+      "context": {
+        "expected_minutes": 25,
+        "team_absences": [
+          "Moses Moody",
+          "Jimmy Butler III",
+          "Kristaps Porzingis"
+        ],
+        "opponent_absences": [
+          "Kyrie Irving",
+          "P.J. Washington",
+          "Jett Howard",
+          "Dereck Lively II"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Kyrie Irving",
+          "P.J. Washington"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 2.34
+      },
+      "summary": "Projeção 3,8 · em linha com a média · oscilação histórica ±1,9 · Atenção: Situação do jogador: Dúvida"
+    },
+    {
+      "id": "2026-12-23T03:30:00Z|DAL|santi aldama|pts",
+      "jogo_utc": "2026-12-23T03:30:00Z",
+      "team": "DAL",
+      "opponent": "GSW",
+      "player": "Santi Aldama",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 10.557,
+      "season_mean": 9.77,
+      "last5": 10.6,
+      "sigma": 4.871,
+      "sample": 13,
+      "score": 0.48195,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 10
+      },
+      "context": {
+        "expected_minutes": 23,
+        "team_absences": [
+          "Kyrie Irving",
+          "P.J. Washington",
+          "Jett Howard",
+          "Dereck Lively II"
+        ],
+        "opponent_absences": [
+          "Moses Moody",
+          "Jimmy Butler III",
+          "Kristaps Porzingis"
+        ],
+        "team_key_rotation_absences": [
+          "Kyrie Irving",
+          "P.J. Washington"
+        ],
+        "opponent_key_rotation_absences": [],
+        "projected_blowout_risk": false,
+        "projected_margin": 2.34
+      },
+      "summary": "Projeção 10,6 · acima da média · oscilação histórica ±4,9"
+    },
+    {
+      "id": "2026-12-23T03:30:00Z|GSW|stephen curry|pts",
+      "jogo_utc": "2026-12-23T03:30:00Z",
+      "team": "GSW",
+      "opponent": "DAL",
+      "player": "Stephen Curry",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 30.648,
+      "season_mean": 30.6,
+      "last5": 27.4,
+      "sigma": 9.217,
+      "sample": 15,
+      "score": 0.47043,
+      "warnings": [
+        "Situação do jogador: Dúvida"
+      ],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 30
+      },
+      "context": {
+        "expected_minutes": 31,
+        "team_absences": [
+          "Moses Moody",
+          "Jimmy Butler III",
+          "Kristaps Porzingis"
+        ],
+        "opponent_absences": [
+          "Kyrie Irving",
+          "P.J. Washington",
+          "Jett Howard",
+          "Dereck Lively II"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Kyrie Irving",
+          "P.J. Washington"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 2.34
+      },
+      "summary": "Projeção 30,6 · em linha com a média · oscilação histórica ±9,2 · Atenção: Situação do jogador: Dúvida"
+    },
+    {
+      "id": "2026-12-23T03:30:00Z|DAL|marcus sasser|pts",
+      "jogo_utc": "2026-12-23T03:30:00Z",
+      "team": "DAL",
+      "opponent": "GSW",
+      "player": "Marcus Sasser",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 8.561,
+      "season_mean": 9,
+      "last5": 7.4,
+      "sigma": 4.313,
+      "sample": 6,
+      "score": 0.05534,
+      "warnings": [
+        "Amostra pequena (6 jogos)"
+      ],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 8
+      },
+      "context": {
+        "expected_minutes": 22.6,
+        "team_absences": [
+          "Kyrie Irving",
+          "P.J. Washington",
+          "Jett Howard",
+          "Dereck Lively II"
+        ],
+        "opponent_absences": [
+          "Moses Moody",
+          "Jimmy Butler III",
+          "Kristaps Porzingis"
+        ],
+        "team_key_rotation_absences": [
+          "Kyrie Irving",
+          "P.J. Washington"
+        ],
+        "opponent_key_rotation_absences": [],
+        "projected_blowout_risk": false,
+        "projected_margin": 2.34
+      },
+      "summary": "Projeção 8,6 · abaixo da média · oscilação histórica ±4,3 · Atenção: Amostra pequena (6 jogos)"
+    }
+  ]
+}
