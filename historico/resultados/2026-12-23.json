@@ -1,0 +1,2946 @@
+{
+  "schema": 2,
+  "date": "2026-12-23",
+  "updated_at": "2026-12-23T10:18:15.251Z",
+  "source": "ESPN",
+  "games": [
+    {
+      "start_utc": "2026-12-24T00:00:00Z",
+      "home": "ATL",
+      "away": "DET",
+      "context": {
+        "home_absences": [
+          "Jalen Johnson",
+          "CJ McCollum",
+          "Aaron Wiggins",
+          "Asa Newell",
+          "Mouhamed Gueye",
+          "Henri Veesaar"
+        ],
+        "away_absences": [
+          "Cade Cunningham",
+          "Jalen Duren",
+          "Taurean Prince"
+        ],
+        "home_key_rotation_absences": [
+          "Jalen Johnson",
+          "CJ McCollum",
+          "Aaron Wiggins"
+        ],
+        "away_key_rotation_absences": [
+          "Cade Cunningham"
+        ],
+        "injuries_verified": true
+      },
+      "prediction": {
+        "home_points": 109.849,
+        "away_points": 110.006,
+        "total_points": 219.855,
+        "targets": {
+          "home_points": {
+            "direction": "acima_de",
+            "threshold": 109
+          },
+          "away_points": {
+            "direction": "acima_de",
+            "threshold": 110
+          },
+          "total_points": {
+            "direction": "acima_de",
+            "threshold": 219
+          }
+        },
+        "home_margin": -0.157,
+        "home_win_probability": 0.495,
+        "away_win_probability": 0.505,
+        "favorite": "DET",
+        "pace": 100.9,
+        "home_injury_impact": 2.623,
+        "away_injury_impact": 1.485,
+        "model": "BSK analisar() · parâmetros padrão gravados antes da partida"
+      },
+      "status": "pre",
+      "home_score": 0,
+      "away_score": 0,
+      "comparison": null,
+      "espn_event_id": "401910172"
+    },
+    {
+      "start_utc": "2026-12-24T00:00:00Z",
+      "home": "ORL",
+      "away": "CHA",
+      "context": {
+        "home_absences": [
+          "Franz Wagner",
+          "Paolo Banchero",
+          "Goga Bitadze",
+          "Noah Penda",
+          "Jonathan Isaac",
+          "Izaiyah Nelson"
+        ],
+        "away_absences": [
+          "Moussa Diabate",
+          "Kon Knueppel"
+        ],
+        "home_key_rotation_absences": [
+          "Franz Wagner",
+          "Paolo Banchero"
+        ],
+        "away_key_rotation_absences": [
+          "Moussa Diabate"
+        ],
+        "injuries_verified": true
+      },
+      "prediction": {
+        "home_points": 108.742,
+        "away_points": 104.101,
+        "total_points": 212.843,
+        "targets": {
+          "home_points": {
+            "direction": "acima_de",
+            "threshold": 108
+          },
+          "away_points": {
+            "direction": "acima_de",
+            "threshold": 104
+          },
+          "total_points": {
+            "direction": "acima_de",
+            "threshold": 212
+          }
+        },
+        "home_margin": 4.641,
+        "home_win_probability": 0.651,
+        "away_win_probability": 0.349,
+        "favorite": "ORL",
+        "pace": 97.475,
+        "home_injury_impact": 2.585,
+        "away_injury_impact": 0.776,
+        "model": "BSK analisar() · parâmetros padrão gravados antes da partida"
+      },
+      "status": "pre",
+      "home_score": 0,
+      "away_score": 0,
+      "comparison": null,
+      "espn_event_id": "401910173"
+    },
+    {
+      "start_utc": "2026-12-24T00:00:00Z",
+      "home": "WAS",
+      "away": "CLE",
+      "context": {
+        "home_absences": [
+          "Justin Champagnie",
+          "Tristan Vukcevic",
+          "Jamir Watkins"
+        ],
+        "away_absences": [
+          "Zack Austin",
+          "Khalifa Diop",
+          "Ernest Udeh Jr.",
+          "Nae'Qwan Tomlin"
+        ],
+        "home_key_rotation_absences": [],
+        "away_key_rotation_absences": [],
+        "injuries_verified": true
+      },
+      "prediction": {
+        "home_points": 113.706,
+        "away_points": 113.979,
+        "total_points": 227.685,
+        "targets": {
+          "home_points": {
+            "direction": "acima_de",
+            "threshold": 113
+          },
+          "away_points": {
+            "direction": "acima_de",
+            "threshold": 113
+          },
+          "total_points": {
+            "direction": "acima_de",
+            "threshold": 227
+          }
+        },
+        "home_margin": -0.273,
+        "home_win_probability": 0.491,
+        "away_win_probability": 0.509,
+        "favorite": "CLE",
+        "pace": 100.71,
+        "home_injury_impact": 0.016,
+        "away_injury_impact": 0.063,
+        "model": "BSK analisar() · parâmetros padrão gravados antes da partida"
+      },
+      "status": "pre",
+      "home_score": 0,
+      "away_score": 0,
+      "comparison": null,
+      "espn_event_id": "401910174"
+    },
+    {
+      "start_utc": "2026-12-24T00:30:00Z",
+      "home": "BOS",
+      "away": "POR",
+      "context": {
+        "home_absences": [],
+        "away_absences": [
+          "Damian Lillard",
+          "Chris Youngblood",
+          "Vit Krejci",
+          "Shaedon Sharpe"
+        ],
+        "home_key_rotation_absences": [],
+        "away_key_rotation_absences": [
+          "Damian Lillard"
+        ],
+        "injuries_verified": true
+      },
+      "prediction": {
+        "home_points": 113.858,
+        "away_points": 104.092,
+        "total_points": 217.95,
+        "targets": {
+          "home_points": {
+            "direction": "acima_de",
+            "threshold": 113
+          },
+          "away_points": {
+            "direction": "acima_de",
+            "threshold": 104
+          },
+          "total_points": {
+            "direction": "acima_de",
+            "threshold": 217
+          }
+        },
+        "home_margin": 9.766,
+        "home_win_probability": 0.792,
+        "away_win_probability": 0.208,
+        "favorite": "BOS",
+        "pace": 100.425,
+        "home_injury_impact": 0,
+        "away_injury_impact": 1.492,
+        "model": "BSK analisar() · parâmetros padrão gravados antes da partida"
+      },
+      "status": "pre",
+      "home_score": 0,
+      "away_score": 0,
+      "comparison": null,
+      "espn_event_id": "401910175"
+    },
+    {
+      "start_utc": "2026-12-24T00:30:00Z",
+      "home": "BKN",
+      "away": "SAS",
+      "context": {
+        "home_absences": [
+          "Nolan Traore"
+        ],
+        "away_absences": [
+          "De'Aaron Fox",
+          "Keldon Johnson",
+          "Jayden Quaintance"
+        ],
+        "home_key_rotation_absences": [],
+        "away_key_rotation_absences": [
+          "De'Aaron Fox"
+        ],
+        "injuries_verified": true
+      },
+      "prediction": {
+        "home_points": 106.909,
+        "away_points": 114.217,
+        "total_points": 221.126,
+        "targets": {
+          "home_points": {
+            "direction": "acima_de",
+            "threshold": 106
+          },
+          "away_points": {
+            "direction": "acima_de",
+            "threshold": 114
+          },
+          "total_points": {
+            "direction": "acima_de",
+            "threshold": 221
+          }
+        },
+        "home_margin": -7.308,
+        "home_win_probability": 0.271,
+        "away_win_probability": 0.729,
+        "favorite": "SAS",
+        "pace": 100.235,
+        "home_injury_impact": 0.301,
+        "away_injury_impact": 0.679,
+        "model": "BSK analisar() · parâmetros padrão gravados antes da partida"
+      },
+      "status": "pre",
+      "home_score": 0,
+      "away_score": 0,
+      "comparison": null,
+      "espn_event_id": "401910176"
+    },
+    {
+      "start_utc": "2026-12-24T00:30:00Z",
+      "home": "MIA",
+      "away": "CHI",
+      "context": {
+        "home_absences": [],
+        "away_absences": [
+          "Jalen Smith"
+        ],
+        "home_key_rotation_absences": [],
+        "away_key_rotation_absences": [
+          "Jalen Smith"
+        ],
+        "injuries_verified": true
+      },
+      "prediction": {
+        "home_points": 121.631,
+        "away_points": 112.505,
+        "total_points": 234.136,
+        "targets": {
+          "home_points": {
+            "direction": "acima_de",
+            "threshold": 121
+          },
+          "away_points": {
+            "direction": "acima_de",
+            "threshold": 112
+          },
+          "total_points": {
+            "direction": "acima_de",
+            "threshold": 234
+          }
+        },
+        "home_margin": 9.126,
+        "home_win_probability": 0.777,
+        "away_win_probability": 0.223,
+        "favorite": "MIA",
+        "pace": 103.68,
+        "home_injury_impact": 0,
+        "away_injury_impact": 1.138,
+        "model": "BSK analisar() · parâmetros padrão gravados antes da partida"
+      },
+      "status": "pre",
+      "home_score": 0,
+      "away_score": 0,
+      "comparison": null,
+      "espn_event_id": "401910177"
+    },
+    {
+      "start_utc": "2026-12-24T00:30:00Z",
+      "home": "NYK",
+      "away": "UTA",
+      "context": {
+        "home_absences": [
+          "Landry Shamet",
+          "Miles McBride",
+          "Jordan Clarkson",
+          "Mohamed Diawara"
+        ],
+        "away_absences": [
+          "Darryn Peterson",
+          "Josh Green",
+          "Jonas Aidoo",
+          "Kobe Bufkin",
+          "Harrison Ingram"
+        ],
+        "home_key_rotation_absences": [
+          "Landry Shamet"
+        ],
+        "away_key_rotation_absences": [
+          "Darryn Peterson"
+        ],
+        "injuries_verified": true
+      },
+      "prediction": {
+        "home_points": 114.358,
+        "away_points": 105.386,
+        "total_points": 219.744,
+        "targets": {
+          "home_points": {
+            "direction": "acima_de",
+            "threshold": 114
+          },
+          "away_points": {
+            "direction": "acima_de",
+            "threshold": 105
+          },
+          "total_points": {
+            "direction": "acima_de",
+            "threshold": 219
+          }
+        },
+        "home_margin": 8.971,
+        "home_win_probability": 0.773,
+        "away_win_probability": 0.227,
+        "favorite": "NYK",
+        "pace": 100.34,
+        "home_injury_impact": 0.653,
+        "away_injury_impact": 0.92,
+        "model": "BSK analisar() · parâmetros padrão gravados antes da partida"
+      },
+      "status": "pre",
+      "home_score": 0,
+      "away_score": 0,
+      "comparison": null,
+      "espn_event_id": "401910178"
+    },
+    {
+      "start_utc": "2026-12-24T00:30:00Z",
+      "home": "PHI",
+      "away": "HOU",
+      "context": {
+        "home_absences": [
+          "Joel Embiid",
+          "LeBron James",
+          "Ariel Hukporti"
+        ],
+        "away_absences": [
+          "Jabari Smith Jr."
+        ],
+        "home_key_rotation_absences": [
+          "Joel Embiid",
+          "LeBron James"
+        ],
+        "away_key_rotation_absences": [
+          "Jabari Smith Jr."
+        ],
+        "injuries_verified": true
+      },
+      "prediction": {
+        "home_points": 109.689,
+        "away_points": 116.565,
+        "total_points": 226.254,
+        "targets": {
+          "home_points": {
+            "direction": "acima_de",
+            "threshold": 109
+          },
+          "away_points": {
+            "direction": "acima_de",
+            "threshold": 116
+          },
+          "total_points": {
+            "direction": "acima_de",
+            "threshold": 226
+          }
+        },
+        "home_margin": -6.875,
+        "home_win_probability": 0.283,
+        "away_win_probability": 0.717,
+        "favorite": "HOU",
+        "pace": 99.905,
+        "home_injury_impact": 3.083,
+        "away_injury_impact": 1.097,
+        "model": "BSK analisar() · parâmetros padrão gravados antes da partida"
+      },
+      "status": "pre",
+      "home_score": 0,
+      "away_score": 0,
+      "comparison": null,
+      "espn_event_id": "401910179"
+    },
+    {
+      "start_utc": "2026-12-24T01:00:00Z",
+      "home": "MEM",
+      "away": "TOR",
+      "context": {
+        "home_absences": [
+          "Ty Jerome",
+          "GG Jackson",
+          "Quinten Post",
+          "Karim Lopez",
+          "Richie Saunders"
+        ],
+        "away_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard",
+          "Jakob Poeltl",
+          "Trayce Jackson-Davis"
+        ],
+        "home_key_rotation_absences": [
+          "Ty Jerome"
+        ],
+        "away_key_rotation_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard",
+          "Jakob Poeltl"
+        ],
+        "injuries_verified": true
+      },
+      "prediction": {
+        "home_points": 115.226,
+        "away_points": 107.391,
+        "total_points": 222.617,
+        "targets": {
+          "home_points": {
+            "direction": "acima_de",
+            "threshold": 115
+          },
+          "away_points": {
+            "direction": "acima_de",
+            "threshold": 107
+          },
+          "total_points": {
+            "direction": "acima_de",
+            "threshold": 222
+          }
+        },
+        "home_margin": 7.835,
+        "home_win_probability": 0.743,
+        "away_win_probability": 0.257,
+        "favorite": "MEM",
+        "pace": 99.915,
+        "home_injury_impact": 1.525,
+        "away_injury_impact": 2.681,
+        "model": "BSK analisar() · parâmetros padrão gravados antes da partida"
+      },
+      "status": "pre",
+      "home_score": 0,
+      "away_score": 0,
+      "comparison": null,
+      "espn_event_id": "401910180"
+    },
+    {
+      "start_utc": "2026-12-24T01:00:00Z",
+      "home": "MIL",
+      "away": "MIN",
+      "context": {
+        "home_absences": [
+          "Jaime Jaquez Jr.",
+          "Myles Turner",
+          "Caris LeVert"
+        ],
+        "away_absences": [
+          "Anthony Edwards",
+          "Joan Beringer",
+          "Isaiah Evans",
+          "Donte DiVincenzo"
+        ],
+        "home_key_rotation_absences": [
+          "Jaime Jaquez Jr.",
+          "Myles Turner"
+        ],
+        "away_key_rotation_absences": [
+          "Anthony Edwards"
+        ],
+        "injuries_verified": true
+      },
+      "prediction": {
+        "home_points": 107.759,
+        "away_points": 119.253,
+        "total_points": 227.011,
+        "targets": {
+          "home_points": {
+            "direction": "acima_de",
+            "threshold": 107
+          },
+          "away_points": {
+            "direction": "acima_de",
+            "threshold": 119
+          },
+          "total_points": {
+            "direction": "acima_de",
+            "threshold": 227
+          }
+        },
+        "home_margin": -11.494,
+        "home_win_probability": 0.169,
+        "away_win_probability": 0.831,
+        "favorite": "MIN",
+        "pace": 102.06,
+        "home_injury_impact": 1.221,
+        "away_injury_impact": 0.627,
+        "model": "BSK analisar() · parâmetros padrão gravados antes da partida"
+      },
+      "status": "pre",
+      "home_score": 0,
+      "away_score": 0,
+      "comparison": null,
+      "espn_event_id": "401910181"
+    },
+    {
+      "start_utc": "2026-12-24T01:00:00Z",
+      "home": "NOP",
+      "away": "OKC",
+      "context": {
+        "home_absences": [
+          "Jaron Pierre Jr.",
+          "Bennedict Mathurin",
+          "Malik Dia",
+          "Julian Reese",
+          "AJ Johnson"
+        ],
+        "away_absences": [
+          "Ajay Mitchell",
+          "Chet Holmgren",
+          "Jalen Williams",
+          "Alex Caruso",
+          "Cason Wallace",
+          "Jaylin Williams",
+          "Thomas Sorber"
+        ],
+        "home_key_rotation_absences": [],
+        "away_key_rotation_absences": [
+          "Ajay Mitchell",
+          "Chet Holmgren",
+          "Jalen Williams"
+        ],
+        "injuries_verified": true
+      },
+      "prediction": {
+        "home_points": 112,
+        "away_points": 114.613,
+        "total_points": 226.612,
+        "targets": {
+          "home_points": {
+            "direction": "acima_de",
+            "threshold": 111
+          },
+          "away_points": {
+            "direction": "acima_de",
+            "threshold": 114
+          },
+          "total_points": {
+            "direction": "acima_de",
+            "threshold": 226
+          }
+        },
+        "home_margin": -2.613,
+        "home_win_probability": 0.414,
+        "away_win_probability": 0.586,
+        "favorite": "OKC",
+        "pace": 101.455,
+        "home_injury_impact": 0,
+        "away_injury_impact": 1.196,
+        "model": "BSK analisar() · parâmetros padrão gravados antes da partida"
+      },
+      "status": "pre",
+      "home_score": 0,
+      "away_score": 0,
+      "comparison": null,
+      "espn_event_id": "401910182"
+    },
+    {
+      "start_utc": "2026-12-24T02:00:00Z",
+      "home": "PHX",
+      "away": "IND",
+      "context": {
+        "home_absences": [
+          "Dillon Brooks",
+          "Koa Peat",
+          "Mark Williams"
+        ],
+        "away_absences": [
+          "Tyrese Haliburton",
+          "Quenton Jackson",
+          "Ben Sheppard"
+        ],
+        "home_key_rotation_absences": [
+          "Dillon Brooks"
+        ],
+        "away_key_rotation_absences": [
+          "Tyrese Haliburton"
+        ],
+        "injuries_verified": true
+      },
+      "prediction": {
+        "home_points": 114.566,
+        "away_points": 113.079,
+        "total_points": 227.645,
+        "targets": {
+          "home_points": {
+            "direction": "acima_de",
+            "threshold": 114
+          },
+          "away_points": {
+            "direction": "acima_de",
+            "threshold": 113
+          },
+          "total_points": {
+            "direction": "acima_de",
+            "threshold": 227
+          }
+        },
+        "home_margin": 1.488,
+        "home_win_probability": 0.549,
+        "away_win_probability": 0.451,
+        "favorite": "PHX",
+        "pace": 101.005,
+        "home_injury_impact": 1.255,
+        "away_injury_impact": 0.757,
+        "model": "BSK analisar() · parâmetros padrão gravados antes da partida"
+      },
+      "status": "pre",
+      "home_score": 0,
+      "away_score": 0,
+      "comparison": null,
+      "espn_event_id": "401910183"
+    },
+    {
+      "start_utc": "2026-12-24T03:00:00Z",
+      "home": "LAL",
+      "away": "DEN",
+      "context": {
+        "home_absences": [],
+        "away_absences": [
+          "Trevon Brazile",
+          "Cam Whitmore"
+        ],
+        "home_key_rotation_absences": [],
+        "away_key_rotation_absences": [],
+        "injuries_verified": true
+      },
+      "prediction": {
+        "home_points": 118.299,
+        "away_points": 111.546,
+        "total_points": 229.845,
+        "targets": {
+          "home_points": {
+            "direction": "acima_de",
+            "threshold": 118
+          },
+          "away_points": {
+            "direction": "acima_de",
+            "threshold": 111
+          },
+          "total_points": {
+            "direction": "acima_de",
+            "threshold": 229
+          }
+        },
+        "home_margin": 6.753,
+        "home_win_probability": 0.713,
+        "away_win_probability": 0.287,
+        "favorite": "LAL",
+        "pace": 101.265,
+        "home_injury_impact": 0,
+        "away_injury_impact": 0,
+        "model": "BSK analisar() · parâmetros padrão gravados antes da partida"
+      },
+      "status": "pre",
+      "home_score": 0,
+      "away_score": 0,
+      "comparison": null,
+      "espn_event_id": "401910184"
+    },
+    {
+      "start_utc": "2026-12-24T03:00:00Z",
+      "home": "SAC",
+      "away": "DAL",
+      "context": {
+        "home_absences": [
+          "Keegan Murray",
+          "Ben Simmons"
+        ],
+        "away_absences": [
+          "Kyrie Irving",
+          "P.J. Washington",
+          "Jett Howard",
+          "Tarik Biberovic",
+          "Dereck Lively II"
+        ],
+        "home_key_rotation_absences": [
+          "Keegan Murray"
+        ],
+        "away_key_rotation_absences": [
+          "Kyrie Irving",
+          "P.J. Washington"
+        ],
+        "injuries_verified": true
+      },
+      "prediction": {
+        "home_points": 109.395,
+        "away_points": 116.462,
+        "total_points": 225.857,
+        "targets": {
+          "home_points": {
+            "direction": "acima_de",
+            "threshold": 109
+          },
+          "away_points": {
+            "direction": "acima_de",
+            "threshold": 116
+          },
+          "total_points": {
+            "direction": "acima_de",
+            "threshold": 225
+          }
+        },
+        "home_margin": -7.067,
+        "home_win_probability": 0.278,
+        "away_win_probability": 0.722,
+        "favorite": "DAL",
+        "pace": 101.435,
+        "home_injury_impact": 0.617,
+        "away_injury_impact": 1.761,
+        "model": "BSK analisar() · parâmetros padrão gravados antes da partida"
+      },
+      "status": "pre",
+      "home_score": 0,
+      "away_score": 0,
+      "comparison": null,
+      "espn_event_id": "401910185"
+    },
+    {
+      "start_utc": "2026-12-24T03:30:00Z",
+      "home": "LAC",
+      "away": "GSW",
+      "context": {
+        "home_absences": [
+          "Keaton Wagler",
+          "Isaiah Jackson",
+          "Bradley Beal",
+          "Jordan Miller"
+        ],
+        "away_absences": [
+          "Stephen Curry",
+          "De'Anthony Melton",
+          "Draymond Green",
+          "Al Horford",
+          "Moses Moody",
+          "Jimmy Butler III",
+          "Kristaps Porzingis"
+        ],
+        "home_key_rotation_absences": [],
+        "away_key_rotation_absences": [
+          "Stephen Curry",
+          "Draymond Green"
+        ],
+        "injuries_verified": true
+      },
+      "prediction": {
+        "home_points": 111.227,
+        "away_points": 113.211,
+        "total_points": 224.438,
+        "targets": {
+          "home_points": {
+            "direction": "acima_de",
+            "threshold": 111
+          },
+          "away_points": {
+            "direction": "acima_de",
+            "threshold": 113
+          },
+          "total_points": {
+            "direction": "acima_de",
+            "threshold": 224
+          }
+        },
+        "home_margin": -1.984,
+        "home_win_probability": 0.434,
+        "away_win_probability": 0.566,
+        "favorite": "GSW",
+        "pace": 100.89,
+        "home_injury_impact": 0.244,
+        "away_injury_impact": 1.618,
+        "model": "BSK analisar() · parâmetros padrão gravados antes da partida"
+      },
+      "status": "pre",
+      "home_score": 0,
+      "away_score": 0,
+      "comparison": null,
+      "espn_event_id": "401910186"
+    }
+  ],
+  "results": [
+    {
+      "id": "2026-12-24T00:00:00Z|ATL|nickeil alexanderwalker|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.250Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|DET|ausar thompson|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|DET|duncan robinson|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|DET|paul reed|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|ATL|onyeka okongwu|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|ATL|dyson daniels|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|DET|daniss jenkins|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|DET|isaiah joe|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|ATL|zuby ejiofor|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|DET|kevin huerter|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|ATL|corey kispert|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|ATL|luguentz dort|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|DET|ronald holland|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|DET|john collins|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|ATL|kingston flemings|ast",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|ATL|jock landale|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|DET|ebuka okorie|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|ORL|wendell carter|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|ORL|desmond bane|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|ORL|tristan da silva|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|CHA|naz reid|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|CHA|coby white|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|ORL|jalen suggs|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|ORL|anthony black|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|CHA|grayson allen|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|CHA|brandon miller|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|CHA|sion james|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|CHA|ryan kalkbrenner|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|CHA|christian anderson|ast",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|CHA|dennis schroder|ast",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|CHA|tidjane salaun|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|ORL|nikola vucevic|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|CHA|royce oneale|tres",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|CHA|grant williams|tres",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|ORL|jevon carter|tres",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|ORL|jase richardson|ast",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|ORL|kevin porter|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|CLE|donovan mitchell|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|WAS|aj dybantsa|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|WAS|anthony davis|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|CLE|james harden|ast",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|WAS|trae young|ast",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|WAS|kyshawn george|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|CLE|jarrett allen|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|CLE|evan mobley|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|CLE|meleek thomas|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|CLE|mario hezonja|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|WAS|alex sarr|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|WAS|bilal coulibaly|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|CLE|thomas bryant|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|CLE|sam merrill|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|WAS|tre johnson|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|CLE|tyrese proctor|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|CLE|peyton watson|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|WAS|bub carrington|tres",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:00:00Z|WAS|deandre ayton|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|POR|deni avdija|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|POR|donovan clingan|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|BOS|jayson tatum|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|POR|jrue holiday|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|BOS|derrick white|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|POR|sidy cissoko|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|BOS|mitchell robinson|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|BOS|paul george|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|POR|toumani camara|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|BOS|payton pritchard|ast",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|BOS|sam hauser|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|POR|scoot henderson|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|BOS|baylor scheierman|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|BOS|luka garza|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|POR|robert williams|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|BOS|neemias queta|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|POR|jayson kent|tres",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|BKN|julius randle|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|SAS|victor wembanyama|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|SAS|dylan harper|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|SAS|stephon castle|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|BKN|trey murphy|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|SAS|devin vassell|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|BKN|mikel brown|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|SAS|julian champagnie|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|BKN|moritz wagner|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|BKN|noah clowney|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|BKN|jordan poole|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|BKN|egor demin|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|BKN|danny wolf|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|SAS|luke kornet|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|BKN|dayron sharpe|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|BKN|grant nelson|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|MIA|giannis antetokounmpo|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|MIA|davion mitchell|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|CHI|tre jones|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|CHI|matas buzelis|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|CHI|norman powell|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|MIA|bam adebayo|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|CHI|nic claxton|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|MIA|pelle larsson|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|CHI|josh giddey|ast",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|MIA|klay thompson|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|MIA|andrew wiggins|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|MIA|bobby portis|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|MIA|ryan conwell|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|CHI|isaac okoro|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|CHI|buddy hield|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|CHI|noa essengue|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|MIA|nikola jovic|ast",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|CHI|jordan hawkins|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|MIA|myron gardner|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|MIA|dru smith|ast",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|NYK|karlanthony towns|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|NYK|og anunoby|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|NYK|josh hart|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|UTA|keyonte george|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|UTA|ace bailey|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|UTA|jaxson hayes|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|NYK|mikal bridges|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|NYK|jalen brunson|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|UTA|brice sensabaugh|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|NYK|andre drummond|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|UTA|lauri markkanen|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|NYK|tyler kolek|ast",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|UTA|mo bamba|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|UTA|svi mykhailiuk|tres",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|UTA|jusuf nurkic|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|NYK|jose alvarado|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|NYK|james wiseman|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|UTA|jaren jackson|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|HOU|kevin durant|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|PHI|tyrese maxey|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|HOU|alperen sengun|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|PHI|jaylen brown|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|HOU|amen thompson|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|PHI|vj edgecombe|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|HOU|fred vanvleet|ast",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|PHI|jabari walker|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|HOU|reed sheppard|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|PHI|anfernee simons|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|PHI|dean wade|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|HOU|tari eason|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|HOU|marcus smart|ast",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|PHI|adem bona|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|HOU|bogdan bogdanovic|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|PHI|dominick barlow|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|HOU|steven adams|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T00:30:00Z|HOU|clint capela|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|TOR|rj barrett|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|MEM|cameron boozer|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|TOR|immanuel quickley|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|MEM|zach edey|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|MEM|isaiah stewart|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|MEM|jerami grant|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|MEM|cam spencer|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|TOR|jakobe walter|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|TOR|jamison battle|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|TOR|collin murrayboyles|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|MEM|taylor hendricks|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|TOR|jamal shead|ast",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|MEM|javon small|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|TOR|allen graves|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|MEM|kris murray|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|MEM|cedric coward|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|MIN|jaden mcdaniels|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|MIN|rudy gobert|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|MIN|jonathan kuminga|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|MIN|lamelo ball|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|MIN|ayo dosunmu|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|MIL|kelel ware|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|MIL|brayden burries|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|MIL|ryan rollins|ast",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|MIL|kyle kuzma|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|MIL|aj green|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|MIN|trey lyles|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|MIL|kasparas jakucionis|ast",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|MIL|tyler herro|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|MIL|ousmane dieng|ast",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|MIN|terrence shannon|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|MIN|bones hyland|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|MIN|zyon pullin|ast",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|OKC|shai gilgeousalexander|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|NOP|zion williamson|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|OKC|isaiah hartenstein|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|NOP|michael porter|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|NOP|jeremiah fears|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|OKC|jared mccain|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|NOP|derik queen|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|OKC|kenrich williams|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|NOP|jalen green|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|NOP|yves missi|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|NOP|saddiq bey|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|OKC|aday mara|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|OKC|bennett stirtz|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|NOP|trendon watford|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|OKC|micah peavy|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|NOP|karlo matkovic|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T01:00:00Z|NOP|bryce mcgowens|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T02:00:00Z|IND|pascal siakam|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T02:00:00Z|PHX|devin booker|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T02:00:00Z|IND|obi toppin|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T02:00:00Z|IND|andrew nembhard|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T02:00:00Z|PHX|khaman maluach|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T02:00:00Z|IND|kelly oubre|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T02:00:00Z|PHX|jordan goodwin|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T02:00:00Z|PHX|oso ighodaro|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T02:00:00Z|PHX|ryan dunn|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T02:00:00Z|IND|aaron nesmith|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T02:00:00Z|IND|jalen slawson|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T02:00:00Z|PHX|dejounte murray|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T02:00:00Z|IND|jarace walker|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T02:00:00Z|PHX|miles bridges|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T02:00:00Z|IND|ivica zubac|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T02:00:00Z|PHX|luke kennard|tres",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T02:00:00Z|PHX|collin gillespie|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T02:00:00Z|IND|tj mcconnell|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T02:00:00Z|IND|braden smith|ast",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:00:00Z|LAL|luka doncic|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:00:00Z|DEN|nikola jokic|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:00:00Z|LAL|austin reaves|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:00:00Z|LAL|walker kessler|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:00:00Z|DEN|cameron johnson|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:00:00Z|DEN|jamal murray|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:00:00Z|DEN|rui hachimura|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:00:00Z|LAL|collin sexton|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:00:00Z|DEN|derrick jones|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:00:00Z|DEN|christian braun|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:00:00Z|DEN|kris dunn|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:00:00Z|DEN|demar derozan|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:00:00Z|LAL|sandro mamukelashvili|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:00:00Z|LAL|ziaire williams|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:00:00Z|LAL|jake laravia|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:00:00Z|LAL|quentin grimes|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:00:00Z|LAL|matisse thybulle|tres",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:00:00Z|DEN|julian strawther|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:00:00Z|LAL|jarred vanderbilt|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:00:00Z|SAC|darius acuff|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:00:00Z|DAL|cooper flagg|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:00:00Z|SAC|zach lavine|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:00:00Z|SAC|precious achiuwa|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:00:00Z|SAC|deandre hunter|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:00:00Z|DAL|zaccharie risacher|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:00:00Z|DAL|naji marshall|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:00:00Z|DAL|daniel gafford|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:00:00Z|DAL|walter clayton|ast",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:00:00Z|SAC|malik monk|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:00:00Z|DAL|caleb martin|ast",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:00:00Z|DAL|max christie|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:00:00Z|DAL|morez johnson|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:00:00Z|SAC|domantas sabonis|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:00:00Z|DAL|santi aldama|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:00:00Z|SAC|maxime raynaud|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:00:00Z|DAL|marcus sasser|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:30:00Z|LAC|darius garland|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:30:00Z|GSW|brandin podziemski|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:30:00Z|GSW|yaxel lendeborg|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:30:00Z|GSW|charles bassey|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:30:00Z|GSW|brandon williams|pts",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:30:00Z|LAC|max strus|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:30:00Z|LAC|aaron gordon|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:30:00Z|GSW|gui santos|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:30:00Z|LAC|brook lopez|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:30:00Z|LAC|gradey dick|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:30:00Z|LAC|brandon ingram|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    },
+    {
+      "id": "2026-12-24T03:30:00Z|LAC|baba miller|reb",
+      "status": "jogo_nao_finalizado",
+      "actual": null,
+      "absolute_error": null,
+      "signed_error": null,
+      "updated_at": "2026-12-23T10:18:15.251Z"
+    }
+  ]
+}
