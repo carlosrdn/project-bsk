@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "date": "2026-12-28",
-  "updated_at": "2026-12-29T03:38:55.547Z",
+  "updated_at": "2026-12-29T03:45:15.868Z",
   "source": "ESPN",
   "games": [
     {
@@ -115,11 +115,24 @@
         "away_injury_impact": 0,
         "model": "BSK analisar() · parâmetros padrão gravados antes da partida"
       },
-      "status": "in",
+      "status": "finalizado",
       "home_score": 134,
       "away_score": 120,
-      "comparison": null,
-      "espn_event_id": "401910208"
+      "comparison": {
+        "home_points_error": -16.639,
+        "away_points_error": -14.031,
+        "total_points_error": -30.669,
+        "home_margin_error": -2.608,
+        "targets_correct": {
+          "home_points": true,
+          "away_points": true,
+          "total_points": true
+        },
+        "winner_correct": true
+      },
+      "espn_event_id": "401910208",
+      "actual_margin": 14,
+      "blowout": false
     },
     {
       "start_utc": "2026-12-29T02:00:00Z",
@@ -177,8 +190,8 @@
         "model": "BSK analisar() · parâmetros padrão gravados antes da partida"
       },
       "status": "in",
-      "home_score": 85,
-      "away_score": 63,
+      "home_score": 91,
+      "away_score": 70,
       "comparison": null,
       "espn_event_id": "401910209"
     },
@@ -250,7 +263,7 @@
       "actual": 12,
       "absolute_error": 10.573,
       "signed_error": 10.573,
-      "updated_at": "2026-12-29T03:38:55.542Z",
+      "updated_at": "2026-12-29T03:45:15.866Z",
       "context": {
         "actual_minutes": 30
       },
@@ -291,7 +304,7 @@
       "actual": 27,
       "absolute_error": 6.575,
       "signed_error": -6.575,
-      "updated_at": "2026-12-29T03:38:55.543Z",
+      "updated_at": "2026-12-29T03:45:15.867Z",
       "context": {
         "actual_minutes": 36
       },
@@ -326,7 +339,7 @@
       "actual": 10,
       "absolute_error": 7.299,
       "signed_error": 7.299,
-      "updated_at": "2026-12-29T03:38:55.544Z",
+      "updated_at": "2026-12-29T03:45:15.867Z",
       "context": {
         "actual_minutes": 25
       },
@@ -361,7 +374,7 @@
       "actual": 14,
       "absolute_error": 2.083,
       "signed_error": 2.083,
-      "updated_at": "2026-12-29T03:38:55.544Z",
+      "updated_at": "2026-12-29T03:45:15.867Z",
       "context": {
         "actual_minutes": 29
       },
@@ -402,7 +415,7 @@
       "actual": 23,
       "absolute_error": 2.976,
       "signed_error": -2.976,
-      "updated_at": "2026-12-29T03:38:55.544Z",
+      "updated_at": "2026-12-29T03:45:15.867Z",
       "context": {
         "actual_minutes": 30
       },
@@ -437,7 +450,7 @@
       "actual": 9,
       "absolute_error": 1.754,
       "signed_error": -1.754,
-      "updated_at": "2026-12-29T03:38:55.544Z",
+      "updated_at": "2026-12-29T03:45:15.867Z",
       "context": {
         "actual_minutes": 29
       },
@@ -472,7 +485,7 @@
       "actual": 6,
       "absolute_error": 2.935,
       "signed_error": 2.935,
-      "updated_at": "2026-12-29T03:38:55.544Z",
+      "updated_at": "2026-12-29T03:45:15.867Z",
       "context": {
         "actual_minutes": 20
       },
@@ -507,7 +520,7 @@
       "actual": 14,
       "absolute_error": 1.426,
       "signed_error": 1.426,
-      "updated_at": "2026-12-29T03:38:55.544Z",
+      "updated_at": "2026-12-29T03:45:15.867Z",
       "context": {
         "actual_minutes": 27
       },
@@ -542,7 +555,7 @@
       "actual": 16,
       "absolute_error": 2.987,
       "signed_error": -2.987,
-      "updated_at": "2026-12-29T03:38:55.544Z",
+      "updated_at": "2026-12-29T03:45:15.867Z",
       "context": {
         "actual_minutes": 23
       },
@@ -577,7 +590,7 @@
       "actual": 2,
       "absolute_error": 4.995,
       "signed_error": 4.995,
-      "updated_at": "2026-12-29T03:38:55.544Z",
+      "updated_at": "2026-12-29T03:45:15.867Z",
       "context": {
         "actual_minutes": 6
       },
@@ -618,7 +631,7 @@
       "actual": 14,
       "absolute_error": 0.887,
       "signed_error": 0.887,
-      "updated_at": "2026-12-29T03:38:55.545Z",
+      "updated_at": "2026-12-29T03:45:15.867Z",
       "context": {
         "actual_minutes": 30
       },
@@ -653,7 +666,7 @@
       "actual": 9,
       "absolute_error": 1.851,
       "signed_error": 1.851,
-      "updated_at": "2026-12-29T03:38:55.545Z",
+      "updated_at": "2026-12-29T03:45:15.867Z",
       "context": {
         "actual_minutes": 21
       },
@@ -694,7 +707,7 @@
       "actual": 5,
       "absolute_error": 1.017,
       "signed_error": 1.017,
-      "updated_at": "2026-12-29T03:38:55.545Z",
+      "updated_at": "2026-12-29T03:45:15.867Z",
       "context": {
         "actual_minutes": 25
       },
@@ -729,7 +742,7 @@
       "actual": 5,
       "absolute_error": 0.863,
       "signed_error": 0.863,
-      "updated_at": "2026-12-29T03:38:55.545Z",
+      "updated_at": "2026-12-29T03:45:15.867Z",
       "context": {
         "actual_minutes": 18
       },
@@ -770,7 +783,7 @@
       "actual": 2,
       "absolute_error": 1.444,
       "signed_error": 1.444,
-      "updated_at": "2026-12-29T03:38:55.545Z",
+      "updated_at": "2026-12-29T03:45:15.867Z",
       "context": {
         "actual_minutes": 16
       },
@@ -805,7 +818,7 @@
       "actual": 1,
       "absolute_error": 2.449,
       "signed_error": 2.449,
-      "updated_at": "2026-12-29T03:38:55.545Z",
+      "updated_at": "2026-12-29T03:45:15.867Z",
       "context": {
         "actual_minutes": 3
       },
@@ -846,7 +859,7 @@
       "actual": 5,
       "absolute_error": 7.191,
       "signed_error": 7.191,
-      "updated_at": "2026-12-29T03:38:55.545Z",
+      "updated_at": "2026-12-29T03:45:15.867Z",
       "context": {
         "actual_minutes": 22
       },
@@ -881,7 +894,7 @@
       "actual": 0,
       "absolute_error": 7.578,
       "signed_error": 7.578,
-      "updated_at": "2026-12-29T03:38:55.545Z",
+      "updated_at": "2026-12-29T03:45:15.867Z",
       "context": {
         "actual_minutes": 7
       },
@@ -918,163 +931,472 @@
     },
     {
       "id": "2026-12-29T01:00:00Z|CLE|donovan mitchell|pts",
-      "status": "jogo_nao_finalizado",
-      "actual": null,
-      "absolute_error": null,
-      "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.545Z"
+      "status": "apurado",
+      "actual": 24,
+      "absolute_error": 0.202,
+      "signed_error": -0.202,
+      "updated_at": "2026-12-29T03:45:15.867Z",
+      "context": {
+        "actual_minutes": 36
+      },
+      "target_correct": true,
+      "analysis": {
+        "fatores": [
+          {
+            "id": "desfalques_time",
+            "tipo": "contexto_pre_jogo",
+            "quantidade": 2,
+            "texto": "2 ausência(s) registrada(s) na equipe antes do jogo"
+          }
+        ],
+        "resumo": "Fatores associados ao resultado; não demonstram causalidade."
+      }
     },
     {
       "id": "2026-12-29T01:00:00Z|BOS|jayson tatum|pts",
-      "status": "jogo_nao_finalizado",
-      "actual": null,
-      "absolute_error": null,
-      "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.545Z"
+      "status": "apurado",
+      "actual": 22,
+      "absolute_error": 8.053,
+      "signed_error": 8.053,
+      "updated_at": "2026-12-29T03:45:15.867Z",
+      "context": {
+        "actual_minutes": 34
+      },
+      "target_correct": false,
+      "analysis": {
+        "fatores": [
+          {
+            "id": "desfalques_adversario",
+            "tipo": "contexto_pre_jogo",
+            "quantidade": 2,
+            "texto": "2 ausência(s) no adversário antes do jogo"
+          }
+        ],
+        "resumo": "Fatores associados ao resultado; não demonstram causalidade."
+      }
     },
     {
       "id": "2026-12-29T01:00:00Z|CLE|james harden|ast",
-      "status": "jogo_nao_finalizado",
-      "actual": null,
-      "absolute_error": null,
-      "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.545Z"
+      "status": "apurado",
+      "actual": 4,
+      "absolute_error": 2.905,
+      "signed_error": 2.905,
+      "updated_at": "2026-12-29T03:45:15.867Z",
+      "context": {
+        "actual_minutes": 36
+      },
+      "target_correct": false,
+      "analysis": {
+        "fatores": [
+          {
+            "id": "desfalques_time",
+            "tipo": "contexto_pre_jogo",
+            "quantidade": 2,
+            "texto": "2 ausência(s) registrada(s) na equipe antes do jogo"
+          }
+        ],
+        "resumo": "Fatores associados ao resultado; não demonstram causalidade."
+      }
     },
     {
       "id": "2026-12-29T01:00:00Z|CLE|jarrett allen|reb",
-      "status": "jogo_nao_finalizado",
-      "actual": null,
-      "absolute_error": null,
-      "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.545Z"
+      "status": "apurado",
+      "actual": 6,
+      "absolute_error": 2.621,
+      "signed_error": 2.621,
+      "updated_at": "2026-12-29T03:45:15.867Z",
+      "context": {
+        "actual_minutes": 27
+      },
+      "target_correct": false,
+      "analysis": {
+        "fatores": [
+          {
+            "id": "desfalques_time",
+            "tipo": "contexto_pre_jogo",
+            "quantidade": 2,
+            "texto": "2 ausência(s) registrada(s) na equipe antes do jogo"
+          }
+        ],
+        "resumo": "Fatores associados ao resultado; não demonstram causalidade."
+      }
     },
     {
       "id": "2026-12-29T01:00:00Z|CLE|evan mobley|reb",
-      "status": "jogo_nao_finalizado",
-      "actual": null,
-      "absolute_error": null,
-      "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.545Z"
+      "status": "apurado",
+      "actual": 8,
+      "absolute_error": 0.163,
+      "signed_error": 0.163,
+      "updated_at": "2026-12-29T03:45:15.867Z",
+      "context": {
+        "actual_minutes": 34
+      },
+      "target_correct": false,
+      "analysis": {
+        "fatores": [
+          {
+            "id": "desfalques_time",
+            "tipo": "contexto_pre_jogo",
+            "quantidade": 2,
+            "texto": "2 ausência(s) registrada(s) na equipe antes do jogo"
+          }
+        ],
+        "resumo": "Fatores associados ao resultado; não demonstram causalidade."
+      }
     },
     {
       "id": "2026-12-29T01:00:00Z|BOS|derrick white|pts",
-      "status": "jogo_nao_finalizado",
-      "actual": null,
-      "absolute_error": null,
-      "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.545Z"
+      "status": "apurado",
+      "actual": 12,
+      "absolute_error": 3.635,
+      "signed_error": 3.635,
+      "updated_at": "2026-12-29T03:45:15.867Z",
+      "context": {
+        "actual_minutes": 33
+      },
+      "target_correct": false,
+      "analysis": {
+        "fatores": [
+          {
+            "id": "desfalques_adversario",
+            "tipo": "contexto_pre_jogo",
+            "quantidade": 2,
+            "texto": "2 ausência(s) no adversário antes do jogo"
+          }
+        ],
+        "resumo": "Fatores associados ao resultado; não demonstram causalidade."
+      }
     },
     {
       "id": "2026-12-29T01:00:00Z|CLE|meleek thomas|pts",
-      "status": "jogo_nao_finalizado",
-      "actual": null,
-      "absolute_error": null,
-      "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.545Z"
+      "status": "apurado",
+      "actual": 2,
+      "absolute_error": 6.89,
+      "signed_error": 6.89,
+      "updated_at": "2026-12-29T03:45:15.867Z",
+      "context": {
+        "actual_minutes": 6
+      },
+      "target_correct": false,
+      "analysis": {
+        "fatores": [
+          {
+            "id": "minutos_abaixo",
+            "tipo": "observado",
+            "valor": -13.6,
+            "texto": "Atuou 13.6 min abaixo da referência pré-jogo"
+          },
+          {
+            "id": "desfalques_time",
+            "tipo": "contexto_pre_jogo",
+            "quantidade": 2,
+            "texto": "2 ausência(s) registrada(s) na equipe antes do jogo"
+          }
+        ],
+        "resumo": "Fatores associados ao resultado; não demonstram causalidade."
+      }
     },
     {
       "id": "2026-12-29T01:00:00Z|BOS|mitchell robinson|reb",
-      "status": "jogo_nao_finalizado",
-      "actual": null,
-      "absolute_error": null,
-      "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.546Z"
+      "status": "apurado",
+      "actual": 6,
+      "absolute_error": 1.254,
+      "signed_error": 1.254,
+      "updated_at": "2026-12-29T03:45:15.868Z",
+      "context": {
+        "actual_minutes": 20
+      },
+      "target_correct": false,
+      "analysis": {
+        "fatores": [
+          {
+            "id": "desfalques_adversario",
+            "tipo": "contexto_pre_jogo",
+            "quantidade": 2,
+            "texto": "2 ausência(s) no adversário antes do jogo"
+          }
+        ],
+        "resumo": "Fatores associados ao resultado; não demonstram causalidade."
+      }
     },
     {
       "id": "2026-12-29T01:00:00Z|CLE|mario hezonja|reb",
-      "status": "jogo_nao_finalizado",
+      "status": "nao_atuou",
       "actual": null,
       "absolute_error": null,
       "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.546Z"
+      "updated_at": "2026-12-29T03:45:15.868Z"
     },
     {
       "id": "2026-12-29T01:00:00Z|BOS|paul george|pts",
-      "status": "jogo_nao_finalizado",
-      "actual": null,
-      "absolute_error": null,
-      "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.546Z"
+      "status": "apurado",
+      "actual": 20,
+      "absolute_error": 1.192,
+      "signed_error": -1.192,
+      "updated_at": "2026-12-29T03:45:15.868Z",
+      "context": {
+        "actual_minutes": 35
+      },
+      "target_correct": true,
+      "analysis": {
+        "fatores": [
+          {
+            "id": "desfalques_adversario",
+            "tipo": "contexto_pre_jogo",
+            "quantidade": 2,
+            "texto": "2 ausência(s) no adversário antes do jogo"
+          }
+        ],
+        "resumo": "Fatores associados ao resultado; não demonstram causalidade."
+      }
     },
     {
       "id": "2026-12-29T01:00:00Z|BOS|neemias queta|pts",
-      "status": "jogo_nao_finalizado",
-      "actual": null,
-      "absolute_error": null,
-      "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.546Z"
+      "status": "apurado",
+      "actual": 16,
+      "absolute_error": 3.511,
+      "signed_error": -3.511,
+      "updated_at": "2026-12-29T03:45:15.868Z",
+      "context": {
+        "actual_minutes": 23
+      },
+      "target_correct": true,
+      "analysis": {
+        "fatores": [
+          {
+            "id": "desfalques_adversario",
+            "tipo": "contexto_pre_jogo",
+            "quantidade": 2,
+            "texto": "2 ausência(s) no adversário antes do jogo"
+          }
+        ],
+        "resumo": "Fatores associados ao resultado; não demonstram causalidade."
+      }
     },
     {
       "id": "2026-12-29T01:00:00Z|CLE|peyton watson|pts",
-      "status": "jogo_nao_finalizado",
-      "actual": null,
-      "absolute_error": null,
-      "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.546Z"
+      "status": "apurado",
+      "actual": 17,
+      "absolute_error": 7.276,
+      "signed_error": -7.276,
+      "updated_at": "2026-12-29T03:45:15.868Z",
+      "context": {
+        "actual_minutes": 30
+      },
+      "target_correct": true,
+      "analysis": {
+        "fatores": [
+          {
+            "id": "desfalques_time",
+            "tipo": "contexto_pre_jogo",
+            "quantidade": 2,
+            "texto": "2 ausência(s) registrada(s) na equipe antes do jogo"
+          }
+        ],
+        "resumo": "Fatores associados ao resultado; não demonstram causalidade."
+      }
     },
     {
       "id": "2026-12-29T01:00:00Z|BOS|payton pritchard|pts",
-      "status": "jogo_nao_finalizado",
-      "actual": null,
-      "absolute_error": null,
-      "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.546Z"
+      "status": "apurado",
+      "actual": 28,
+      "absolute_error": 13.86,
+      "signed_error": -13.86,
+      "updated_at": "2026-12-29T03:45:15.868Z",
+      "context": {
+        "actual_minutes": 34
+      },
+      "target_correct": true,
+      "analysis": {
+        "fatores": [
+          {
+            "id": "desfalques_adversario",
+            "tipo": "contexto_pre_jogo",
+            "quantidade": 2,
+            "texto": "2 ausência(s) no adversário antes do jogo"
+          }
+        ],
+        "resumo": "Fatores associados ao resultado; não demonstram causalidade."
+      }
     },
     {
       "id": "2026-12-29T01:00:00Z|BOS|jordan walsh|reb",
-      "status": "jogo_nao_finalizado",
-      "actual": null,
-      "absolute_error": null,
-      "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.546Z"
+      "status": "apurado",
+      "actual": 3,
+      "absolute_error": 1.027,
+      "signed_error": 1.027,
+      "updated_at": "2026-12-29T03:45:15.868Z",
+      "context": {
+        "actual_minutes": 18
+      },
+      "target_correct": false,
+      "analysis": {
+        "fatores": [
+          {
+            "id": "desfalques_adversario",
+            "tipo": "contexto_pre_jogo",
+            "quantidade": 2,
+            "texto": "2 ausência(s) no adversário antes do jogo"
+          }
+        ],
+        "resumo": "Fatores associados ao resultado; não demonstram causalidade."
+      }
     },
     {
       "id": "2026-12-29T01:00:00Z|CLE|thomas bryant|reb",
-      "status": "jogo_nao_finalizado",
-      "actual": null,
-      "absolute_error": null,
-      "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.546Z"
+      "status": "apurado",
+      "actual": 1,
+      "absolute_error": 2.74,
+      "signed_error": 2.74,
+      "updated_at": "2026-12-29T03:45:15.868Z",
+      "context": {
+        "actual_minutes": 11
+      },
+      "target_correct": false,
+      "analysis": {
+        "fatores": [
+          {
+            "id": "desfalques_time",
+            "tipo": "contexto_pre_jogo",
+            "quantidade": 2,
+            "texto": "2 ausência(s) registrada(s) na equipe antes do jogo"
+          }
+        ],
+        "resumo": "Fatores associados ao resultado; não demonstram causalidade."
+      }
     },
     {
       "id": "2026-12-29T01:00:00Z|CLE|sam merrill|pts",
-      "status": "jogo_nao_finalizado",
-      "actual": null,
-      "absolute_error": null,
-      "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.546Z"
+      "status": "apurado",
+      "actual": 15,
+      "absolute_error": 5.49,
+      "signed_error": -5.49,
+      "updated_at": "2026-12-29T03:45:15.868Z",
+      "context": {
+        "actual_minutes": 32
+      },
+      "target_correct": true,
+      "analysis": {
+        "fatores": [
+          {
+            "id": "desfalques_time",
+            "tipo": "contexto_pre_jogo",
+            "quantidade": 2,
+            "texto": "2 ausência(s) registrada(s) na equipe antes do jogo"
+          }
+        ],
+        "resumo": "Fatores associados ao resultado; não demonstram causalidade."
+      }
     },
     {
       "id": "2026-12-29T01:00:00Z|BOS|baylor scheierman|reb",
-      "status": "jogo_nao_finalizado",
-      "actual": null,
-      "absolute_error": null,
-      "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.546Z"
+      "status": "apurado",
+      "actual": 4,
+      "absolute_error": 2.094,
+      "signed_error": 2.094,
+      "updated_at": "2026-12-29T03:45:15.868Z",
+      "context": {
+        "actual_minutes": 16
+      },
+      "target_correct": false,
+      "analysis": {
+        "fatores": [
+          {
+            "id": "minutos_abaixo",
+            "tipo": "observado",
+            "valor": -7.6,
+            "texto": "Atuou 7.6 min abaixo da referência pré-jogo"
+          },
+          {
+            "id": "desfalques_adversario",
+            "tipo": "contexto_pre_jogo",
+            "quantidade": 2,
+            "texto": "2 ausência(s) no adversário antes do jogo"
+          }
+        ],
+        "resumo": "Fatores associados ao resultado; não demonstram causalidade."
+      }
     },
     {
       "id": "2026-12-29T01:00:00Z|CLE|tyrese proctor|pts",
-      "status": "jogo_nao_finalizado",
-      "actual": null,
-      "absolute_error": null,
-      "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.546Z"
+      "status": "apurado",
+      "actual": 5,
+      "absolute_error": 2.012,
+      "signed_error": 2.012,
+      "updated_at": "2026-12-29T03:45:15.868Z",
+      "context": {
+        "actual_minutes": 12
+      },
+      "target_correct": false,
+      "analysis": {
+        "fatores": [
+          {
+            "id": "minutos_abaixo",
+            "tipo": "observado",
+            "valor": -8.8,
+            "texto": "Atuou 8.8 min abaixo da referência pré-jogo"
+          },
+          {
+            "id": "desfalques_time",
+            "tipo": "contexto_pre_jogo",
+            "quantidade": 2,
+            "texto": "2 ausência(s) registrada(s) na equipe antes do jogo"
+          }
+        ],
+        "resumo": "Fatores associados ao resultado; não demonstram causalidade."
+      }
     },
     {
       "id": "2026-12-29T01:00:00Z|BOS|sam hauser|tres",
-      "status": "jogo_nao_finalizado",
-      "actual": null,
-      "absolute_error": null,
-      "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.546Z"
+      "status": "apurado",
+      "actual": 2,
+      "absolute_error": 0.019,
+      "signed_error": -0.019,
+      "updated_at": "2026-12-29T03:45:15.868Z",
+      "context": {
+        "actual_minutes": 17
+      },
+      "target_correct": true,
+      "analysis": {
+        "fatores": [
+          {
+            "id": "desfalques_adversario",
+            "tipo": "contexto_pre_jogo",
+            "quantidade": 2,
+            "texto": "2 ausência(s) no adversário antes do jogo"
+          }
+        ],
+        "resumo": "Fatores associados ao resultado; não demonstram causalidade."
+      }
     },
     {
       "id": "2026-12-29T01:00:00Z|BOS|luka garza|reb",
-      "status": "jogo_nao_finalizado",
-      "actual": null,
-      "absolute_error": null,
-      "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.546Z"
+      "status": "apurado",
+      "actual": 1,
+      "absolute_error": 2.321,
+      "signed_error": 2.321,
+      "updated_at": "2026-12-29T03:45:15.868Z",
+      "context": {
+        "actual_minutes": 5
+      },
+      "target_correct": false,
+      "analysis": {
+        "fatores": [
+          {
+            "id": "minutos_abaixo",
+            "tipo": "observado",
+            "valor": -13.2,
+            "texto": "Atuou 13.2 min abaixo da referência pré-jogo"
+          },
+          {
+            "id": "desfalques_adversario",
+            "tipo": "contexto_pre_jogo",
+            "quantidade": 2,
+            "texto": "2 ausência(s) no adversário antes do jogo"
+          }
+        ],
+        "resumo": "Fatores associados ao resultado; não demonstram causalidade."
+      }
     },
     {
       "id": "2026-12-29T02:00:00Z|PHX|devin booker|pts",
@@ -1082,7 +1404,7 @@
       "actual": null,
       "absolute_error": null,
       "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.546Z"
+      "updated_at": "2026-12-29T03:45:15.868Z"
     },
     {
       "id": "2026-12-29T02:00:00Z|GSW|brandin podziemski|pts",
@@ -1090,7 +1412,7 @@
       "actual": null,
       "absolute_error": null,
       "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.546Z"
+      "updated_at": "2026-12-29T03:45:15.868Z"
     },
     {
       "id": "2026-12-29T02:00:00Z|PHX|miles bridges|pts",
@@ -1098,7 +1420,7 @@
       "actual": null,
       "absolute_error": null,
       "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.546Z"
+      "updated_at": "2026-12-29T03:45:15.868Z"
     },
     {
       "id": "2026-12-29T02:00:00Z|GSW|yaxel lendeborg|reb",
@@ -1106,7 +1428,7 @@
       "actual": null,
       "absolute_error": null,
       "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.546Z"
+      "updated_at": "2026-12-29T03:45:15.868Z"
     },
     {
       "id": "2026-12-29T02:00:00Z|GSW|charles bassey|pts",
@@ -1114,7 +1436,7 @@
       "actual": null,
       "absolute_error": null,
       "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.546Z"
+      "updated_at": "2026-12-29T03:45:15.868Z"
     },
     {
       "id": "2026-12-29T02:00:00Z|PHX|khaman maluach|reb",
@@ -1122,7 +1444,7 @@
       "actual": null,
       "absolute_error": null,
       "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.546Z"
+      "updated_at": "2026-12-29T03:45:15.868Z"
     },
     {
       "id": "2026-12-29T02:00:00Z|GSW|brandon williams|pts",
@@ -1130,7 +1452,7 @@
       "actual": null,
       "absolute_error": null,
       "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.546Z"
+      "updated_at": "2026-12-29T03:45:15.868Z"
     },
     {
       "id": "2026-12-29T02:00:00Z|PHX|jordan goodwin|reb",
@@ -1138,7 +1460,7 @@
       "actual": null,
       "absolute_error": null,
       "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.546Z"
+      "updated_at": "2026-12-29T03:45:15.868Z"
     },
     {
       "id": "2026-12-29T02:00:00Z|PHX|dejounte murray|pts",
@@ -1146,7 +1468,7 @@
       "actual": null,
       "absolute_error": null,
       "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.546Z"
+      "updated_at": "2026-12-29T03:45:15.868Z"
     },
     {
       "id": "2026-12-29T02:00:00Z|PHX|ryan dunn|reb",
@@ -1154,7 +1476,7 @@
       "actual": null,
       "absolute_error": null,
       "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.546Z"
+      "updated_at": "2026-12-29T03:45:15.868Z"
     },
     {
       "id": "2026-12-29T02:00:00Z|PHX|oso ighodaro|reb",
@@ -1162,7 +1484,7 @@
       "actual": null,
       "absolute_error": null,
       "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.546Z"
+      "updated_at": "2026-12-29T03:45:15.868Z"
     },
     {
       "id": "2026-12-29T02:00:00Z|PHX|collin gillespie|pts",
@@ -1170,7 +1492,7 @@
       "actual": null,
       "absolute_error": null,
       "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.546Z"
+      "updated_at": "2026-12-29T03:45:15.868Z"
     },
     {
       "id": "2026-12-29T02:00:00Z|GSW|gui santos|reb",
@@ -1178,7 +1500,7 @@
       "actual": null,
       "absolute_error": null,
       "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.546Z"
+      "updated_at": "2026-12-29T03:45:15.868Z"
     },
     {
       "id": "2026-12-29T03:30:00Z|DEN|nikola jokic|pts",
@@ -1186,7 +1508,7 @@
       "actual": null,
       "absolute_error": null,
       "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.546Z"
+      "updated_at": "2026-12-29T03:45:15.868Z"
     },
     {
       "id": "2026-12-29T03:30:00Z|MIN|jaden mcdaniels|pts",
@@ -1194,7 +1516,7 @@
       "actual": null,
       "absolute_error": null,
       "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.546Z"
+      "updated_at": "2026-12-29T03:45:15.868Z"
     },
     {
       "id": "2026-12-29T03:30:00Z|DEN|cameron johnson|pts",
@@ -1202,7 +1524,7 @@
       "actual": null,
       "absolute_error": null,
       "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.546Z"
+      "updated_at": "2026-12-29T03:45:15.868Z"
     },
     {
       "id": "2026-12-29T03:30:00Z|DEN|jamal murray|pts",
@@ -1210,7 +1532,7 @@
       "actual": null,
       "absolute_error": null,
       "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.546Z"
+      "updated_at": "2026-12-29T03:45:15.868Z"
     },
     {
       "id": "2026-12-29T03:30:00Z|MIN|rudy gobert|reb",
@@ -1218,7 +1540,7 @@
       "actual": null,
       "absolute_error": null,
       "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.546Z"
+      "updated_at": "2026-12-29T03:45:15.868Z"
     },
     {
       "id": "2026-12-29T03:30:00Z|MIN|lamelo ball|pts",
@@ -1226,7 +1548,7 @@
       "actual": null,
       "absolute_error": null,
       "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.546Z"
+      "updated_at": "2026-12-29T03:45:15.868Z"
     },
     {
       "id": "2026-12-29T03:30:00Z|MIN|ayo dosunmu|pts",
@@ -1234,7 +1556,7 @@
       "actual": null,
       "absolute_error": null,
       "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.546Z"
+      "updated_at": "2026-12-29T03:45:15.868Z"
     },
     {
       "id": "2026-12-29T03:30:00Z|DEN|derrick jones|pts",
@@ -1242,7 +1564,7 @@
       "actual": null,
       "absolute_error": null,
       "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.546Z"
+      "updated_at": "2026-12-29T03:45:15.868Z"
     },
     {
       "id": "2026-12-29T03:30:00Z|DEN|christian braun|reb",
@@ -1250,7 +1572,7 @@
       "actual": null,
       "absolute_error": null,
       "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.546Z"
+      "updated_at": "2026-12-29T03:45:15.868Z"
     },
     {
       "id": "2026-12-29T03:30:00Z|DEN|kris dunn|ast",
@@ -1258,7 +1580,7 @@
       "actual": null,
       "absolute_error": null,
       "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.546Z"
+      "updated_at": "2026-12-29T03:45:15.868Z"
     },
     {
       "id": "2026-12-29T03:30:00Z|MIN|trey lyles|reb",
@@ -1266,7 +1588,7 @@
       "actual": null,
       "absolute_error": null,
       "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.546Z"
+      "updated_at": "2026-12-29T03:45:15.868Z"
     },
     {
       "id": "2026-12-29T03:30:00Z|MIN|jonathan kuminga|pts",
@@ -1274,7 +1596,7 @@
       "actual": null,
       "absolute_error": null,
       "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.546Z"
+      "updated_at": "2026-12-29T03:45:15.868Z"
     },
     {
       "id": "2026-12-29T03:30:00Z|DEN|julian strawther|pts",
@@ -1282,7 +1604,7 @@
       "actual": null,
       "absolute_error": null,
       "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.546Z"
+      "updated_at": "2026-12-29T03:45:15.868Z"
     },
     {
       "id": "2026-12-29T03:30:00Z|MIN|zyon pullin|ast",
@@ -1290,7 +1612,7 @@
       "actual": null,
       "absolute_error": null,
       "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.546Z"
+      "updated_at": "2026-12-29T03:45:15.868Z"
     },
     {
       "id": "2026-12-29T03:30:00Z|DEN|bryce hopkins|reb",
@@ -1298,7 +1620,7 @@
       "actual": null,
       "absolute_error": null,
       "signed_error": null,
-      "updated_at": "2026-12-29T03:38:55.546Z"
+      "updated_at": "2026-12-29T03:45:15.868Z"
     }
   ]
 }
