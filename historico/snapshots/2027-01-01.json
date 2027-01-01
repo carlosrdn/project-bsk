@@ -1,0 +1,4868 @@
+{
+  "schema": 3,
+  "date": "2027-01-01",
+  "season": "2026-27",
+  "captured_at": "2027-01-01T08:29:51.059Z",
+  "model_hash": "67a2c86b3a6fbb9d",
+  "data_hash": "7887b71f2618ac59",
+  "fidelity": "Seleção automática reproduz o ranking de projeções do radar com parâmetros padrão",
+  "notes": [
+    "Apenas projeções pré-jogo, sem valores de cotação.",
+    "Somente partidas ainda não iniciadas no momento da captura."
+  ],
+  "games": [
+    {
+      "start_utc": "2027-01-01T22:00:00Z",
+      "home": "WAS",
+      "away": "SAS",
+      "context": {
+        "home_absences": [
+          "Anthony Davis",
+          "Kyshawn George",
+          "Justin Champagnie",
+          "Draymond Green",
+          "Tristan Vukcevic",
+          "Kristaps Porzingis",
+          "Moses Moody",
+          "Jamir Watkins"
+        ],
+        "away_absences": [
+          "De'Aaron Fox",
+          "Keldon Johnson",
+          "Jayden Quaintance"
+        ],
+        "home_key_rotation_absences": [
+          "Anthony Davis",
+          "Kyshawn George"
+        ],
+        "away_key_rotation_absences": [
+          "De'Aaron Fox"
+        ],
+        "injuries_verified": true
+      },
+      "prediction": {
+        "home_points": 102.607,
+        "away_points": 116.441,
+        "total_points": 219.048,
+        "targets": {
+          "home_points": {
+            "direction": "acima_de",
+            "threshold": 102
+          },
+          "away_points": {
+            "direction": "acima_de",
+            "threshold": 116
+          },
+          "total_points": {
+            "direction": "acima_de",
+            "threshold": 219
+          }
+        },
+        "home_margin": -13.834,
+        "home_win_probability": 0.124,
+        "away_win_probability": 0.876,
+        "favorite": "SAS",
+        "pace": 100.03,
+        "home_injury_impact": 3.574,
+        "away_injury_impact": 0.587,
+        "model": "BSK analisar() · parâmetros padrão gravados antes da partida"
+      }
+    },
+    {
+      "start_utc": "2027-01-02T00:30:00Z",
+      "home": "DET",
+      "away": "ORL",
+      "context": {
+        "home_absences": [
+          "Cade Cunningham",
+          "John Collins",
+          "Taurean Prince",
+          "Ugonna Onyenso"
+        ],
+        "away_absences": [
+          "Franz Wagner",
+          "Paolo Banchero",
+          "Goga Bitadze",
+          "Noah Penda",
+          "Jonathan Isaac",
+          "Izaiyah Nelson"
+        ],
+        "home_key_rotation_absences": [
+          "Cade Cunningham",
+          "John Collins"
+        ],
+        "away_key_rotation_absences": [
+          "Franz Wagner",
+          "Paolo Banchero"
+        ],
+        "injuries_verified": true
+      },
+      "prediction": {
+        "home_points": 110.082,
+        "away_points": 105.432,
+        "total_points": 215.514,
+        "targets": {
+          "home_points": {
+            "direction": "acima_de",
+            "threshold": 110
+          },
+          "away_points": {
+            "direction": "acima_de",
+            "threshold": 105
+          },
+          "total_points": {
+            "direction": "acima_de",
+            "threshold": 215
+          }
+        },
+        "home_margin": 4.651,
+        "home_win_probability": 0.651,
+        "away_win_probability": 0.349,
+        "favorite": "DET",
+        "pace": 98.62,
+        "home_injury_impact": 1.628,
+        "away_injury_impact": 2.193,
+        "model": "BSK analisar() · parâmetros padrão gravados antes da partida"
+      }
+    },
+    {
+      "start_utc": "2027-01-02T00:30:00Z",
+      "home": "TOR",
+      "away": "LAC",
+      "context": {
+        "home_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard",
+          "Trayce Jackson-Davis"
+        ],
+        "away_absences": [
+          "Baba Miller",
+          "Bradley Beal",
+          "Jordan Miller"
+        ],
+        "home_key_rotation_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard"
+        ],
+        "away_key_rotation_absences": [],
+        "injuries_verified": true
+      },
+      "prediction": {
+        "home_points": 114.048,
+        "away_points": 108.332,
+        "total_points": 222.379,
+        "targets": {
+          "home_points": {
+            "direction": "acima_de",
+            "threshold": 114
+          },
+          "away_points": {
+            "direction": "acima_de",
+            "threshold": 108
+          },
+          "total_points": {
+            "direction": "acima_de",
+            "threshold": 222
+          }
+        },
+        "home_margin": 5.716,
+        "home_win_probability": 0.683,
+        "away_win_probability": 0.317,
+        "favorite": "TOR",
+        "pace": 100.185,
+        "home_injury_impact": 2.443,
+        "away_injury_impact": 0,
+        "model": "BSK analisar() · parâmetros padrão gravados antes da partida"
+      }
+    },
+    {
+      "start_utc": "2027-01-02T01:00:00Z",
+      "home": "MIL",
+      "away": "PHI",
+      "context": {
+        "home_absences": [
+          "Jaime Jaquez Jr.",
+          "Ryan Rollins",
+          "Kyle Kuzma",
+          "Myles Turner"
+        ],
+        "away_absences": [
+          "Ariel Hukporti"
+        ],
+        "home_key_rotation_absences": [
+          "Jaime Jaquez Jr.",
+          "Ryan Rollins",
+          "Kyle Kuzma",
+          "Myles Turner"
+        ],
+        "away_key_rotation_absences": [],
+        "injuries_verified": true
+      },
+      "prediction": {
+        "home_points": 109.351,
+        "away_points": 117.366,
+        "total_points": 226.717,
+        "targets": {
+          "home_points": {
+            "direction": "acima_de",
+            "threshold": 109
+          },
+          "away_points": {
+            "direction": "acima_de",
+            "threshold": 117
+          },
+          "total_points": {
+            "direction": "acima_de",
+            "threshold": 226
+          }
+        },
+        "home_margin": -8.015,
+        "home_win_probability": 0.252,
+        "away_win_probability": 0.748,
+        "favorite": "PHI",
+        "pace": 100.73,
+        "home_injury_impact": 1.916,
+        "away_injury_impact": 0.238,
+        "model": "BSK analisar() · parâmetros padrão gravados antes da partida"
+      }
+    },
+    {
+      "start_utc": "2027-01-02T01:30:00Z",
+      "home": "HOU",
+      "away": "DAL",
+      "context": {
+        "home_absences": [
+          "Julian Phillips"
+        ],
+        "away_absences": [
+          "Kyrie Irving",
+          "P.J. Washington",
+          "Tobi Lawal",
+          "Jett Howard",
+          "Dereck Lively II"
+        ],
+        "home_key_rotation_absences": [],
+        "away_key_rotation_absences": [
+          "Kyrie Irving",
+          "P.J. Washington"
+        ],
+        "injuries_verified": true
+      },
+      "prediction": {
+        "home_points": 118.649,
+        "away_points": 109.335,
+        "total_points": 227.984,
+        "targets": {
+          "home_points": {
+            "direction": "acima_de",
+            "threshold": 118
+          },
+          "away_points": {
+            "direction": "acima_de",
+            "threshold": 109
+          },
+          "total_points": {
+            "direction": "acima_de",
+            "threshold": 227
+          }
+        },
+        "home_margin": 9.314,
+        "home_win_probability": 0.781,
+        "away_win_probability": 0.219,
+        "favorite": "HOU",
+        "pace": 100.2,
+        "home_injury_impact": 0.092,
+        "away_injury_impact": 4.389,
+        "model": "BSK analisar() · parâmetros padrão gravados antes da partida"
+      }
+    },
+    {
+      "start_utc": "2027-01-02T02:30:00Z",
+      "home": "UTA",
+      "away": "BOS",
+      "context": {
+        "home_absences": [
+          "Darryn Peterson",
+          "Ace Bailey",
+          "Jusuf Nurkic",
+          "Jaxson Hayes",
+          "Josh Green"
+        ],
+        "away_absences": [],
+        "home_key_rotation_absences": [
+          "Darryn Peterson",
+          "Ace Bailey"
+        ],
+        "away_key_rotation_absences": [],
+        "injuries_verified": true
+      },
+      "prediction": {
+        "home_points": 104.539,
+        "away_points": 116.463,
+        "total_points": 221.003,
+        "targets": {
+          "home_points": {
+            "direction": "acima_de",
+            "threshold": 104
+          },
+          "away_points": {
+            "direction": "acima_de",
+            "threshold": 116
+          },
+          "total_points": {
+            "direction": "acima_de",
+            "threshold": 221
+          }
+        },
+        "home_margin": -11.924,
+        "home_win_probability": 0.16,
+        "away_win_probability": 0.84,
+        "favorite": "BOS",
+        "pace": 100.66,
+        "home_injury_impact": 2.24,
+        "away_injury_impact": 0.717,
+        "model": "BSK analisar() · parâmetros padrão gravados antes da partida"
+      }
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "2027-01-01T22:00:00Z|WAS|aj dybantsa|pts",
+      "jogo_utc": "2027-01-01T22:00:00Z",
+      "team": "WAS",
+      "opponent": "SAS",
+      "player": "AJ Dybantsa",
+      "market": "pts",
+      "classificacao": "principal",
+      "projection": 16.699,
+      "season_mean": 17.27,
+      "last5": 19.4,
+      "sigma": 5.189,
+      "sample": 30,
+      "score": 0.76896,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 16
+      },
+      "context": {
+        "plus_minus_last5": -7,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 33.2,
+        "team_absences": [
+          "Anthony Davis",
+          "Kyshawn George",
+          "Justin Champagnie",
+          "Draymond Green",
+          "Tristan Vukcevic",
+          "Kristaps Porzingis",
+          "Moses Moody",
+          "Jamir Watkins"
+        ],
+        "opponent_absences": [
+          "De'Aaron Fox",
+          "Keldon Johnson",
+          "Jayden Quaintance"
+        ],
+        "team_key_rotation_absences": [
+          "Anthony Davis",
+          "Kyshawn George"
+        ],
+        "opponent_key_rotation_absences": [
+          "De'Aaron Fox"
+        ],
+        "projected_blowout_risk": true,
+        "projected_margin": -13.83
+      },
+      "summary": "Projeção 16,7 · abaixo da média · oscilação histórica ±5,2"
+    },
+    {
+      "id": "2027-01-01T22:00:00Z|WAS|trae young|ast",
+      "jogo_utc": "2027-01-01T22:00:00Z",
+      "team": "WAS",
+      "opponent": "SAS",
+      "player": "Trae Young",
+      "market": "ast",
+      "classificacao": "monitoramento",
+      "projection": 8.908,
+      "season_mean": 9.06,
+      "last5": 9.8,
+      "sigma": 3.198,
+      "sample": 34,
+      "score": 0.73911,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 8
+      },
+      "context": {
+        "plus_minus_last5": -2.2,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 33.4,
+        "team_absences": [
+          "Anthony Davis",
+          "Kyshawn George",
+          "Justin Champagnie",
+          "Draymond Green",
+          "Tristan Vukcevic",
+          "Kristaps Porzingis",
+          "Moses Moody",
+          "Jamir Watkins"
+        ],
+        "opponent_absences": [
+          "De'Aaron Fox",
+          "Keldon Johnson",
+          "Jayden Quaintance"
+        ],
+        "team_key_rotation_absences": [
+          "Anthony Davis",
+          "Kyshawn George"
+        ],
+        "opponent_key_rotation_absences": [
+          "De'Aaron Fox"
+        ],
+        "projected_blowout_risk": true,
+        "projected_margin": -13.83
+      },
+      "summary": "Projeção 8,9 · abaixo da média · oscilação histórica ±3,2"
+    },
+    {
+      "id": "2027-01-01T22:00:00Z|WAS|tre johnson|pts",
+      "jogo_utc": "2027-01-01T22:00:00Z",
+      "team": "WAS",
+      "opponent": "SAS",
+      "player": "Tre Johnson",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 9.24,
+      "season_mean": 9.59,
+      "last5": 10,
+      "sigma": 5.515,
+      "sample": 27,
+      "score": 0.63489,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 9
+      },
+      "context": {
+        "plus_minus_last5": -3.4,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 21.2,
+        "team_absences": [
+          "Anthony Davis",
+          "Kyshawn George",
+          "Justin Champagnie",
+          "Draymond Green",
+          "Tristan Vukcevic",
+          "Kristaps Porzingis",
+          "Moses Moody",
+          "Jamir Watkins"
+        ],
+        "opponent_absences": [
+          "De'Aaron Fox",
+          "Keldon Johnson",
+          "Jayden Quaintance"
+        ],
+        "team_key_rotation_absences": [
+          "Anthony Davis",
+          "Kyshawn George"
+        ],
+        "opponent_key_rotation_absences": [
+          "De'Aaron Fox"
+        ],
+        "projected_blowout_risk": true,
+        "projected_margin": -13.83
+      },
+      "summary": "Projeção 9,2 · abaixo da média · oscilação histórica ±5,5"
+    },
+    {
+      "id": "2027-01-01T22:00:00Z|SAS|victor wembanyama|reb",
+      "jogo_utc": "2027-01-01T22:00:00Z",
+      "team": "SAS",
+      "opponent": "WAS",
+      "player": "Victor Wembanyama",
+      "market": "reb",
+      "classificacao": "observacao",
+      "projection": 12.596,
+      "season_mean": 12.61,
+      "last5": 12.6,
+      "sigma": 4.001,
+      "sample": 33,
+      "score": 0.58912,
+      "warnings": [
+        "Possível redução de minutos"
+      ],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 12
+      },
+      "context": {
+        "plus_minus_last5": 11.4,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 32,
+        "team_absences": [
+          "De'Aaron Fox",
+          "Keldon Johnson",
+          "Jayden Quaintance"
+        ],
+        "opponent_absences": [
+          "Anthony Davis",
+          "Kyshawn George",
+          "Justin Champagnie",
+          "Draymond Green",
+          "Tristan Vukcevic",
+          "Kristaps Porzingis",
+          "Moses Moody",
+          "Jamir Watkins"
+        ],
+        "team_key_rotation_absences": [
+          "De'Aaron Fox"
+        ],
+        "opponent_key_rotation_absences": [
+          "Anthony Davis",
+          "Kyshawn George"
+        ],
+        "projected_blowout_risk": true,
+        "projected_margin": -13.83
+      },
+      "summary": "Projeção 12,6 · em linha com a média · oscilação histórica ±4,0 · Atenção: Possível redução de minutos"
+    },
+    {
+      "id": "2027-01-01T22:00:00Z|SAS|dylan harper|reb",
+      "jogo_utc": "2027-01-01T22:00:00Z",
+      "team": "SAS",
+      "opponent": "WAS",
+      "player": "Dylan Harper",
+      "market": "reb",
+      "classificacao": "observacao",
+      "projection": 5.221,
+      "season_mean": 5.07,
+      "last5": 5.4,
+      "sigma": 1.866,
+      "sample": 29,
+      "score": 0.56093,
+      "warnings": [
+        "Possível redução de minutos"
+      ],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 5
+      },
+      "context": {
+        "plus_minus_last5": 6.4,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 32.4,
+        "team_absences": [
+          "De'Aaron Fox",
+          "Keldon Johnson",
+          "Jayden Quaintance"
+        ],
+        "opponent_absences": [
+          "Anthony Davis",
+          "Kyshawn George",
+          "Justin Champagnie",
+          "Draymond Green",
+          "Tristan Vukcevic",
+          "Kristaps Porzingis",
+          "Moses Moody",
+          "Jamir Watkins"
+        ],
+        "team_key_rotation_absences": [
+          "De'Aaron Fox"
+        ],
+        "opponent_key_rotation_absences": [
+          "Anthony Davis",
+          "Kyshawn George"
+        ],
+        "projected_blowout_risk": true,
+        "projected_margin": -13.83
+      },
+      "summary": "Projeção 5,2 · acima da média · oscilação histórica ±1,9 · Atenção: Possível redução de minutos"
+    },
+    {
+      "id": "2027-01-01T22:00:00Z|SAS|stephon castle|pts",
+      "jogo_utc": "2027-01-01T22:00:00Z",
+      "team": "SAS",
+      "opponent": "WAS",
+      "player": "Stephon Castle",
+      "market": "pts",
+      "classificacao": "observacao",
+      "projection": 18.201,
+      "season_mean": 17.86,
+      "last5": 17.8,
+      "sigma": 6.829,
+      "sample": 36,
+      "score": 0.55341,
+      "warnings": [
+        "Possível redução de minutos"
+      ],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 18
+      },
+      "context": {
+        "plus_minus_last5": 12.8,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 32,
+        "team_absences": [
+          "De'Aaron Fox",
+          "Keldon Johnson",
+          "Jayden Quaintance"
+        ],
+        "opponent_absences": [
+          "Anthony Davis",
+          "Kyshawn George",
+          "Justin Champagnie",
+          "Draymond Green",
+          "Tristan Vukcevic",
+          "Kristaps Porzingis",
+          "Moses Moody",
+          "Jamir Watkins"
+        ],
+        "team_key_rotation_absences": [
+          "De'Aaron Fox"
+        ],
+        "opponent_key_rotation_absences": [
+          "Anthony Davis",
+          "Kyshawn George"
+        ],
+        "projected_blowout_risk": true,
+        "projected_margin": -13.83
+      },
+      "summary": "Projeção 18,2 · acima da média · oscilação histórica ±6,8 · Atenção: Possível redução de minutos"
+    },
+    {
+      "id": "2027-01-01T22:00:00Z|SAS|devin vassell|pts",
+      "jogo_utc": "2027-01-01T22:00:00Z",
+      "team": "SAS",
+      "opponent": "WAS",
+      "player": "Devin Vassell",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 11.913,
+      "season_mean": 12.09,
+      "last5": 11,
+      "sigma": 4.811,
+      "sample": 34,
+      "score": 0.54535,
+      "warnings": [
+        "Possível redução de minutos"
+      ],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 11
+      },
+      "context": {
+        "plus_minus_last5": 16.2,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 31.4,
+        "team_absences": [
+          "De'Aaron Fox",
+          "Keldon Johnson",
+          "Jayden Quaintance"
+        ],
+        "opponent_absences": [
+          "Anthony Davis",
+          "Kyshawn George",
+          "Justin Champagnie",
+          "Draymond Green",
+          "Tristan Vukcevic",
+          "Kristaps Porzingis",
+          "Moses Moody",
+          "Jamir Watkins"
+        ],
+        "team_key_rotation_absences": [
+          "De'Aaron Fox"
+        ],
+        "opponent_key_rotation_absences": [
+          "Anthony Davis",
+          "Kyshawn George"
+        ],
+        "projected_blowout_risk": true,
+        "projected_margin": -13.83
+      },
+      "summary": "Projeção 11,9 · abaixo da média · oscilação histórica ±4,8 · Atenção: Possível redução de minutos"
+    },
+    {
+      "id": "2027-01-01T22:00:00Z|WAS|bub carrington|tres",
+      "jogo_utc": "2027-01-01T22:00:00Z",
+      "team": "WAS",
+      "opponent": "SAS",
+      "player": "Bub Carrington",
+      "market": "tres",
+      "classificacao": "monitoramento",
+      "projection": 1.887,
+      "season_mean": 1.68,
+      "last5": 2.4,
+      "sigma": 1.41,
+      "sample": 19,
+      "score": 0.54365,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 1
+      },
+      "context": {
+        "plus_minus_last5": -4.4,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 20.4,
+        "team_absences": [
+          "Anthony Davis",
+          "Kyshawn George",
+          "Justin Champagnie",
+          "Draymond Green",
+          "Tristan Vukcevic",
+          "Kristaps Porzingis",
+          "Moses Moody",
+          "Jamir Watkins"
+        ],
+        "opponent_absences": [
+          "De'Aaron Fox",
+          "Keldon Johnson",
+          "Jayden Quaintance"
+        ],
+        "team_key_rotation_absences": [
+          "Anthony Davis",
+          "Kyshawn George"
+        ],
+        "opponent_key_rotation_absences": [
+          "De'Aaron Fox"
+        ],
+        "projected_blowout_risk": true,
+        "projected_margin": -13.83
+      },
+      "summary": "Projeção 1,9 · acima da média · oscilação histórica ±1,4"
+    },
+    {
+      "id": "2027-01-01T22:00:00Z|WAS|deandre ayton|reb",
+      "jogo_utc": "2027-01-01T22:00:00Z",
+      "team": "WAS",
+      "opponent": "SAS",
+      "player": "Deandre Ayton",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 6.145,
+      "season_mean": 5.93,
+      "last5": 6.4,
+      "sigma": 2.587,
+      "sample": 14,
+      "score": 0.54156,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 6
+      },
+      "context": {
+        "plus_minus_last5": -6.4,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 17,
+        "team_absences": [
+          "Anthony Davis",
+          "Kyshawn George",
+          "Justin Champagnie",
+          "Draymond Green",
+          "Tristan Vukcevic",
+          "Kristaps Porzingis",
+          "Moses Moody",
+          "Jamir Watkins"
+        ],
+        "opponent_absences": [
+          "De'Aaron Fox",
+          "Keldon Johnson",
+          "Jayden Quaintance"
+        ],
+        "team_key_rotation_absences": [
+          "Anthony Davis",
+          "Kyshawn George"
+        ],
+        "opponent_key_rotation_absences": [
+          "De'Aaron Fox"
+        ],
+        "projected_blowout_risk": true,
+        "projected_margin": -13.83
+      },
+      "summary": "Projeção 6,1 · acima da média · oscilação histórica ±2,6"
+    },
+    {
+      "id": "2027-01-01T22:00:00Z|WAS|alex sarr|reb",
+      "jogo_utc": "2027-01-01T22:00:00Z",
+      "team": "WAS",
+      "opponent": "SAS",
+      "player": "Alex Sarr",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 6.223,
+      "season_mean": 6.06,
+      "last5": 5.4,
+      "sigma": 2.771,
+      "sample": 33,
+      "score": 0.51622,
+      "warnings": [
+        "Situação do jogador: Dúvida"
+      ],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 6
+      },
+      "context": {
+        "plus_minus_last5": 0.2,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 30.6,
+        "team_absences": [
+          "Anthony Davis",
+          "Kyshawn George",
+          "Justin Champagnie",
+          "Draymond Green",
+          "Tristan Vukcevic",
+          "Kristaps Porzingis",
+          "Moses Moody",
+          "Jamir Watkins"
+        ],
+        "opponent_absences": [
+          "De'Aaron Fox",
+          "Keldon Johnson",
+          "Jayden Quaintance"
+        ],
+        "team_key_rotation_absences": [
+          "Anthony Davis",
+          "Kyshawn George"
+        ],
+        "opponent_key_rotation_absences": [
+          "De'Aaron Fox"
+        ],
+        "projected_blowout_risk": true,
+        "projected_margin": -13.83
+      },
+      "summary": "Projeção 6,2 · acima da média · oscilação histórica ±2,8 · Atenção: Situação do jogador: Dúvida"
+    },
+    {
+      "id": "2027-01-01T22:00:00Z|SAS|julian champagnie|reb",
+      "jogo_utc": "2027-01-01T22:00:00Z",
+      "team": "SAS",
+      "opponent": "WAS",
+      "player": "Julian Champagnie",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 5.301,
+      "season_mean": 4.95,
+      "last5": 5.6,
+      "sigma": 2.268,
+      "sample": 37,
+      "score": 0.51577,
+      "warnings": [
+        "Possível redução de minutos"
+      ],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 5
+      },
+      "context": {
+        "plus_minus_last5": 8.8,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 30.8,
+        "team_absences": [
+          "De'Aaron Fox",
+          "Keldon Johnson",
+          "Jayden Quaintance"
+        ],
+        "opponent_absences": [
+          "Anthony Davis",
+          "Kyshawn George",
+          "Justin Champagnie",
+          "Draymond Green",
+          "Tristan Vukcevic",
+          "Kristaps Porzingis",
+          "Moses Moody",
+          "Jamir Watkins"
+        ],
+        "team_key_rotation_absences": [
+          "De'Aaron Fox"
+        ],
+        "opponent_key_rotation_absences": [
+          "Anthony Davis",
+          "Kyshawn George"
+        ],
+        "projected_blowout_risk": true,
+        "projected_margin": -13.83
+      },
+      "summary": "Projeção 5,3 · acima da média · oscilação histórica ±2,3 · Atenção: Possível redução de minutos"
+    },
+    {
+      "id": "2027-01-01T22:00:00Z|SAS|luke kornet|reb",
+      "jogo_utc": "2027-01-01T22:00:00Z",
+      "team": "SAS",
+      "opponent": "WAS",
+      "player": "Luke Kornet",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 4.525,
+      "season_mean": 4.03,
+      "last5": 4.6,
+      "sigma": 2.277,
+      "sample": 29,
+      "score": 0.46897,
+      "warnings": [
+        "Possível redução de minutos"
+      ],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 4
+      },
+      "context": {
+        "plus_minus_last5": 1.4,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 18.4,
+        "team_absences": [
+          "De'Aaron Fox",
+          "Keldon Johnson",
+          "Jayden Quaintance"
+        ],
+        "opponent_absences": [
+          "Anthony Davis",
+          "Kyshawn George",
+          "Justin Champagnie",
+          "Draymond Green",
+          "Tristan Vukcevic",
+          "Kristaps Porzingis",
+          "Moses Moody",
+          "Jamir Watkins"
+        ],
+        "team_key_rotation_absences": [
+          "De'Aaron Fox"
+        ],
+        "opponent_key_rotation_absences": [
+          "Anthony Davis",
+          "Kyshawn George"
+        ],
+        "projected_blowout_risk": true,
+        "projected_margin": -13.83
+      },
+      "summary": "Projeção 4,5 · acima da média · oscilação histórica ±2,3 · Atenção: Possível redução de minutos"
+    },
+    {
+      "id": "2027-01-01T22:00:00Z|WAS|will riley|pts",
+      "jogo_utc": "2027-01-01T22:00:00Z",
+      "team": "WAS",
+      "opponent": "SAS",
+      "player": "Will Riley",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 9.073,
+      "season_mean": 8.12,
+      "last5": 10.6,
+      "sigma": 5.165,
+      "sample": 17,
+      "score": 0.40724,
+      "warnings": [
+        "Situação do jogador: Dúvida"
+      ],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 9
+      },
+      "context": {
+        "plus_minus_last5": 2.4,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 27.6,
+        "team_absences": [
+          "Anthony Davis",
+          "Kyshawn George",
+          "Justin Champagnie",
+          "Draymond Green",
+          "Tristan Vukcevic",
+          "Kristaps Porzingis",
+          "Moses Moody",
+          "Jamir Watkins"
+        ],
+        "opponent_absences": [
+          "De'Aaron Fox",
+          "Keldon Johnson",
+          "Jayden Quaintance"
+        ],
+        "team_key_rotation_absences": [
+          "Anthony Davis",
+          "Kyshawn George"
+        ],
+        "opponent_key_rotation_absences": [
+          "De'Aaron Fox"
+        ],
+        "projected_blowout_risk": true,
+        "projected_margin": -13.83
+      },
+      "summary": "Projeção 9,1 · acima da média · oscilação histórica ±5,2 · Atenção: Situação do jogador: Dúvida"
+    },
+    {
+      "id": "2027-01-01T22:00:00Z|SAS|tobias harris|pts",
+      "jogo_utc": "2027-01-01T22:00:00Z",
+      "team": "SAS",
+      "opponent": "WAS",
+      "player": "Tobias Harris",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 10.523,
+      "season_mean": 10.22,
+      "last5": 9.8,
+      "sigma": 3.829,
+      "sample": 9,
+      "score": 0.02374,
+      "warnings": [
+        "Histórico ainda curto",
+        "Possível redução de minutos"
+      ],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 10
+      },
+      "context": {
+        "plus_minus_last5": 6.4,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 23.8,
+        "team_absences": [
+          "De'Aaron Fox",
+          "Keldon Johnson",
+          "Jayden Quaintance"
+        ],
+        "opponent_absences": [
+          "Anthony Davis",
+          "Kyshawn George",
+          "Justin Champagnie",
+          "Draymond Green",
+          "Tristan Vukcevic",
+          "Kristaps Porzingis",
+          "Moses Moody",
+          "Jamir Watkins"
+        ],
+        "team_key_rotation_absences": [
+          "De'Aaron Fox"
+        ],
+        "opponent_key_rotation_absences": [
+          "Anthony Davis",
+          "Kyshawn George"
+        ],
+        "projected_blowout_risk": true,
+        "projected_margin": -13.83
+      },
+      "summary": "Projeção 10,5 · acima da média · oscilação histórica ±3,8 · Atenção: Histórico ainda curto; Possível redução de minutos"
+    },
+    {
+      "id": "2027-01-02T00:30:00Z|ORL|wendell carter|reb",
+      "jogo_utc": "2027-01-02T00:30:00Z",
+      "team": "ORL",
+      "opponent": "DET",
+      "player": "Wendell Carter Jr.",
+      "market": "reb",
+      "classificacao": "principal",
+      "projection": 7.865,
+      "season_mean": 8.44,
+      "last5": 6.8,
+      "sigma": 2.64,
+      "sample": 32,
+      "score": 0.76172,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 7
+      },
+      "context": {
+        "plus_minus_last5": 2.6,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 30.4,
+        "team_absences": [
+          "Franz Wagner",
+          "Paolo Banchero",
+          "Goga Bitadze",
+          "Noah Penda",
+          "Jonathan Isaac",
+          "Izaiyah Nelson"
+        ],
+        "opponent_absences": [
+          "Cade Cunningham",
+          "John Collins",
+          "Taurean Prince",
+          "Ugonna Onyenso"
+        ],
+        "team_key_rotation_absences": [
+          "Franz Wagner",
+          "Paolo Banchero"
+        ],
+        "opponent_key_rotation_absences": [
+          "Cade Cunningham",
+          "John Collins"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 4.65
+      },
+      "summary": "Projeção 7,9 · abaixo da média · oscilação histórica ±2,6"
+    },
+    {
+      "id": "2027-01-02T00:30:00Z|DET|ausar thompson|pts",
+      "jogo_utc": "2027-01-02T00:30:00Z",
+      "team": "DET",
+      "opponent": "ORL",
+      "player": "Ausar Thompson",
+      "market": "pts",
+      "classificacao": "principal",
+      "projection": 10.512,
+      "season_mean": 11.25,
+      "last5": 10.2,
+      "sigma": 3.584,
+      "sample": 32,
+      "score": 0.75839,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 10
+      },
+      "context": {
+        "plus_minus_last5": 3,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 27.6,
+        "team_absences": [
+          "Cade Cunningham",
+          "John Collins",
+          "Taurean Prince",
+          "Ugonna Onyenso"
+        ],
+        "opponent_absences": [
+          "Franz Wagner",
+          "Paolo Banchero",
+          "Goga Bitadze",
+          "Noah Penda",
+          "Jonathan Isaac",
+          "Izaiyah Nelson"
+        ],
+        "team_key_rotation_absences": [
+          "Cade Cunningham",
+          "John Collins"
+        ],
+        "opponent_key_rotation_absences": [
+          "Franz Wagner",
+          "Paolo Banchero"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 4.65
+      },
+      "summary": "Projeção 10,5 · abaixo da média · oscilação histórica ±3,6"
+    },
+    {
+      "id": "2027-01-02T00:30:00Z|ORL|desmond bane|pts",
+      "jogo_utc": "2027-01-02T00:30:00Z",
+      "team": "ORL",
+      "opponent": "DET",
+      "player": "Desmond Bane",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 18.427,
+      "season_mean": 19.34,
+      "last5": 20.2,
+      "sigma": 6.592,
+      "sample": 32,
+      "score": 0.7458,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 18
+      },
+      "context": {
+        "plus_minus_last5": 7.8,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 31.6,
+        "team_absences": [
+          "Franz Wagner",
+          "Paolo Banchero",
+          "Goga Bitadze",
+          "Noah Penda",
+          "Jonathan Isaac",
+          "Izaiyah Nelson"
+        ],
+        "opponent_absences": [
+          "Cade Cunningham",
+          "John Collins",
+          "Taurean Prince",
+          "Ugonna Onyenso"
+        ],
+        "team_key_rotation_absences": [
+          "Franz Wagner",
+          "Paolo Banchero"
+        ],
+        "opponent_key_rotation_absences": [
+          "Cade Cunningham",
+          "John Collins"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 4.65
+      },
+      "summary": "Projeção 18,4 · abaixo da média · oscilação histórica ±6,6"
+    },
+    {
+      "id": "2027-01-02T00:30:00Z|DET|duncan robinson|pts",
+      "jogo_utc": "2027-01-02T00:30:00Z",
+      "team": "DET",
+      "opponent": "ORL",
+      "player": "Duncan Robinson",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 14.328,
+      "season_mean": 15.08,
+      "last5": 13.8,
+      "sigma": 5.357,
+      "sample": 26,
+      "score": 0.73786,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 14
+      },
+      "context": {
+        "plus_minus_last5": 8,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 28.6,
+        "team_absences": [
+          "Cade Cunningham",
+          "John Collins",
+          "Taurean Prince",
+          "Ugonna Onyenso"
+        ],
+        "opponent_absences": [
+          "Franz Wagner",
+          "Paolo Banchero",
+          "Goga Bitadze",
+          "Noah Penda",
+          "Jonathan Isaac",
+          "Izaiyah Nelson"
+        ],
+        "team_key_rotation_absences": [
+          "Cade Cunningham",
+          "John Collins"
+        ],
+        "opponent_key_rotation_absences": [
+          "Franz Wagner",
+          "Paolo Banchero"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 4.65
+      },
+      "summary": "Projeção 14,3 · abaixo da média · oscilação histórica ±5,4"
+    },
+    {
+      "id": "2027-01-02T00:30:00Z|ORL|tristan da silva|pts",
+      "jogo_utc": "2027-01-02T00:30:00Z",
+      "team": "ORL",
+      "opponent": "DET",
+      "player": "Tristan da Silva",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 13.643,
+      "season_mean": 13.9,
+      "last5": 12.8,
+      "sigma": 5.151,
+      "sample": 31,
+      "score": 0.72962,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 13
+      },
+      "context": {
+        "plus_minus_last5": 0.4,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 32.8,
+        "team_absences": [
+          "Franz Wagner",
+          "Paolo Banchero",
+          "Goga Bitadze",
+          "Noah Penda",
+          "Jonathan Isaac",
+          "Izaiyah Nelson"
+        ],
+        "opponent_absences": [
+          "Cade Cunningham",
+          "John Collins",
+          "Taurean Prince",
+          "Ugonna Onyenso"
+        ],
+        "team_key_rotation_absences": [
+          "Franz Wagner",
+          "Paolo Banchero"
+        ],
+        "opponent_key_rotation_absences": [
+          "Cade Cunningham",
+          "John Collins"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 4.65
+      },
+      "summary": "Projeção 13,6 · abaixo da média · oscilação histórica ±5,2"
+    },
+    {
+      "id": "2027-01-02T00:30:00Z|DET|paul reed|reb",
+      "jogo_utc": "2027-01-02T00:30:00Z",
+      "team": "DET",
+      "opponent": "ORL",
+      "player": "Paul Reed",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 6.486,
+      "season_mean": 6.85,
+      "last5": 7.2,
+      "sigma": 2.607,
+      "sample": 27,
+      "score": 0.7243,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 6
+      },
+      "context": {
+        "plus_minus_last5": 2.2,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 21.2,
+        "team_absences": [
+          "Cade Cunningham",
+          "John Collins",
+          "Taurean Prince",
+          "Ugonna Onyenso"
+        ],
+        "opponent_absences": [
+          "Franz Wagner",
+          "Paolo Banchero",
+          "Goga Bitadze",
+          "Noah Penda",
+          "Jonathan Isaac",
+          "Izaiyah Nelson"
+        ],
+        "team_key_rotation_absences": [
+          "Cade Cunningham",
+          "John Collins"
+        ],
+        "opponent_key_rotation_absences": [
+          "Franz Wagner",
+          "Paolo Banchero"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 4.65
+      },
+      "summary": "Projeção 6,5 · abaixo da média · oscilação histórica ±2,6"
+    },
+    {
+      "id": "2027-01-02T00:30:00Z|DET|isaiah joe|pts",
+      "jogo_utc": "2027-01-02T00:30:00Z",
+      "team": "DET",
+      "opponent": "ORL",
+      "player": "Isaiah Joe",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 16.646,
+      "season_mean": 15.33,
+      "last5": 18.4,
+      "sigma": 6.006,
+      "sample": 21,
+      "score": 0.71849,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 16
+      },
+      "context": {
+        "plus_minus_last5": 1.2,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 29.8,
+        "team_absences": [
+          "Cade Cunningham",
+          "John Collins",
+          "Taurean Prince",
+          "Ugonna Onyenso"
+        ],
+        "opponent_absences": [
+          "Franz Wagner",
+          "Paolo Banchero",
+          "Goga Bitadze",
+          "Noah Penda",
+          "Jonathan Isaac",
+          "Izaiyah Nelson"
+        ],
+        "team_key_rotation_absences": [
+          "Cade Cunningham",
+          "John Collins"
+        ],
+        "opponent_key_rotation_absences": [
+          "Franz Wagner",
+          "Paolo Banchero"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 4.65
+      },
+      "summary": "Projeção 16,6 · acima da média · oscilação histórica ±6,0"
+    },
+    {
+      "id": "2027-01-02T00:30:00Z|ORL|anthony black|reb",
+      "jogo_utc": "2027-01-02T00:30:00Z",
+      "team": "ORL",
+      "opponent": "DET",
+      "player": "Anthony Black",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 5.486,
+      "season_mean": 5.17,
+      "last5": 5.8,
+      "sigma": 2.257,
+      "sample": 29,
+      "score": 0.69607,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 5
+      },
+      "context": {
+        "plus_minus_last5": 0.4,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 32.6,
+        "team_absences": [
+          "Franz Wagner",
+          "Paolo Banchero",
+          "Goga Bitadze",
+          "Noah Penda",
+          "Jonathan Isaac",
+          "Izaiyah Nelson"
+        ],
+        "opponent_absences": [
+          "Cade Cunningham",
+          "John Collins",
+          "Taurean Prince",
+          "Ugonna Onyenso"
+        ],
+        "team_key_rotation_absences": [
+          "Franz Wagner",
+          "Paolo Banchero"
+        ],
+        "opponent_key_rotation_absences": [
+          "Cade Cunningham",
+          "John Collins"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 4.65
+      },
+      "summary": "Projeção 5,5 · acima da média · oscilação histórica ±2,3"
+    },
+    {
+      "id": "2027-01-02T00:30:00Z|ORL|jalen suggs|reb",
+      "jogo_utc": "2027-01-02T00:30:00Z",
+      "team": "ORL",
+      "opponent": "DET",
+      "player": "Jalen Suggs",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 5.317,
+      "season_mean": 5.32,
+      "last5": 4.6,
+      "sigma": 2.339,
+      "sample": 25,
+      "score": 0.69457,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 5
+      },
+      "context": {
+        "plus_minus_last5": 1.8,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 31.4,
+        "team_absences": [
+          "Franz Wagner",
+          "Paolo Banchero",
+          "Goga Bitadze",
+          "Noah Penda",
+          "Jonathan Isaac",
+          "Izaiyah Nelson"
+        ],
+        "opponent_absences": [
+          "Cade Cunningham",
+          "John Collins",
+          "Taurean Prince",
+          "Ugonna Onyenso"
+        ],
+        "team_key_rotation_absences": [
+          "Franz Wagner",
+          "Paolo Banchero"
+        ],
+        "opponent_key_rotation_absences": [
+          "Cade Cunningham",
+          "John Collins"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 4.65
+      },
+      "summary": "Projeção 5,3 · em linha com a média · oscilação histórica ±2,3"
+    },
+    {
+      "id": "2027-01-02T00:30:00Z|ORL|nikola vucevic|reb",
+      "jogo_utc": "2027-01-02T00:30:00Z",
+      "team": "ORL",
+      "opponent": "DET",
+      "player": "Nikola Vucevic",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 7.688,
+      "season_mean": 6.45,
+      "last5": 8.6,
+      "sigma": 2.873,
+      "sample": 20,
+      "score": 0.69186,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 7
+      },
+      "context": {
+        "plus_minus_last5": 6.6,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 26.4,
+        "team_absences": [
+          "Franz Wagner",
+          "Paolo Banchero",
+          "Goga Bitadze",
+          "Noah Penda",
+          "Jonathan Isaac",
+          "Izaiyah Nelson"
+        ],
+        "opponent_absences": [
+          "Cade Cunningham",
+          "John Collins",
+          "Taurean Prince",
+          "Ugonna Onyenso"
+        ],
+        "team_key_rotation_absences": [
+          "Franz Wagner",
+          "Paolo Banchero"
+        ],
+        "opponent_key_rotation_absences": [
+          "Cade Cunningham",
+          "John Collins"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 4.65
+      },
+      "summary": "Projeção 7,7 · acima da média · oscilação histórica ±2,9"
+    },
+    {
+      "id": "2027-01-02T00:30:00Z|DET|daniss jenkins|pts",
+      "jogo_utc": "2027-01-02T00:30:00Z",
+      "team": "DET",
+      "opponent": "ORL",
+      "player": "Daniss Jenkins",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 14.147,
+      "season_mean": 14.91,
+      "last5": 12.8,
+      "sigma": 6.801,
+      "sample": 33,
+      "score": 0.68676,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 14
+      },
+      "context": {
+        "plus_minus_last5": 9.6,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 31.2,
+        "team_absences": [
+          "Cade Cunningham",
+          "John Collins",
+          "Taurean Prince",
+          "Ugonna Onyenso"
+        ],
+        "opponent_absences": [
+          "Franz Wagner",
+          "Paolo Banchero",
+          "Goga Bitadze",
+          "Noah Penda",
+          "Jonathan Isaac",
+          "Izaiyah Nelson"
+        ],
+        "team_key_rotation_absences": [
+          "Cade Cunningham",
+          "John Collins"
+        ],
+        "opponent_key_rotation_absences": [
+          "Franz Wagner",
+          "Paolo Banchero"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 4.65
+      },
+      "summary": "Projeção 14,1 · abaixo da média · oscilação histórica ±6,8"
+    },
+    {
+      "id": "2027-01-02T00:30:00Z|DET|kevin huerter|pts",
+      "jogo_utc": "2027-01-02T00:30:00Z",
+      "team": "DET",
+      "opponent": "ORL",
+      "player": "Kevin Huerter",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 10.726,
+      "season_mean": 10.44,
+      "last5": 11.6,
+      "sigma": 5.023,
+      "sample": 32,
+      "score": 0.67515,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 10
+      },
+      "context": {
+        "plus_minus_last5": 2.8,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 27,
+        "team_absences": [
+          "Cade Cunningham",
+          "John Collins",
+          "Taurean Prince",
+          "Ugonna Onyenso"
+        ],
+        "opponent_absences": [
+          "Franz Wagner",
+          "Paolo Banchero",
+          "Goga Bitadze",
+          "Noah Penda",
+          "Jonathan Isaac",
+          "Izaiyah Nelson"
+        ],
+        "team_key_rotation_absences": [
+          "Cade Cunningham",
+          "John Collins"
+        ],
+        "opponent_key_rotation_absences": [
+          "Franz Wagner",
+          "Paolo Banchero"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 4.65
+      },
+      "summary": "Projeção 10,7 · acima da média · oscilação histórica ±5,0"
+    },
+    {
+      "id": "2027-01-02T00:30:00Z|DET|ronald holland|reb",
+      "jogo_utc": "2027-01-02T00:30:00Z",
+      "team": "DET",
+      "opponent": "ORL",
+      "player": "Ronald Holland II",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 3.758,
+      "season_mean": 3.68,
+      "last5": 3.8,
+      "sigma": 2.065,
+      "sample": 28,
+      "score": 0.64055,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 3
+      },
+      "context": {
+        "plus_minus_last5": -1.4,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 18.2,
+        "team_absences": [
+          "Cade Cunningham",
+          "John Collins",
+          "Taurean Prince",
+          "Ugonna Onyenso"
+        ],
+        "opponent_absences": [
+          "Franz Wagner",
+          "Paolo Banchero",
+          "Goga Bitadze",
+          "Noah Penda",
+          "Jonathan Isaac",
+          "Izaiyah Nelson"
+        ],
+        "team_key_rotation_absences": [
+          "Cade Cunningham",
+          "John Collins"
+        ],
+        "opponent_key_rotation_absences": [
+          "Franz Wagner",
+          "Paolo Banchero"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 4.65
+      },
+      "summary": "Projeção 3,8 · acima da média · oscilação histórica ±2,1"
+    },
+    {
+      "id": "2027-01-02T00:30:00Z|ORL|kevin porter|reb",
+      "jogo_utc": "2027-01-02T00:30:00Z",
+      "team": "ORL",
+      "opponent": "DET",
+      "player": "Kevin Porter Jr.",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 3.872,
+      "season_mean": 3.69,
+      "last5": 3.8,
+      "sigma": 1.871,
+      "sample": 13,
+      "score": 0.47923,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 3
+      },
+      "context": {
+        "plus_minus_last5": 4.4,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 21,
+        "team_absences": [
+          "Franz Wagner",
+          "Paolo Banchero",
+          "Goga Bitadze",
+          "Noah Penda",
+          "Jonathan Isaac",
+          "Izaiyah Nelson"
+        ],
+        "opponent_absences": [
+          "Cade Cunningham",
+          "John Collins",
+          "Taurean Prince",
+          "Ugonna Onyenso"
+        ],
+        "team_key_rotation_absences": [
+          "Franz Wagner",
+          "Paolo Banchero"
+        ],
+        "opponent_key_rotation_absences": [
+          "Cade Cunningham",
+          "John Collins"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 4.65
+      },
+      "summary": "Projeção 3,9 · acima da média · oscilação histórica ±1,9"
+    },
+    {
+      "id": "2027-01-02T00:30:00Z|ORL|jase richardson|ast",
+      "jogo_utc": "2027-01-02T00:30:00Z",
+      "team": "ORL",
+      "opponent": "DET",
+      "player": "Jase Richardson",
+      "market": "ast",
+      "classificacao": "monitoramento",
+      "projection": 2.47,
+      "season_mean": 2.5,
+      "last5": 2.6,
+      "sigma": 1.483,
+      "sample": 12,
+      "score": 0.4184,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 2
+      },
+      "context": {
+        "plus_minus_last5": 1.2,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 20.6,
+        "team_absences": [
+          "Franz Wagner",
+          "Paolo Banchero",
+          "Goga Bitadze",
+          "Noah Penda",
+          "Jonathan Isaac",
+          "Izaiyah Nelson"
+        ],
+        "opponent_absences": [
+          "Cade Cunningham",
+          "John Collins",
+          "Taurean Prince",
+          "Ugonna Onyenso"
+        ],
+        "team_key_rotation_absences": [
+          "Franz Wagner",
+          "Paolo Banchero"
+        ],
+        "opponent_key_rotation_absences": [
+          "Cade Cunningham",
+          "John Collins"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 4.65
+      },
+      "summary": "Projeção 2,5 · em linha com a média · oscilação histórica ±1,5"
+    },
+    {
+      "id": "2027-01-02T00:30:00Z|DET|ebuka okorie|pts",
+      "jogo_utc": "2027-01-02T00:30:00Z",
+      "team": "DET",
+      "opponent": "ORL",
+      "player": "Ebuka Okorie",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 8.933,
+      "season_mean": 9,
+      "last5": 9,
+      "sigma": 3.836,
+      "sample": 11,
+      "score": 0.25847,
+      "warnings": [
+        "Histórico ainda curto"
+      ],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 8
+      },
+      "context": {
+        "plus_minus_last5": -4.8,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 16,
+        "team_absences": [
+          "Cade Cunningham",
+          "John Collins",
+          "Taurean Prince",
+          "Ugonna Onyenso"
+        ],
+        "opponent_absences": [
+          "Franz Wagner",
+          "Paolo Banchero",
+          "Goga Bitadze",
+          "Noah Penda",
+          "Jonathan Isaac",
+          "Izaiyah Nelson"
+        ],
+        "team_key_rotation_absences": [
+          "Cade Cunningham",
+          "John Collins"
+        ],
+        "opponent_key_rotation_absences": [
+          "Franz Wagner",
+          "Paolo Banchero"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 4.65
+      },
+      "summary": "Projeção 8,9 · abaixo da média · oscilação histórica ±3,8 · Atenção: Histórico ainda curto"
+    },
+    {
+      "id": "2027-01-02T00:30:00Z|LAC|darius garland|pts",
+      "jogo_utc": "2027-01-02T00:30:00Z",
+      "team": "LAC",
+      "opponent": "TOR",
+      "player": "Darius Garland",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 18.991,
+      "season_mean": 19.64,
+      "last5": 19,
+      "sigma": 6.424,
+      "sample": 28,
+      "score": 0.75352,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 18
+      },
+      "context": {
+        "plus_minus_last5": -7.8,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 30.6,
+        "team_absences": [
+          "Baba Miller",
+          "Bradley Beal",
+          "Jordan Miller"
+        ],
+        "opponent_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard",
+          "Trayce Jackson-Davis"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 5.72
+      },
+      "summary": "Projeção 19,0 · abaixo da média · oscilação histórica ±6,4"
+    },
+    {
+      "id": "2027-01-02T00:30:00Z|TOR|rj barrett|pts",
+      "jogo_utc": "2027-01-02T00:30:00Z",
+      "team": "TOR",
+      "opponent": "LAC",
+      "player": "RJ Barrett",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 22.512,
+      "season_mean": 20.62,
+      "last5": 23.6,
+      "sigma": 6.796,
+      "sample": 24,
+      "score": 0.75211,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 22
+      },
+      "context": {
+        "plus_minus_last5": -0.2,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 34.4,
+        "team_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard",
+          "Trayce Jackson-Davis"
+        ],
+        "opponent_absences": [
+          "Baba Miller",
+          "Bradley Beal",
+          "Jordan Miller"
+        ],
+        "team_key_rotation_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard"
+        ],
+        "opponent_key_rotation_absences": [],
+        "projected_blowout_risk": false,
+        "projected_margin": 5.72
+      },
+      "summary": "Projeção 22,5 · acima da média · oscilação histórica ±6,8"
+    },
+    {
+      "id": "2027-01-02T00:30:00Z|LAC|isaiah jackson|reb",
+      "jogo_utc": "2027-01-02T00:30:00Z",
+      "team": "LAC",
+      "opponent": "TOR",
+      "player": "Isaiah Jackson",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 5.324,
+      "season_mean": 5.32,
+      "last5": 5.6,
+      "sigma": 1.851,
+      "sample": 19,
+      "score": 0.74193,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 5
+      },
+      "context": {
+        "plus_minus_last5": -2.4,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 19,
+        "team_absences": [
+          "Baba Miller",
+          "Bradley Beal",
+          "Jordan Miller"
+        ],
+        "opponent_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard",
+          "Trayce Jackson-Davis"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 5.72
+      },
+      "summary": "Projeção 5,3 · em linha com a média · oscilação histórica ±1,9"
+    },
+    {
+      "id": "2027-01-02T00:30:00Z|TOR|collin murrayboyles|pts",
+      "jogo_utc": "2027-01-02T00:30:00Z",
+      "team": "TOR",
+      "opponent": "LAC",
+      "player": "Collin Murray-Boyles",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 14.56,
+      "season_mean": 12.08,
+      "last5": 15.6,
+      "sigma": 5.576,
+      "sample": 26,
+      "score": 0.68418,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 14
+      },
+      "context": {
+        "plus_minus_last5": -3.6,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 29.6,
+        "team_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard",
+          "Trayce Jackson-Davis"
+        ],
+        "opponent_absences": [
+          "Baba Miller",
+          "Bradley Beal",
+          "Jordan Miller"
+        ],
+        "team_key_rotation_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard"
+        ],
+        "opponent_key_rotation_absences": [],
+        "projected_blowout_risk": false,
+        "projected_margin": 5.72
+      },
+      "summary": "Projeção 14,6 · acima da média · oscilação histórica ±5,6"
+    },
+    {
+      "id": "2027-01-02T00:30:00Z|LAC|aaron gordon|reb",
+      "jogo_utc": "2027-01-02T00:30:00Z",
+      "team": "LAC",
+      "opponent": "TOR",
+      "player": "Aaron Gordon",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 5.531,
+      "season_mean": 5.28,
+      "last5": 6.6,
+      "sigma": 2.447,
+      "sample": 29,
+      "score": 0.68335,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 5
+      },
+      "context": {
+        "plus_minus_last5": -9,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 26.8,
+        "team_absences": [
+          "Baba Miller",
+          "Bradley Beal",
+          "Jordan Miller"
+        ],
+        "opponent_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard",
+          "Trayce Jackson-Davis"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 5.72
+      },
+      "summary": "Projeção 5,5 · acima da média · oscilação histórica ±2,4"
+    },
+    {
+      "id": "2027-01-02T00:30:00Z|LAC|keaton wagler|pts",
+      "jogo_utc": "2027-01-02T00:30:00Z",
+      "team": "LAC",
+      "opponent": "TOR",
+      "player": "Keaton Wagler",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 13.078,
+      "season_mean": 11.75,
+      "last5": 13.8,
+      "sigma": 5.614,
+      "sample": 32,
+      "score": 0.67669,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 13
+      },
+      "context": {
+        "plus_minus_last5": -6,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 24.4,
+        "team_absences": [
+          "Baba Miller",
+          "Bradley Beal",
+          "Jordan Miller"
+        ],
+        "opponent_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard",
+          "Trayce Jackson-Davis"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 5.72
+      },
+      "summary": "Projeção 13,1 · acima da média · oscilação histórica ±5,6"
+    },
+    {
+      "id": "2027-01-02T00:30:00Z|TOR|jamison battle|pts",
+      "jogo_utc": "2027-01-02T00:30:00Z",
+      "team": "TOR",
+      "opponent": "LAC",
+      "player": "Jamison Battle",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 10.761,
+      "season_mean": 10.38,
+      "last5": 9.8,
+      "sigma": 5.186,
+      "sample": 26,
+      "score": 0.66685,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 10
+      },
+      "context": {
+        "plus_minus_last5": 1,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 22.4,
+        "team_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard",
+          "Trayce Jackson-Davis"
+        ],
+        "opponent_absences": [
+          "Baba Miller",
+          "Bradley Beal",
+          "Jordan Miller"
+        ],
+        "team_key_rotation_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard"
+        ],
+        "opponent_key_rotation_absences": [],
+        "projected_blowout_risk": false,
+        "projected_margin": 5.72
+      },
+      "summary": "Projeção 10,8 · acima da média · oscilação histórica ±5,2"
+    },
+    {
+      "id": "2027-01-02T00:30:00Z|TOR|jakobe walter|pts",
+      "jogo_utc": "2027-01-02T00:30:00Z",
+      "team": "TOR",
+      "opponent": "LAC",
+      "player": "Ja'Kobe Walter",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 9.577,
+      "season_mean": 10.76,
+      "last5": 6.6,
+      "sigma": 5.387,
+      "sample": 33,
+      "score": 0.66639,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 9
+      },
+      "context": {
+        "plus_minus_last5": -4,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 29.4,
+        "team_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard",
+          "Trayce Jackson-Davis"
+        ],
+        "opponent_absences": [
+          "Baba Miller",
+          "Bradley Beal",
+          "Jordan Miller"
+        ],
+        "team_key_rotation_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard"
+        ],
+        "opponent_key_rotation_absences": [],
+        "projected_blowout_risk": false,
+        "projected_margin": 5.72
+      },
+      "summary": "Projeção 9,6 · abaixo da média · oscilação histórica ±5,4"
+    },
+    {
+      "id": "2027-01-02T00:30:00Z|TOR|jamal shead|ast",
+      "jogo_utc": "2027-01-02T00:30:00Z",
+      "team": "TOR",
+      "opponent": "LAC",
+      "player": "Jamal Shead",
+      "market": "ast",
+      "classificacao": "monitoramento",
+      "projection": 6.186,
+      "season_mean": 5.91,
+      "last5": 5.4,
+      "sigma": 3.01,
+      "sample": 33,
+      "score": 0.66258,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 6
+      },
+      "context": {
+        "plus_minus_last5": -15,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 26.4,
+        "team_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard",
+          "Trayce Jackson-Davis"
+        ],
+        "opponent_absences": [
+          "Baba Miller",
+          "Bradley Beal",
+          "Jordan Miller"
+        ],
+        "team_key_rotation_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard"
+        ],
+        "opponent_key_rotation_absences": [],
+        "projected_blowout_risk": false,
+        "projected_margin": 5.72
+      },
+      "summary": "Projeção 6,2 · acima da média · oscilação histórica ±3,0"
+    },
+    {
+      "id": "2027-01-02T00:30:00Z|LAC|brook lopez|reb",
+      "jogo_utc": "2027-01-02T00:30:00Z",
+      "team": "LAC",
+      "opponent": "TOR",
+      "player": "Brook Lopez",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 5.218,
+      "season_mean": 5.03,
+      "last5": 5.8,
+      "sigma": 2.664,
+      "sample": 33,
+      "score": 0.65372,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 5
+      },
+      "context": {
+        "plus_minus_last5": 5.6,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 24,
+        "team_absences": [
+          "Baba Miller",
+          "Bradley Beal",
+          "Jordan Miller"
+        ],
+        "opponent_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard",
+          "Trayce Jackson-Davis"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 5.72
+      },
+      "summary": "Projeção 5,2 · acima da média · oscilação histórica ±2,7"
+    },
+    {
+      "id": "2027-01-02T00:30:00Z|TOR|allen graves|reb",
+      "jogo_utc": "2027-01-02T00:30:00Z",
+      "team": "TOR",
+      "opponent": "LAC",
+      "player": "Allen Graves",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 5.115,
+      "season_mean": 4.66,
+      "last5": 5.2,
+      "sigma": 2.513,
+      "sample": 29,
+      "score": 0.64962,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 5
+      },
+      "context": {
+        "plus_minus_last5": -9.4,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 25,
+        "team_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard",
+          "Trayce Jackson-Davis"
+        ],
+        "opponent_absences": [
+          "Baba Miller",
+          "Bradley Beal",
+          "Jordan Miller"
+        ],
+        "team_key_rotation_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard"
+        ],
+        "opponent_key_rotation_absences": [],
+        "projected_blowout_risk": false,
+        "projected_margin": 5.72
+      },
+      "summary": "Projeção 5,1 · acima da média · oscilação histórica ±2,5"
+    },
+    {
+      "id": "2027-01-02T00:30:00Z|LAC|max strus|reb",
+      "jogo_utc": "2027-01-02T00:30:00Z",
+      "team": "LAC",
+      "opponent": "TOR",
+      "player": "Max Strus",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 5.373,
+      "season_mean": 4.52,
+      "last5": 6.4,
+      "sigma": 2.438,
+      "sample": 27,
+      "score": 0.64961,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 5
+      },
+      "context": {
+        "plus_minus_last5": -2.6,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 28.8,
+        "team_absences": [
+          "Baba Miller",
+          "Bradley Beal",
+          "Jordan Miller"
+        ],
+        "opponent_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard",
+          "Trayce Jackson-Davis"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 5.72
+      },
+      "summary": "Projeção 5,4 · acima da média · oscilação histórica ±2,4"
+    },
+    {
+      "id": "2027-01-02T00:30:00Z|LAC|brandon ingram|reb",
+      "jogo_utc": "2027-01-02T00:30:00Z",
+      "team": "LAC",
+      "opponent": "TOR",
+      "player": "Brandon Ingram",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 3.959,
+      "season_mean": 4.47,
+      "last5": 3.2,
+      "sigma": 1.755,
+      "sample": 15,
+      "score": 0.59835,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 3
+      },
+      "context": {
+        "plus_minus_last5": -14.8,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 29.6,
+        "team_absences": [
+          "Baba Miller",
+          "Bradley Beal",
+          "Jordan Miller"
+        ],
+        "opponent_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard",
+          "Trayce Jackson-Davis"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 5.72
+      },
+      "summary": "Projeção 4,0 · abaixo da média · oscilação histórica ±1,8"
+    },
+    {
+      "id": "2027-01-02T00:30:00Z|TOR|immanuel quickley|pts",
+      "jogo_utc": "2027-01-02T00:30:00Z",
+      "team": "TOR",
+      "opponent": "LAC",
+      "player": "Immanuel Quickley",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 19.185,
+      "season_mean": 17.97,
+      "last5": 22,
+      "sigma": 6.959,
+      "sample": 29,
+      "score": 0.55086,
+      "warnings": [
+        "Situação do jogador: Dúvida"
+      ],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 19
+      },
+      "context": {
+        "plus_minus_last5": 4.6,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 30,
+        "team_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard",
+          "Trayce Jackson-Davis"
+        ],
+        "opponent_absences": [
+          "Baba Miller",
+          "Bradley Beal",
+          "Jordan Miller"
+        ],
+        "team_key_rotation_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard"
+        ],
+        "opponent_key_rotation_absences": [],
+        "projected_blowout_risk": false,
+        "projected_margin": 5.72
+      },
+      "summary": "Projeção 19,2 · acima da média · oscilação histórica ±7,0 · Atenção: Situação do jogador: Dúvida"
+    },
+    {
+      "id": "2027-01-02T00:30:00Z|TOR|jakob poeltl|reb",
+      "jogo_utc": "2027-01-02T00:30:00Z",
+      "team": "TOR",
+      "opponent": "LAC",
+      "player": "Jakob Poeltl",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 7.435,
+      "season_mean": 7.63,
+      "last5": 7.2,
+      "sigma": 2.976,
+      "sample": 27,
+      "score": 0.54938,
+      "warnings": [
+        "Situação do jogador: Dúvida"
+      ],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 7
+      },
+      "context": {
+        "plus_minus_last5": 2.6,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 25.8,
+        "team_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard",
+          "Trayce Jackson-Davis"
+        ],
+        "opponent_absences": [
+          "Baba Miller",
+          "Bradley Beal",
+          "Jordan Miller"
+        ],
+        "team_key_rotation_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard"
+        ],
+        "opponent_key_rotation_absences": [],
+        "projected_blowout_risk": false,
+        "projected_margin": 5.72
+      },
+      "summary": "Projeção 7,4 · abaixo da média · oscilação histórica ±3,0 · Atenção: Situação do jogador: Dúvida"
+    },
+    {
+      "id": "2027-01-02T00:30:00Z|LAC|kobe sanders|tres",
+      "jogo_utc": "2027-01-02T00:30:00Z",
+      "team": "LAC",
+      "opponent": "TOR",
+      "player": "Kobe Sanders",
+      "market": "tres",
+      "classificacao": "monitoramento",
+      "projection": 2.042,
+      "season_mean": 1.61,
+      "last5": 2.6,
+      "sigma": 1.518,
+      "sample": 28,
+      "score": 0.51471,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 2
+      },
+      "context": {
+        "plus_minus_last5": -2.8,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 25.6,
+        "team_absences": [
+          "Baba Miller",
+          "Bradley Beal",
+          "Jordan Miller"
+        ],
+        "opponent_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard",
+          "Trayce Jackson-Davis"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 5.72
+      },
+      "summary": "Projeção 2,0 · acima da média · oscilação histórica ±1,5"
+    },
+    {
+      "id": "2027-01-02T00:30:00Z|LAC|yanic konan niederhauser|reb",
+      "jogo_utc": "2027-01-02T00:30:00Z",
+      "team": "LAC",
+      "opponent": "TOR",
+      "player": "Yanic Konan Niederhauser",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 5.41,
+      "season_mean": 5.67,
+      "last5": 5.6,
+      "sigma": 2.253,
+      "sample": 9,
+      "score": 0.18784,
+      "warnings": [
+        "Histórico ainda curto"
+      ],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 5
+      },
+      "context": {
+        "plus_minus_last5": -6.8,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 15.8,
+        "team_absences": [
+          "Baba Miller",
+          "Bradley Beal",
+          "Jordan Miller"
+        ],
+        "opponent_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard",
+          "Trayce Jackson-Davis"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 5.72
+      },
+      "summary": "Projeção 5,4 · abaixo da média · oscilação histórica ±2,3 · Atenção: Histórico ainda curto"
+    },
+    {
+      "id": "2027-01-02T00:30:00Z|LAC|jalen pickett|ast",
+      "jogo_utc": "2027-01-02T00:30:00Z",
+      "team": "LAC",
+      "opponent": "TOR",
+      "player": "Jalen Pickett",
+      "market": "ast",
+      "classificacao": "monitoramento",
+      "projection": 4.609,
+      "season_mean": 4.57,
+      "last5": 4.8,
+      "sigma": 2.129,
+      "sample": 7,
+      "score": 0.09528,
+      "warnings": [
+        "Amostra pequena (7 jogos)"
+      ],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 4
+      },
+      "context": {
+        "plus_minus_last5": 2,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 18,
+        "team_absences": [
+          "Baba Miller",
+          "Bradley Beal",
+          "Jordan Miller"
+        ],
+        "opponent_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard",
+          "Trayce Jackson-Davis"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Scottie Barnes",
+          "Kawhi Leonard"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 5.72
+      },
+      "summary": "Projeção 4,6 · em linha com a média · oscilação histórica ±2,1 · Atenção: Amostra pequena (7 jogos)"
+    },
+    {
+      "id": "2027-01-02T01:00:00Z|PHI|tyrese maxey|pts",
+      "jogo_utc": "2027-01-02T01:00:00Z",
+      "team": "PHI",
+      "opponent": "MIL",
+      "player": "Tyrese Maxey",
+      "market": "pts",
+      "classificacao": "principal",
+      "projection": 26.351,
+      "season_mean": 24.76,
+      "last5": 27.4,
+      "sigma": 7.066,
+      "sample": 33,
+      "score": 0.77798,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 26
+      },
+      "context": {
+        "plus_minus_last5": 10.2,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 33.6,
+        "team_absences": [
+          "Ariel Hukporti"
+        ],
+        "opponent_absences": [
+          "Jaime Jaquez Jr.",
+          "Ryan Rollins",
+          "Kyle Kuzma",
+          "Myles Turner"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Jaime Jaquez Jr.",
+          "Ryan Rollins",
+          "Kyle Kuzma",
+          "Myles Turner"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": -8.01
+      },
+      "summary": "Projeção 26,4 · acima da média · oscilação histórica ±7,1"
+    },
+    {
+      "id": "2027-01-02T01:00:00Z|PHI|lebron james|pts",
+      "jogo_utc": "2027-01-02T01:00:00Z",
+      "team": "PHI",
+      "opponent": "MIL",
+      "player": "LeBron James",
+      "market": "pts",
+      "classificacao": "principal",
+      "projection": 18.919,
+      "season_mean": 18,
+      "last5": 19.2,
+      "sigma": 5.353,
+      "sample": 25,
+      "score": 0.77076,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 18
+      },
+      "context": {
+        "plus_minus_last5": 7.6,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 31.2,
+        "team_absences": [
+          "Ariel Hukporti"
+        ],
+        "opponent_absences": [
+          "Jaime Jaquez Jr.",
+          "Ryan Rollins",
+          "Kyle Kuzma",
+          "Myles Turner"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Jaime Jaquez Jr.",
+          "Ryan Rollins",
+          "Kyle Kuzma",
+          "Myles Turner"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": -8.01
+      },
+      "summary": "Projeção 18,9 · acima da média · oscilação histórica ±5,4"
+    },
+    {
+      "id": "2027-01-02T01:00:00Z|PHI|joel embiid|pts",
+      "jogo_utc": "2027-01-02T01:00:00Z",
+      "team": "PHI",
+      "opponent": "MIL",
+      "player": "Joel Embiid",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 20.869,
+      "season_mean": 19.83,
+      "last5": 20.8,
+      "sigma": 7.306,
+      "sample": 23,
+      "score": 0.73077,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 20
+      },
+      "context": {
+        "plus_minus_last5": -0.2,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 30.8,
+        "team_absences": [
+          "Ariel Hukporti"
+        ],
+        "opponent_absences": [
+          "Jaime Jaquez Jr.",
+          "Ryan Rollins",
+          "Kyle Kuzma",
+          "Myles Turner"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Jaime Jaquez Jr.",
+          "Ryan Rollins",
+          "Kyle Kuzma",
+          "Myles Turner"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": -8.01
+      },
+      "summary": "Projeção 20,9 · acima da média · oscilação histórica ±7,3"
+    },
+    {
+      "id": "2027-01-02T01:00:00Z|PHI|jaylen brown|pts",
+      "jogo_utc": "2027-01-02T01:00:00Z",
+      "team": "PHI",
+      "opponent": "MIL",
+      "player": "Jaylen Brown",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 21.409,
+      "season_mean": 20.59,
+      "last5": 21,
+      "sigma": 7.917,
+      "sample": 22,
+      "score": 0.72228,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 21
+      },
+      "context": {
+        "plus_minus_last5": -3.8,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 31.4,
+        "team_absences": [
+          "Ariel Hukporti"
+        ],
+        "opponent_absences": [
+          "Jaime Jaquez Jr.",
+          "Ryan Rollins",
+          "Kyle Kuzma",
+          "Myles Turner"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Jaime Jaquez Jr.",
+          "Ryan Rollins",
+          "Kyle Kuzma",
+          "Myles Turner"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": -8.01
+      },
+      "summary": "Projeção 21,4 · acima da média · oscilação histórica ±7,9"
+    },
+    {
+      "id": "2027-01-02T01:00:00Z|MIL|tyler herro|pts",
+      "jogo_utc": "2027-01-02T01:00:00Z",
+      "team": "MIL",
+      "opponent": "PHI",
+      "player": "Tyler Herro",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 18.361,
+      "season_mean": 20.38,
+      "last5": 14,
+      "sigma": 8.433,
+      "sample": 29,
+      "score": 0.70732,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 18
+      },
+      "context": {
+        "plus_minus_last5": -12.8,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 31,
+        "team_absences": [
+          "Jaime Jaquez Jr.",
+          "Ryan Rollins",
+          "Kyle Kuzma",
+          "Myles Turner"
+        ],
+        "opponent_absences": [
+          "Ariel Hukporti"
+        ],
+        "team_key_rotation_absences": [
+          "Jaime Jaquez Jr.",
+          "Ryan Rollins",
+          "Kyle Kuzma",
+          "Myles Turner"
+        ],
+        "opponent_key_rotation_absences": [],
+        "projected_blowout_risk": false,
+        "projected_margin": -8.01
+      },
+      "summary": "Projeção 18,4 · abaixo da média · oscilação histórica ±8,4"
+    },
+    {
+      "id": "2027-01-02T01:00:00Z|MIL|brayden burries|reb",
+      "jogo_utc": "2027-01-02T01:00:00Z",
+      "team": "MIL",
+      "opponent": "PHI",
+      "player": "Brayden Burries",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 5.588,
+      "season_mean": 5.56,
+      "last5": 4.4,
+      "sigma": 2.476,
+      "sample": 34,
+      "score": 0.69185,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 5
+      },
+      "context": {
+        "plus_minus_last5": -11.8,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 33.4,
+        "team_absences": [
+          "Jaime Jaquez Jr.",
+          "Ryan Rollins",
+          "Kyle Kuzma",
+          "Myles Turner"
+        ],
+        "opponent_absences": [
+          "Ariel Hukporti"
+        ],
+        "team_key_rotation_absences": [
+          "Jaime Jaquez Jr.",
+          "Ryan Rollins",
+          "Kyle Kuzma",
+          "Myles Turner"
+        ],
+        "opponent_key_rotation_absences": [],
+        "projected_blowout_risk": false,
+        "projected_margin": -8.01
+      },
+      "summary": "Projeção 5,6 · em linha com a média · oscilação histórica ±2,5"
+    },
+    {
+      "id": "2027-01-02T01:00:00Z|MIL|kelel ware|reb",
+      "jogo_utc": "2027-01-02T01:00:00Z",
+      "team": "MIL",
+      "opponent": "PHI",
+      "player": "Kel'el Ware",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 10.545,
+      "season_mean": 8.65,
+      "last5": 12.6,
+      "sigma": 3.902,
+      "sample": 34,
+      "score": 0.68911,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 10
+      },
+      "context": {
+        "plus_minus_last5": -13.2,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 32.2,
+        "team_absences": [
+          "Jaime Jaquez Jr.",
+          "Ryan Rollins",
+          "Kyle Kuzma",
+          "Myles Turner"
+        ],
+        "opponent_absences": [
+          "Ariel Hukporti"
+        ],
+        "team_key_rotation_absences": [
+          "Jaime Jaquez Jr.",
+          "Ryan Rollins",
+          "Kyle Kuzma",
+          "Myles Turner"
+        ],
+        "opponent_key_rotation_absences": [],
+        "projected_blowout_risk": false,
+        "projected_margin": -8.01
+      },
+      "summary": "Projeção 10,5 · acima da média · oscilação histórica ±3,9"
+    },
+    {
+      "id": "2027-01-02T01:00:00Z|PHI|jabari walker|reb",
+      "jogo_utc": "2027-01-02T01:00:00Z",
+      "team": "PHI",
+      "opponent": "MIL",
+      "player": "Jabari Walker",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 4.395,
+      "season_mean": 5,
+      "last5": 3.6,
+      "sigma": 2.276,
+      "sample": 19,
+      "score": 0.68716,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 4
+      },
+      "context": {
+        "plus_minus_last5": -4.6,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 16,
+        "team_absences": [
+          "Ariel Hukporti"
+        ],
+        "opponent_absences": [
+          "Jaime Jaquez Jr.",
+          "Ryan Rollins",
+          "Kyle Kuzma",
+          "Myles Turner"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Jaime Jaquez Jr.",
+          "Ryan Rollins",
+          "Kyle Kuzma",
+          "Myles Turner"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": -8.01
+      },
+      "summary": "Projeção 4,4 · abaixo da média · oscilação histórica ±2,3"
+    },
+    {
+      "id": "2027-01-02T01:00:00Z|MIL|aj green|pts",
+      "jogo_utc": "2027-01-02T01:00:00Z",
+      "team": "MIL",
+      "opponent": "PHI",
+      "player": "AJ Green",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 9.503,
+      "season_mean": 8.37,
+      "last5": 9.6,
+      "sigma": 4.09,
+      "sample": 27,
+      "score": 0.67173,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 9
+      },
+      "context": {
+        "plus_minus_last5": -12,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 30.8,
+        "team_absences": [
+          "Jaime Jaquez Jr.",
+          "Ryan Rollins",
+          "Kyle Kuzma",
+          "Myles Turner"
+        ],
+        "opponent_absences": [
+          "Ariel Hukporti"
+        ],
+        "team_key_rotation_absences": [
+          "Jaime Jaquez Jr.",
+          "Ryan Rollins",
+          "Kyle Kuzma",
+          "Myles Turner"
+        ],
+        "opponent_key_rotation_absences": [],
+        "projected_blowout_risk": false,
+        "projected_margin": -8.01
+      },
+      "summary": "Projeção 9,5 · acima da média · oscilação histórica ±4,1"
+    },
+    {
+      "id": "2027-01-02T01:00:00Z|MIL|kasparas jakucionis|pts",
+      "jogo_utc": "2027-01-02T01:00:00Z",
+      "team": "MIL",
+      "opponent": "PHI",
+      "player": "Kasparas Jakucionis",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 9.694,
+      "season_mean": 10.28,
+      "last5": 9.4,
+      "sigma": 5.808,
+      "sample": 18,
+      "score": 0.639,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 9
+      },
+      "context": {
+        "plus_minus_last5": -2,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 19.2,
+        "team_absences": [
+          "Jaime Jaquez Jr.",
+          "Ryan Rollins",
+          "Kyle Kuzma",
+          "Myles Turner"
+        ],
+        "opponent_absences": [
+          "Ariel Hukporti"
+        ],
+        "team_key_rotation_absences": [
+          "Jaime Jaquez Jr.",
+          "Ryan Rollins",
+          "Kyle Kuzma",
+          "Myles Turner"
+        ],
+        "opponent_key_rotation_absences": [],
+        "projected_blowout_risk": false,
+        "projected_margin": -8.01
+      },
+      "summary": "Projeção 9,7 · abaixo da média · oscilação histórica ±5,8"
+    },
+    {
+      "id": "2027-01-02T01:00:00Z|PHI|dean wade|reb",
+      "jogo_utc": "2027-01-02T01:00:00Z",
+      "team": "PHI",
+      "opponent": "MIL",
+      "player": "Dean Wade",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 3.838,
+      "season_mean": 4.18,
+      "last5": 4,
+      "sigma": 2.429,
+      "sample": 22,
+      "score": 0.63249,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 3
+      },
+      "context": {
+        "plus_minus_last5": 9.2,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 21.4,
+        "team_absences": [
+          "Ariel Hukporti"
+        ],
+        "opponent_absences": [
+          "Jaime Jaquez Jr.",
+          "Ryan Rollins",
+          "Kyle Kuzma",
+          "Myles Turner"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Jaime Jaquez Jr.",
+          "Ryan Rollins",
+          "Kyle Kuzma",
+          "Myles Turner"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": -8.01
+      },
+      "summary": "Projeção 3,8 · abaixo da média · oscilação histórica ±2,4"
+    },
+    {
+      "id": "2027-01-02T01:00:00Z|PHI|anfernee simons|pts",
+      "jogo_utc": "2027-01-02T01:00:00Z",
+      "team": "PHI",
+      "opponent": "MIL",
+      "player": "Anfernee Simons",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 11.15,
+      "season_mean": 9.94,
+      "last5": 11.6,
+      "sigma": 6.012,
+      "sample": 33,
+      "score": 0.6231,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 11
+      },
+      "context": {
+        "plus_minus_last5": 2.6,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 22.8,
+        "team_absences": [
+          "Ariel Hukporti"
+        ],
+        "opponent_absences": [
+          "Jaime Jaquez Jr.",
+          "Ryan Rollins",
+          "Kyle Kuzma",
+          "Myles Turner"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Jaime Jaquez Jr.",
+          "Ryan Rollins",
+          "Kyle Kuzma",
+          "Myles Turner"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": -8.01
+      },
+      "summary": "Projeção 11,1 · acima da média · oscilação histórica ±6,0"
+    },
+    {
+      "id": "2027-01-02T01:00:00Z|MIL|ousmane dieng|ast",
+      "jogo_utc": "2027-01-02T01:00:00Z",
+      "team": "MIL",
+      "opponent": "PHI",
+      "player": "Ousmane Dieng",
+      "market": "ast",
+      "classificacao": "monitoramento",
+      "projection": 4.986,
+      "season_mean": 4.16,
+      "last5": 6,
+      "sigma": 2.669,
+      "sample": 19,
+      "score": 0.60913,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 4
+      },
+      "context": {
+        "plus_minus_last5": -7.4,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 24.2,
+        "team_absences": [
+          "Jaime Jaquez Jr.",
+          "Ryan Rollins",
+          "Kyle Kuzma",
+          "Myles Turner"
+        ],
+        "opponent_absences": [
+          "Ariel Hukporti"
+        ],
+        "team_key_rotation_absences": [
+          "Jaime Jaquez Jr.",
+          "Ryan Rollins",
+          "Kyle Kuzma",
+          "Myles Turner"
+        ],
+        "opponent_key_rotation_absences": [],
+        "projected_blowout_risk": false,
+        "projected_margin": -8.01
+      },
+      "summary": "Projeção 5,0 · acima da média · oscilação histórica ±2,7"
+    },
+    {
+      "id": "2027-01-02T01:00:00Z|MIL|nate ament|pts",
+      "jogo_utc": "2027-01-02T01:00:00Z",
+      "team": "MIL",
+      "opponent": "PHI",
+      "player": "Nate Ament",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 10.119,
+      "season_mean": 8.15,
+      "last5": 12,
+      "sigma": 5.283,
+      "sample": 26,
+      "score": 0.60673,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 10
+      },
+      "context": {
+        "plus_minus_last5": -3,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 24.4,
+        "team_absences": [
+          "Jaime Jaquez Jr.",
+          "Ryan Rollins",
+          "Kyle Kuzma",
+          "Myles Turner"
+        ],
+        "opponent_absences": [
+          "Ariel Hukporti"
+        ],
+        "team_key_rotation_absences": [
+          "Jaime Jaquez Jr.",
+          "Ryan Rollins",
+          "Kyle Kuzma",
+          "Myles Turner"
+        ],
+        "opponent_key_rotation_absences": [],
+        "projected_blowout_risk": false,
+        "projected_margin": -8.01
+      },
+      "summary": "Projeção 10,1 · acima da média · oscilação histórica ±5,3"
+    },
+    {
+      "id": "2027-01-02T01:00:00Z|PHI|adem bona|reb",
+      "jogo_utc": "2027-01-02T01:00:00Z",
+      "team": "PHI",
+      "opponent": "MIL",
+      "player": "Adem Bona",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 5.64,
+      "season_mean": 5.42,
+      "last5": 6.2,
+      "sigma": 3.587,
+      "sample": 19,
+      "score": 0.60174,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 5
+      },
+      "context": {
+        "plus_minus_last5": 5.2,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 17.4,
+        "team_absences": [
+          "Ariel Hukporti"
+        ],
+        "opponent_absences": [
+          "Jaime Jaquez Jr.",
+          "Ryan Rollins",
+          "Kyle Kuzma",
+          "Myles Turner"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Jaime Jaquez Jr.",
+          "Ryan Rollins",
+          "Kyle Kuzma",
+          "Myles Turner"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": -8.01
+      },
+      "summary": "Projeção 5,6 · acima da média · oscilação histórica ±3,6"
+    },
+    {
+      "id": "2027-01-02T01:00:00Z|PHI|vj edgecombe|pts",
+      "jogo_utc": "2027-01-02T01:00:00Z",
+      "team": "PHI",
+      "opponent": "MIL",
+      "player": "VJ Edgecombe",
+      "market": "pts",
+      "classificacao": "observacao",
+      "projection": 13.458,
+      "season_mean": 13.3,
+      "last5": 13.6,
+      "sigma": 5.139,
+      "sample": 33,
+      "score": 0.5513,
+      "warnings": [
+        "Situação do jogador: Dúvida"
+      ],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 13
+      },
+      "context": {
+        "plus_minus_last5": 5.2,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 31,
+        "team_absences": [
+          "Ariel Hukporti"
+        ],
+        "opponent_absences": [
+          "Jaime Jaquez Jr.",
+          "Ryan Rollins",
+          "Kyle Kuzma",
+          "Myles Turner"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Jaime Jaquez Jr.",
+          "Ryan Rollins",
+          "Kyle Kuzma",
+          "Myles Turner"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": -8.01
+      },
+      "summary": "Projeção 13,5 · acima da média · oscilação histórica ±5,1 · Atenção: Situação do jogador: Dúvida"
+    },
+    {
+      "id": "2027-01-02T01:00:00Z|PHI|dominick barlow|reb",
+      "jogo_utc": "2027-01-02T01:00:00Z",
+      "team": "PHI",
+      "opponent": "MIL",
+      "player": "Dominick Barlow",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 4.124,
+      "season_mean": 4.13,
+      "last5": 3,
+      "sigma": 2.259,
+      "sample": 15,
+      "score": 0.53865,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 4
+      },
+      "context": {
+        "plus_minus_last5": 5.6,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 24,
+        "team_absences": [
+          "Ariel Hukporti"
+        ],
+        "opponent_absences": [
+          "Jaime Jaquez Jr.",
+          "Ryan Rollins",
+          "Kyle Kuzma",
+          "Myles Turner"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Jaime Jaquez Jr.",
+          "Ryan Rollins",
+          "Kyle Kuzma",
+          "Myles Turner"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": -8.01
+      },
+      "summary": "Projeção 4,1 · em linha com a média · oscilação histórica ±2,3"
+    },
+    {
+      "id": "2027-01-02T01:30:00Z|HOU|kevin durant|pts",
+      "jogo_utc": "2027-01-02T01:30:00Z",
+      "team": "HOU",
+      "opponent": "DAL",
+      "player": "Kevin Durant",
+      "market": "pts",
+      "classificacao": "principal",
+      "projection": 20.78,
+      "season_mean": 21.31,
+      "last5": 19.4,
+      "sigma": 5.62,
+      "sample": 32,
+      "score": 0.7913,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 20
+      },
+      "context": {
+        "plus_minus_last5": 0.8,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 32.6,
+        "team_absences": [
+          "Julian Phillips"
+        ],
+        "opponent_absences": [
+          "Kyrie Irving",
+          "P.J. Washington",
+          "Tobi Lawal",
+          "Jett Howard",
+          "Dereck Lively II"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Kyrie Irving",
+          "P.J. Washington"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 9.31
+      },
+      "summary": "Projeção 20,8 · abaixo da média · oscilação histórica ±5,6"
+    },
+    {
+      "id": "2027-01-02T01:30:00Z|HOU|alperen sengun|pts",
+      "jogo_utc": "2027-01-02T01:30:00Z",
+      "team": "HOU",
+      "opponent": "DAL",
+      "player": "Alperen Sengun",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 25.288,
+      "season_mean": 22.97,
+      "last5": 26.8,
+      "sigma": 7.508,
+      "sample": 30,
+      "score": 0.75367,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 25
+      },
+      "context": {
+        "plus_minus_last5": -1.6,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 36,
+        "team_absences": [
+          "Julian Phillips"
+        ],
+        "opponent_absences": [
+          "Kyrie Irving",
+          "P.J. Washington",
+          "Tobi Lawal",
+          "Jett Howard",
+          "Dereck Lively II"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Kyrie Irving",
+          "P.J. Washington"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 9.31
+      },
+      "summary": "Projeção 25,3 · acima da média · oscilação histórica ±7,5"
+    },
+    {
+      "id": "2027-01-02T01:30:00Z|HOU|amen thompson|pts",
+      "jogo_utc": "2027-01-02T01:30:00Z",
+      "team": "HOU",
+      "opponent": "DAL",
+      "player": "Amen Thompson",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 15.83,
+      "season_mean": 16.47,
+      "last5": 13,
+      "sigma": 5.814,
+      "sample": 32,
+      "score": 0.7391,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 15
+      },
+      "context": {
+        "plus_minus_last5": -6,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 33.6,
+        "team_absences": [
+          "Julian Phillips"
+        ],
+        "opponent_absences": [
+          "Kyrie Irving",
+          "P.J. Washington",
+          "Tobi Lawal",
+          "Jett Howard",
+          "Dereck Lively II"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Kyrie Irving",
+          "P.J. Washington"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 9.31
+      },
+      "summary": "Projeção 15,8 · abaixo da média · oscilação histórica ±5,8"
+    },
+    {
+      "id": "2027-01-02T01:30:00Z|HOU|jabari smith|pts",
+      "jogo_utc": "2027-01-02T01:30:00Z",
+      "team": "HOU",
+      "opponent": "DAL",
+      "player": "Jabari Smith Jr.",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 14.432,
+      "season_mean": 15.34,
+      "last5": 14.6,
+      "sigma": 5.915,
+      "sample": 32,
+      "score": 0.72171,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 14
+      },
+      "context": {
+        "plus_minus_last5": -4.8,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 28.2,
+        "team_absences": [
+          "Julian Phillips"
+        ],
+        "opponent_absences": [
+          "Kyrie Irving",
+          "P.J. Washington",
+          "Tobi Lawal",
+          "Jett Howard",
+          "Dereck Lively II"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Kyrie Irving",
+          "P.J. Washington"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 9.31
+      },
+      "summary": "Projeção 14,4 · abaixo da média · oscilação histórica ±5,9"
+    },
+    {
+      "id": "2027-01-02T01:30:00Z|HOU|fred vanvleet|ast",
+      "jogo_utc": "2027-01-02T01:30:00Z",
+      "team": "HOU",
+      "opponent": "DAL",
+      "player": "Fred VanVleet",
+      "market": "ast",
+      "classificacao": "monitoramento",
+      "projection": 5.071,
+      "season_mean": 5.52,
+      "last5": 4,
+      "sigma": 2.479,
+      "sample": 27,
+      "score": 0.6901,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 5
+      },
+      "context": {
+        "plus_minus_last5": 1.8,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 29.2,
+        "team_absences": [
+          "Julian Phillips"
+        ],
+        "opponent_absences": [
+          "Kyrie Irving",
+          "P.J. Washington",
+          "Tobi Lawal",
+          "Jett Howard",
+          "Dereck Lively II"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Kyrie Irving",
+          "P.J. Washington"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 9.31
+      },
+      "summary": "Projeção 5,1 · abaixo da média · oscilação histórica ±2,5"
+    },
+    {
+      "id": "2027-01-02T01:30:00Z|DAL|zaccharie risacher|reb",
+      "jogo_utc": "2027-01-02T01:30:00Z",
+      "team": "DAL",
+      "opponent": "HOU",
+      "player": "Zaccharie Risacher",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 4.552,
+      "season_mean": 4.32,
+      "last5": 4,
+      "sigma": 2.076,
+      "sample": 31,
+      "score": 0.67545,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 4
+      },
+      "context": {
+        "plus_minus_last5": 8.4,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 28.8,
+        "team_absences": [
+          "Kyrie Irving",
+          "P.J. Washington",
+          "Tobi Lawal",
+          "Jett Howard",
+          "Dereck Lively II"
+        ],
+        "opponent_absences": [
+          "Julian Phillips"
+        ],
+        "team_key_rotation_absences": [
+          "Kyrie Irving",
+          "P.J. Washington"
+        ],
+        "opponent_key_rotation_absences": [],
+        "projected_blowout_risk": false,
+        "projected_margin": 9.31
+      },
+      "summary": "Projeção 4,6 · acima da média · oscilação histórica ±2,1"
+    },
+    {
+      "id": "2027-01-02T01:30:00Z|DAL|naji marshall|pts",
+      "jogo_utc": "2027-01-02T01:30:00Z",
+      "team": "DAL",
+      "opponent": "HOU",
+      "player": "Naji Marshall",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 9.476,
+      "season_mean": 10.73,
+      "last5": 10.6,
+      "sigma": 5.189,
+      "sample": 26,
+      "score": 0.67402,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 9
+      },
+      "context": {
+        "plus_minus_last5": 4,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 19.8,
+        "team_absences": [
+          "Kyrie Irving",
+          "P.J. Washington",
+          "Tobi Lawal",
+          "Jett Howard",
+          "Dereck Lively II"
+        ],
+        "opponent_absences": [
+          "Julian Phillips"
+        ],
+        "team_key_rotation_absences": [
+          "Kyrie Irving",
+          "P.J. Washington"
+        ],
+        "opponent_key_rotation_absences": [],
+        "projected_blowout_risk": false,
+        "projected_margin": 9.31
+      },
+      "summary": "Projeção 9,5 · abaixo da média · oscilação histórica ±5,2"
+    },
+    {
+      "id": "2027-01-02T01:30:00Z|DAL|walter clayton|ast",
+      "jogo_utc": "2027-01-02T01:30:00Z",
+      "team": "DAL",
+      "opponent": "HOU",
+      "player": "Walter Clayton Jr.",
+      "market": "ast",
+      "classificacao": "monitoramento",
+      "projection": 2.855,
+      "season_mean": 3.36,
+      "last5": 2.6,
+      "sigma": 1.741,
+      "sample": 22,
+      "score": 0.65867,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 2
+      },
+      "context": {
+        "plus_minus_last5": -3.2,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 16.8,
+        "team_absences": [
+          "Kyrie Irving",
+          "P.J. Washington",
+          "Tobi Lawal",
+          "Jett Howard",
+          "Dereck Lively II"
+        ],
+        "opponent_absences": [
+          "Julian Phillips"
+        ],
+        "team_key_rotation_absences": [
+          "Kyrie Irving",
+          "P.J. Washington"
+        ],
+        "opponent_key_rotation_absences": [],
+        "projected_blowout_risk": false,
+        "projected_margin": 9.31
+      },
+      "summary": "Projeção 2,9 · abaixo da média · oscilação histórica ±1,7"
+    },
+    {
+      "id": "2027-01-02T01:30:00Z|HOU|marcus smart|ast",
+      "jogo_utc": "2027-01-02T01:30:00Z",
+      "team": "HOU",
+      "opponent": "DAL",
+      "player": "Marcus Smart",
+      "market": "ast",
+      "classificacao": "monitoramento",
+      "projection": 2.677,
+      "season_mean": 2.81,
+      "last5": 2.2,
+      "sigma": 1.457,
+      "sample": 27,
+      "score": 0.65858,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 2
+      },
+      "context": {
+        "plus_minus_last5": 4,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 23,
+        "team_absences": [
+          "Julian Phillips"
+        ],
+        "opponent_absences": [
+          "Kyrie Irving",
+          "P.J. Washington",
+          "Tobi Lawal",
+          "Jett Howard",
+          "Dereck Lively II"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Kyrie Irving",
+          "P.J. Washington"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 9.31
+      },
+      "summary": "Projeção 2,7 · abaixo da média · oscilação histórica ±1,5"
+    },
+    {
+      "id": "2027-01-02T01:30:00Z|HOU|reed sheppard|pts",
+      "jogo_utc": "2027-01-02T01:30:00Z",
+      "team": "HOU",
+      "opponent": "DAL",
+      "player": "Reed Sheppard",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 10.117,
+      "season_mean": 9.37,
+      "last5": 10.2,
+      "sigma": 5.826,
+      "sample": 30,
+      "score": 0.61661,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 10
+      },
+      "context": {
+        "plus_minus_last5": 3.2,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 21.4,
+        "team_absences": [
+          "Julian Phillips"
+        ],
+        "opponent_absences": [
+          "Kyrie Irving",
+          "P.J. Washington",
+          "Tobi Lawal",
+          "Jett Howard",
+          "Dereck Lively II"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Kyrie Irving",
+          "P.J. Washington"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 9.31
+      },
+      "summary": "Projeção 10,1 · acima da média · oscilação histórica ±5,8"
+    },
+    {
+      "id": "2027-01-02T01:30:00Z|DAL|max christie|pts",
+      "jogo_utc": "2027-01-02T01:30:00Z",
+      "team": "DAL",
+      "opponent": "HOU",
+      "player": "Max Christie",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 8.392,
+      "season_mean": 8.29,
+      "last5": 9.6,
+      "sigma": 5.257,
+      "sample": 21,
+      "score": 0.61195,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 8
+      },
+      "context": {
+        "plus_minus_last5": 5,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 21.2,
+        "team_absences": [
+          "Kyrie Irving",
+          "P.J. Washington",
+          "Tobi Lawal",
+          "Jett Howard",
+          "Dereck Lively II"
+        ],
+        "opponent_absences": [
+          "Julian Phillips"
+        ],
+        "team_key_rotation_absences": [
+          "Kyrie Irving",
+          "P.J. Washington"
+        ],
+        "opponent_key_rotation_absences": [],
+        "projected_blowout_risk": false,
+        "projected_margin": 9.31
+      },
+      "summary": "Projeção 8,4 · acima da média · oscilação histórica ±5,3"
+    },
+    {
+      "id": "2027-01-02T01:30:00Z|DAL|santi aldama|pts",
+      "jogo_utc": "2027-01-02T01:30:00Z",
+      "team": "DAL",
+      "opponent": "HOU",
+      "player": "Santi Aldama",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 11.046,
+      "season_mean": 10.41,
+      "last5": 11.4,
+      "sigma": 5.818,
+      "sample": 17,
+      "score": 0.60584,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 11
+      },
+      "context": {
+        "plus_minus_last5": 8,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 25.2,
+        "team_absences": [
+          "Kyrie Irving",
+          "P.J. Washington",
+          "Tobi Lawal",
+          "Jett Howard",
+          "Dereck Lively II"
+        ],
+        "opponent_absences": [
+          "Julian Phillips"
+        ],
+        "team_key_rotation_absences": [
+          "Kyrie Irving",
+          "P.J. Washington"
+        ],
+        "opponent_key_rotation_absences": [],
+        "projected_blowout_risk": false,
+        "projected_margin": 9.31
+      },
+      "summary": "Projeção 11,0 · acima da média · oscilação histórica ±5,8"
+    },
+    {
+      "id": "2027-01-02T01:30:00Z|DAL|morez johnson|reb",
+      "jogo_utc": "2027-01-02T01:30:00Z",
+      "team": "DAL",
+      "opponent": "HOU",
+      "player": "Morez Johnson Jr.",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 6.945,
+      "season_mean": 5.52,
+      "last5": 8.6,
+      "sigma": 3.666,
+      "sample": 29,
+      "score": 0.60088,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 6
+      },
+      "context": {
+        "plus_minus_last5": 9.8,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 31.2,
+        "team_absences": [
+          "Kyrie Irving",
+          "P.J. Washington",
+          "Tobi Lawal",
+          "Jett Howard",
+          "Dereck Lively II"
+        ],
+        "opponent_absences": [
+          "Julian Phillips"
+        ],
+        "team_key_rotation_absences": [
+          "Kyrie Irving",
+          "P.J. Washington"
+        ],
+        "opponent_key_rotation_absences": [],
+        "projected_blowout_risk": false,
+        "projected_margin": 9.31
+      },
+      "summary": "Projeção 6,9 · acima da média · oscilação histórica ±3,7"
+    },
+    {
+      "id": "2027-01-02T01:30:00Z|HOU|tari eason|pts",
+      "jogo_utc": "2027-01-02T01:30:00Z",
+      "team": "HOU",
+      "opponent": "DAL",
+      "player": "Tari Eason",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 11.957,
+      "season_mean": 11.07,
+      "last5": 13.2,
+      "sigma": 4.75,
+      "sample": 30,
+      "score": 0.52975,
+      "warnings": [
+        "Situação do jogador: Dúvida"
+      ],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 11
+      },
+      "context": {
+        "plus_minus_last5": 7.2,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 25.4,
+        "team_absences": [
+          "Julian Phillips"
+        ],
+        "opponent_absences": [
+          "Kyrie Irving",
+          "P.J. Washington",
+          "Tobi Lawal",
+          "Jett Howard",
+          "Dereck Lively II"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Kyrie Irving",
+          "P.J. Washington"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 9.31
+      },
+      "summary": "Projeção 12,0 · acima da média · oscilação histórica ±4,8 · Atenção: Situação do jogador: Dúvida"
+    },
+    {
+      "id": "2027-01-02T01:30:00Z|HOU|bogdan bogdanovic|tres",
+      "jogo_utc": "2027-01-02T01:30:00Z",
+      "team": "HOU",
+      "opponent": "DAL",
+      "player": "Bogdan Bogdanovic",
+      "market": "tres",
+      "classificacao": "monitoramento",
+      "projection": 1.588,
+      "season_mean": 1.69,
+      "last5": 1.2,
+      "sigma": 1.28,
+      "sample": 13,
+      "score": 0.41098,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 1
+      },
+      "context": {
+        "plus_minus_last5": -5,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 17,
+        "team_absences": [
+          "Julian Phillips"
+        ],
+        "opponent_absences": [
+          "Kyrie Irving",
+          "P.J. Washington",
+          "Tobi Lawal",
+          "Jett Howard",
+          "Dereck Lively II"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Kyrie Irving",
+          "P.J. Washington"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 9.31
+      },
+      "summary": "Projeção 1,6 · abaixo da média · oscilação histórica ±1,3"
+    },
+    {
+      "id": "2027-01-02T01:30:00Z|HOU|steven adams|reb",
+      "jogo_utc": "2027-01-02T01:30:00Z",
+      "team": "HOU",
+      "opponent": "DAL",
+      "player": "Steven Adams",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 5.729,
+      "season_mean": 5.6,
+      "last5": 5.8,
+      "sigma": 2.867,
+      "sample": 10,
+      "score": 0.19745,
+      "warnings": [
+        "Histórico ainda curto"
+      ],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 5
+      },
+      "context": {
+        "plus_minus_last5": 0,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 15,
+        "team_absences": [
+          "Julian Phillips"
+        ],
+        "opponent_absences": [
+          "Kyrie Irving",
+          "P.J. Washington",
+          "Tobi Lawal",
+          "Jett Howard",
+          "Dereck Lively II"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Kyrie Irving",
+          "P.J. Washington"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 9.31
+      },
+      "summary": "Projeção 5,7 · acima da média · oscilação histórica ±2,9 · Atenção: Histórico ainda curto"
+    },
+    {
+      "id": "2027-01-02T01:30:00Z|HOU|clint capela|reb",
+      "jogo_utc": "2027-01-02T01:30:00Z",
+      "team": "HOU",
+      "opponent": "DAL",
+      "player": "Clint Capela",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 7.498,
+      "season_mean": 7.5,
+      "last5": 7.4,
+      "sigma": 3.119,
+      "sample": 6,
+      "score": 0.06542,
+      "warnings": [
+        "Amostra pequena (6 jogos)"
+      ],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 7
+      },
+      "context": {
+        "plus_minus_last5": -1.2,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 16.4,
+        "team_absences": [
+          "Julian Phillips"
+        ],
+        "opponent_absences": [
+          "Kyrie Irving",
+          "P.J. Washington",
+          "Tobi Lawal",
+          "Jett Howard",
+          "Dereck Lively II"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Kyrie Irving",
+          "P.J. Washington"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": 9.31
+      },
+      "summary": "Projeção 7,5 · em linha com a média · oscilação histórica ±3,1 · Atenção: Amostra pequena (6 jogos)"
+    },
+    {
+      "id": "2027-01-02T01:30:00Z|DAL|marcus sasser|pts",
+      "jogo_utc": "2027-01-02T01:30:00Z",
+      "team": "DAL",
+      "opponent": "HOU",
+      "player": "Marcus Sasser",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 8.322,
+      "season_mean": 9,
+      "last5": 7.4,
+      "sigma": 4.313,
+      "sample": 6,
+      "score": 0.05534,
+      "warnings": [
+        "Amostra pequena (6 jogos)"
+      ],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 8
+      },
+      "context": {
+        "plus_minus_last5": 0.4,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 22.6,
+        "team_absences": [
+          "Kyrie Irving",
+          "P.J. Washington",
+          "Tobi Lawal",
+          "Jett Howard",
+          "Dereck Lively II"
+        ],
+        "opponent_absences": [
+          "Julian Phillips"
+        ],
+        "team_key_rotation_absences": [
+          "Kyrie Irving",
+          "P.J. Washington"
+        ],
+        "opponent_key_rotation_absences": [],
+        "projected_blowout_risk": false,
+        "projected_margin": 9.31
+      },
+      "summary": "Projeção 8,3 · abaixo da média · oscilação histórica ±4,3 · Atenção: Amostra pequena (6 jogos)"
+    },
+    {
+      "id": "2027-01-02T02:30:00Z|UTA|keyonte george|pts",
+      "jogo_utc": "2027-01-02T02:30:00Z",
+      "team": "UTA",
+      "opponent": "BOS",
+      "player": "Keyonte George",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 19.296,
+      "season_mean": 20.21,
+      "last5": 19,
+      "sigma": 7.376,
+      "sample": 33,
+      "score": 0.73261,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 19
+      },
+      "context": {
+        "plus_minus_last5": 5.2,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 36.6,
+        "team_absences": [
+          "Darryn Peterson",
+          "Ace Bailey",
+          "Jusuf Nurkic",
+          "Jaxson Hayes",
+          "Josh Green"
+        ],
+        "opponent_absences": [],
+        "team_key_rotation_absences": [
+          "Darryn Peterson",
+          "Ace Bailey"
+        ],
+        "opponent_key_rotation_absences": [],
+        "projected_blowout_risk": false,
+        "projected_margin": -11.92
+      },
+      "summary": "Projeção 19,3 · abaixo da média · oscilação histórica ±7,4"
+    },
+    {
+      "id": "2027-01-02T02:30:00Z|BOS|derrick white|pts",
+      "jogo_utc": "2027-01-02T02:30:00Z",
+      "team": "BOS",
+      "opponent": "UTA",
+      "player": "Derrick White",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 14.261,
+      "season_mean": 13.69,
+      "last5": 13.6,
+      "sigma": 5.252,
+      "sample": 32,
+      "score": 0.72274,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 14
+      },
+      "context": {
+        "plus_minus_last5": 12.6,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 31.6,
+        "team_absences": [],
+        "opponent_absences": [
+          "Darryn Peterson",
+          "Ace Bailey",
+          "Jusuf Nurkic",
+          "Jaxson Hayes",
+          "Josh Green"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Darryn Peterson",
+          "Ace Bailey"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": -11.92
+      },
+      "summary": "Projeção 14,3 · acima da média · oscilação histórica ±5,3"
+    },
+    {
+      "id": "2027-01-02T02:30:00Z|UTA|lauri markkanen|pts",
+      "jogo_utc": "2027-01-02T02:30:00Z",
+      "team": "UTA",
+      "opponent": "BOS",
+      "player": "Lauri Markkanen",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 20.75,
+      "season_mean": 19.76,
+      "last5": 23.6,
+      "sigma": 6.424,
+      "sample": 17,
+      "score": 0.71274,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 20
+      },
+      "context": {
+        "plus_minus_last5": 9.6,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 37,
+        "team_absences": [
+          "Darryn Peterson",
+          "Ace Bailey",
+          "Jusuf Nurkic",
+          "Jaxson Hayes",
+          "Josh Green"
+        ],
+        "opponent_absences": [],
+        "team_key_rotation_absences": [
+          "Darryn Peterson",
+          "Ace Bailey"
+        ],
+        "opponent_key_rotation_absences": [],
+        "projected_blowout_risk": false,
+        "projected_margin": -11.92
+      },
+      "summary": "Projeção 20,8 · acima da média · oscilação histórica ±6,4"
+    },
+    {
+      "id": "2027-01-02T02:30:00Z|BOS|paul george|pts",
+      "jogo_utc": "2027-01-02T02:30:00Z",
+      "team": "BOS",
+      "opponent": "UTA",
+      "player": "Paul George",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 20.73,
+      "season_mean": 18.89,
+      "last5": 20.4,
+      "sigma": 8.144,
+      "sample": 28,
+      "score": 0.69875,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 20
+      },
+      "context": {
+        "plus_minus_last5": 16,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 33.6,
+        "team_absences": [],
+        "opponent_absences": [
+          "Darryn Peterson",
+          "Ace Bailey",
+          "Jusuf Nurkic",
+          "Jaxson Hayes",
+          "Josh Green"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Darryn Peterson",
+          "Ace Bailey"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": -11.92
+      },
+      "summary": "Projeção 20,7 · acima da média · oscilação histórica ±8,1"
+    },
+    {
+      "id": "2027-01-02T02:30:00Z|BOS|neemias queta|pts",
+      "jogo_utc": "2027-01-02T02:30:00Z",
+      "team": "BOS",
+      "opponent": "UTA",
+      "player": "Neemias Queta",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 11.367,
+      "season_mean": 11.13,
+      "last5": 12.2,
+      "sigma": 4.83,
+      "sample": 31,
+      "score": 0.69738,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 11
+      },
+      "context": {
+        "plus_minus_last5": 9.4,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 22,
+        "team_absences": [],
+        "opponent_absences": [
+          "Darryn Peterson",
+          "Ace Bailey",
+          "Jusuf Nurkic",
+          "Jaxson Hayes",
+          "Josh Green"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Darryn Peterson",
+          "Ace Bailey"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": -11.92
+      },
+      "summary": "Projeção 11,4 · acima da média · oscilação histórica ±4,8"
+    },
+    {
+      "id": "2027-01-02T02:30:00Z|BOS|payton pritchard|ast",
+      "jogo_utc": "2027-01-02T02:30:00Z",
+      "team": "BOS",
+      "opponent": "UTA",
+      "player": "Payton Pritchard",
+      "market": "ast",
+      "classificacao": "monitoramento",
+      "projection": 4.358,
+      "season_mean": 4.16,
+      "last5": 4,
+      "sigma": 1.976,
+      "sample": 31,
+      "score": 0.67791,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 4
+      },
+      "context": {
+        "plus_minus_last5": 10.2,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 31.4,
+        "team_absences": [],
+        "opponent_absences": [
+          "Darryn Peterson",
+          "Ace Bailey",
+          "Jusuf Nurkic",
+          "Jaxson Hayes",
+          "Josh Green"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Darryn Peterson",
+          "Ace Bailey"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": -11.92
+      },
+      "summary": "Projeção 4,4 · acima da média · oscilação histórica ±2,0"
+    },
+    {
+      "id": "2027-01-02T02:30:00Z|BOS|jordan walsh|reb",
+      "jogo_utc": "2027-01-02T02:30:00Z",
+      "team": "BOS",
+      "opponent": "UTA",
+      "player": "Jordan Walsh",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 3.806,
+      "season_mean": 3.54,
+      "last5": 4.2,
+      "sigma": 1.766,
+      "sample": 24,
+      "score": 0.66712,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 3
+      },
+      "context": {
+        "plus_minus_last5": 9.6,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 17.6,
+        "team_absences": [],
+        "opponent_absences": [
+          "Darryn Peterson",
+          "Ace Bailey",
+          "Jusuf Nurkic",
+          "Jaxson Hayes",
+          "Josh Green"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Darryn Peterson",
+          "Ace Bailey"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": -11.92
+      },
+      "summary": "Projeção 3,8 · acima da média · oscilação histórica ±1,8"
+    },
+    {
+      "id": "2027-01-02T02:30:00Z|BOS|baylor scheierman|reb",
+      "jogo_utc": "2027-01-02T02:30:00Z",
+      "team": "BOS",
+      "opponent": "UTA",
+      "player": "Baylor Scheierman",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 5.247,
+      "season_mean": 4.87,
+      "last5": 5.8,
+      "sigma": 2.867,
+      "sample": 31,
+      "score": 0.62941,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 5
+      },
+      "context": {
+        "plus_minus_last5": 7.6,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 20.8,
+        "team_absences": [],
+        "opponent_absences": [
+          "Darryn Peterson",
+          "Ace Bailey",
+          "Jusuf Nurkic",
+          "Jaxson Hayes",
+          "Josh Green"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Darryn Peterson",
+          "Ace Bailey"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": -11.92
+      },
+      "summary": "Projeção 5,2 · acima da média · oscilação histórica ±2,9"
+    },
+    {
+      "id": "2027-01-02T02:30:00Z|UTA|brice sensabaugh|pts",
+      "jogo_utc": "2027-01-02T02:30:00Z",
+      "team": "UTA",
+      "opponent": "BOS",
+      "player": "Brice Sensabaugh",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 11.389,
+      "season_mean": 12.48,
+      "last5": 11.6,
+      "sigma": 7.603,
+      "sample": 31,
+      "score": 0.62141,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 11
+      },
+      "context": {
+        "plus_minus_last5": -9,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 21.4,
+        "team_absences": [
+          "Darryn Peterson",
+          "Ace Bailey",
+          "Jusuf Nurkic",
+          "Jaxson Hayes",
+          "Josh Green"
+        ],
+        "opponent_absences": [],
+        "team_key_rotation_absences": [
+          "Darryn Peterson",
+          "Ace Bailey"
+        ],
+        "opponent_key_rotation_absences": [],
+        "projected_blowout_risk": false,
+        "projected_margin": -11.92
+      },
+      "summary": "Projeção 11,4 · abaixo da média · oscilação histórica ±7,6"
+    },
+    {
+      "id": "2027-01-02T02:30:00Z|BOS|sam hauser|tres",
+      "jogo_utc": "2027-01-02T02:30:00Z",
+      "team": "BOS",
+      "opponent": "UTA",
+      "player": "Sam Hauser",
+      "market": "tres",
+      "classificacao": "monitoramento",
+      "projection": 1.717,
+      "season_mean": 2.12,
+      "last5": 1.2,
+      "sigma": 1.326,
+      "sample": 33,
+      "score": 0.61517,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 1
+      },
+      "context": {
+        "plus_minus_last5": 0.2,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 15.8,
+        "team_absences": [],
+        "opponent_absences": [
+          "Darryn Peterson",
+          "Ace Bailey",
+          "Jusuf Nurkic",
+          "Jaxson Hayes",
+          "Josh Green"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Darryn Peterson",
+          "Ace Bailey"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": -11.92
+      },
+      "summary": "Projeção 1,7 · abaixo da média · oscilação histórica ±1,3"
+    },
+    {
+      "id": "2027-01-02T02:30:00Z|BOS|luka garza|reb",
+      "jogo_utc": "2027-01-02T02:30:00Z",
+      "team": "BOS",
+      "opponent": "UTA",
+      "player": "Luka Garza",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 3.335,
+      "season_mean": 3.53,
+      "last5": 2.4,
+      "sigma": 1.956,
+      "sample": 17,
+      "score": 0.60775,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 3
+      },
+      "context": {
+        "plus_minus_last5": 0.2,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 18.2,
+        "team_absences": [],
+        "opponent_absences": [
+          "Darryn Peterson",
+          "Ace Bailey",
+          "Jusuf Nurkic",
+          "Jaxson Hayes",
+          "Josh Green"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Darryn Peterson",
+          "Ace Bailey"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": -11.92
+      },
+      "summary": "Projeção 3,3 · abaixo da média · oscilação histórica ±2,0"
+    },
+    {
+      "id": "2027-01-02T02:30:00Z|BOS|jayson tatum|pts",
+      "jogo_utc": "2027-01-02T02:30:00Z",
+      "team": "BOS",
+      "opponent": "UTA",
+      "player": "Jayson Tatum",
+      "market": "pts",
+      "classificacao": "observacao",
+      "projection": 27.84,
+      "season_mean": 27,
+      "last5": 27.4,
+      "sigma": 7.813,
+      "sample": 31,
+      "score": 0.60557,
+      "warnings": [
+        "Situação do jogador: Dúvida"
+      ],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 27
+      },
+      "context": {
+        "plus_minus_last5": 5.8,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 35.2,
+        "team_absences": [],
+        "opponent_absences": [
+          "Darryn Peterson",
+          "Ace Bailey",
+          "Jusuf Nurkic",
+          "Jaxson Hayes",
+          "Josh Green"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Darryn Peterson",
+          "Ace Bailey"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": -11.92
+      },
+      "summary": "Projeção 27,8 · acima da média · oscilação histórica ±7,8 · Atenção: Situação do jogador: Dúvida"
+    },
+    {
+      "id": "2027-01-02T02:30:00Z|UTA|mo bamba|reb",
+      "jogo_utc": "2027-01-02T02:30:00Z",
+      "team": "UTA",
+      "opponent": "BOS",
+      "player": "Mo Bamba",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 8.21,
+      "season_mean": 7.4,
+      "last5": 9.4,
+      "sigma": 3.791,
+      "sample": 15,
+      "score": 0.55104,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 8
+      },
+      "context": {
+        "plus_minus_last5": 2.8,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 24.6,
+        "team_absences": [
+          "Darryn Peterson",
+          "Ace Bailey",
+          "Jusuf Nurkic",
+          "Jaxson Hayes",
+          "Josh Green"
+        ],
+        "opponent_absences": [],
+        "team_key_rotation_absences": [
+          "Darryn Peterson",
+          "Ace Bailey"
+        ],
+        "opponent_key_rotation_absences": [],
+        "projected_blowout_risk": false,
+        "projected_margin": -11.92
+      },
+      "summary": "Projeção 8,2 · acima da média · oscilação histórica ±3,8"
+    },
+    {
+      "id": "2027-01-02T02:30:00Z|BOS|mitchell robinson|reb",
+      "jogo_utc": "2027-01-02T02:30:00Z",
+      "team": "BOS",
+      "opponent": "UTA",
+      "player": "Mitchell Robinson",
+      "market": "reb",
+      "classificacao": "monitoramento",
+      "projection": 7.38,
+      "season_mean": 6.62,
+      "last5": 8.2,
+      "sigma": 2.76,
+      "sample": 26,
+      "score": 0.53573,
+      "warnings": [
+        "Situação do jogador: Dúvida"
+      ],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 7
+      },
+      "context": {
+        "plus_minus_last5": 6.8,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 20.6,
+        "team_absences": [],
+        "opponent_absences": [
+          "Darryn Peterson",
+          "Ace Bailey",
+          "Jusuf Nurkic",
+          "Jaxson Hayes",
+          "Josh Green"
+        ],
+        "team_key_rotation_absences": [],
+        "opponent_key_rotation_absences": [
+          "Darryn Peterson",
+          "Ace Bailey"
+        ],
+        "projected_blowout_risk": false,
+        "projected_margin": -11.92
+      },
+      "summary": "Projeção 7,4 · acima da média · oscilação histórica ±2,8 · Atenção: Situação do jogador: Dúvida"
+    },
+    {
+      "id": "2027-01-02T02:30:00Z|UTA|svi mykhailiuk|pts",
+      "jogo_utc": "2027-01-02T02:30:00Z",
+      "team": "UTA",
+      "opponent": "BOS",
+      "player": "Svi Mykhailiuk",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 8.373,
+      "season_mean": 8,
+      "last5": 9.6,
+      "sigma": 7.112,
+      "sample": 27,
+      "score": 0.52938,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 8
+      },
+      "context": {
+        "plus_minus_last5": 3.2,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 24,
+        "team_absences": [
+          "Darryn Peterson",
+          "Ace Bailey",
+          "Jusuf Nurkic",
+          "Jaxson Hayes",
+          "Josh Green"
+        ],
+        "opponent_absences": [],
+        "team_key_rotation_absences": [
+          "Darryn Peterson",
+          "Ace Bailey"
+        ],
+        "opponent_key_rotation_absences": [],
+        "projected_blowout_risk": false,
+        "projected_margin": -11.92
+      },
+      "summary": "Projeção 8,4 · acima da média · oscilação histórica ±7,1"
+    },
+    {
+      "id": "2027-01-02T02:30:00Z|UTA|cam thomas|pts",
+      "jogo_utc": "2027-01-02T02:30:00Z",
+      "team": "UTA",
+      "opponent": "BOS",
+      "player": "Cam Thomas",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 10.774,
+      "season_mean": 11,
+      "last5": 12.4,
+      "sigma": 5.498,
+      "sample": 12,
+      "score": 0.44449,
+      "warnings": [],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 10
+      },
+      "context": {
+        "plus_minus_last5": -2.8,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 17,
+        "team_absences": [
+          "Darryn Peterson",
+          "Ace Bailey",
+          "Jusuf Nurkic",
+          "Jaxson Hayes",
+          "Josh Green"
+        ],
+        "opponent_absences": [],
+        "team_key_rotation_absences": [
+          "Darryn Peterson",
+          "Ace Bailey"
+        ],
+        "opponent_key_rotation_absences": [],
+        "projected_blowout_risk": false,
+        "projected_margin": -11.92
+      },
+      "summary": "Projeção 10,8 · abaixo da média · oscilação histórica ±5,5"
+    },
+    {
+      "id": "2027-01-02T02:30:00Z|UTA|jaren jackson|pts",
+      "jogo_utc": "2027-01-02T02:30:00Z",
+      "team": "UTA",
+      "opponent": "BOS",
+      "player": "Jaren Jackson Jr.",
+      "market": "pts",
+      "classificacao": "monitoramento",
+      "projection": 11.148,
+      "season_mean": 13.55,
+      "last5": 9.6,
+      "sigma": 5.165,
+      "sample": 11,
+      "score": 0.27247,
+      "warnings": [
+        "Histórico ainda curto"
+      ],
+      "target": {
+        "direction": "acima_de",
+        "threshold": 11
+      },
+      "context": {
+        "plus_minus_last5": -8.4,
+        "plus_minus_last5_sample": 5,
+        "expected_minutes": 20.6,
+        "team_absences": [
+          "Darryn Peterson",
+          "Ace Bailey",
+          "Jusuf Nurkic",
+          "Jaxson Hayes",
+          "Josh Green"
+        ],
+        "opponent_absences": [],
+        "team_key_rotation_absences": [
+          "Darryn Peterson",
+          "Ace Bailey"
+        ],
+        "opponent_key_rotation_absences": [],
+        "projected_blowout_risk": false,
+        "projected_margin": -11.92
+      },
+      "summary": "Projeção 11,1 · abaixo da média · oscilação histórica ±5,2 · Atenção: Histórico ainda curto"
+    }
+  ]
+}
